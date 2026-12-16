@@ -1,6 +1,7 @@
 # 台灣科技活動、漏洞與產品情報
 
-GitHub Pages 靜態網站，由 GitHub Actions 定時更新（不依賴個人電腦）。
+GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整理分析後上傳
+`data/*.json`（2026-12-17 起；原 GitHub Actions 定時更新已停用，見下）。
 原則：僅使用官方或可核實的公開來源；每筆附來源連結與資料更新時間；
 來源未提供的欄位標示「未提供」，不捏造、不推測；抓取失敗如實標示，
 全部來源失敗時保留上次成功資料並標記 stale，不呈現為成功更新。
@@ -9,11 +10,22 @@ GitHub Pages 靜態網站，由 GitHub Actions 定時更新（不依賴個人電
 
 | 頁面 | 內容 | 更新排程 |
 |---|---|---|
-| `events.html` 台灣研討會與工作坊 | 台灣舉辦/與台灣相關活動：基礎架構與雲端（AWS、GCP、Azure）、資安、AI、數位轉型 | 每日 08:00 Asia/Taipei（Actions cron `0 0 * * *` UTC） |
-| `vulns.html` CVE／KEV 漏洞情報 | NVD 近 7 天 CVSS≥9.0 CVE + CISA KEV 最近收錄 30 筆，合併去重 | 每 4 小時（cron `0 */4 * * *`） |
-| `vendors.html` 供應商／產品情報 | SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、Fortinet FortiGate、Palo Alto Networks：服務健康、產品更新、安全公告 | 每日 08:00 Asia/Taipei |
+| `events.html` 台灣研討會與工作坊 | 台灣舉辦/與台灣相關活動：基礎架構與雲端（AWS、GCP、Azure）、資安、AI、數位轉型 | 每日 08:30 Asia/Taipei（Muse 排程） |
+| `vulns.html` CVE／KEV 漏洞情報 | NVD 近 7 天 CVSS≥9.0 CVE + CISA KEV 最近收錄 30 筆，合併去重 | 每日 08:00／12:00／21:00 Asia/Taipei（Muse 排程） |
+| `vendors.html` 供應商／產品情報 | SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、Fortinet FortiGate、Palo Alto Networks：服務健康、產品更新、安全公告 | 每日 08:30 Asia/Taipei（Muse 排程） |
 
-兩個 workflow 也支援 `workflow_dispatch` 手動執行；資料無變更時不 commit。
+## 工作流程（誰爬、誰整理、誰上傳）
+
+- **Muse（排程）**：爬官方來源 → 整理分析（漏洞/供應商寫白話中文說明
+  `ai_summary`，僅依來源文字；具體處置才寫 `ai_action`）→ 產生 `data/*.json`
+  上傳到本 repo。漏洞每日 08:00／12:00／21:00，研討會＋供應商每日 08:30
+  （Asia/Taipei）。
+- **GitHub Pages**：僅呈現靜態頁面，讀 `data/*.json` 渲染，不做任何抓取或分析。
+- **GitHub Actions**：已停用（repo Actions 設定中 disable）。`.github/workflows/`
+  兩個 workflow 與 `scripts/analyze.py`（原 Gemini API 分析）保留供參考，
+  不再執行、不需要 `GEMINI_API_KEY`；勿重新啟用（會產生 Gemini API 費用）。
+- 頁面呈現原則：不顯示英文敘述，不顯示通用套話（影響/行動模板句）；
+  沒有具體處置資訊就不顯示處置欄。
 
 ## 漏洞情報範圍
 
@@ -43,7 +55,7 @@ GitHub Pages 靜態網站，由 GitHub Actions 定時更新（不依賴個人電
 ## 如何新增/移除產品、來源、活動
 
 產品與來源清單以版本控管的 `config/sources.json` 管理，網站與抓取程式讀取該清單；
-無網頁端即時編輯功能。改完 commit 後，下次排程即生效（也可手動觸發 workflow）。
+無網頁端即時編輯功能。改完 commit 後，Muse 下次排程更新即生效。
 
 - 新增產品：在 `products` 加一筆 `{id, name, enabled, sources:[{id,name,type,category,url,enabled}]}`，
   `type` 目前支援 `rss` 與 `gcp_incidents`。移除產品：刪除該筆或設 `"enabled": false`。
@@ -62,36 +74,20 @@ GitHub Pages 靜態網站，由 GitHub Actions 定時更新（不依賴個人電
 - 缺漏欄位：一律顯示「未提供」。KEV 目錄本身不提供 CVSS，不補造；合併 NVD 後才顯示。
 - 抓取失敗：單一來源失敗在頁面來源狀態標示「✗ 抓取失敗」與錯誤訊息；
   全部失敗時保留舊資料、標記 stale，workflow 仍可 commit 狀態變化但不會把空資料當成功。
-- 影響/行動欄位：僅依來源內容與分類給通用建議；來源未說明影響時明確寫「來源未說明…需依連結評估」。
+- 呈現欄位：不收錄英文敘述（NVD/KEV description、RSS summary）與通用影響/行動套話；
+  白話中文說明由 Muse 分析後寫入 `ai_summary`，具體處置才寫 `ai_action`，
+  通用句（「來源未提供…」「確認本公司…」等）一律不顯示。
 
-## Gemini AI 分析步驟
+## 白話中文說明（Muse 分析）
 
-兩個 workflow 在抓取後執行 `scripts/analyze.py`，為漏洞與供應商情報每筆加上
-AI 摘要與建議行動（`ai_summary`/`ai_action`/`ai_model`/`ai_generated_at`）。
+漏洞與供應商每筆的白話說明（`ai_summary`）由 Muse 排程分析時寫入，
+頁面標示「白話說明（僅依來源文字）」，原始來源連結保留，以原文為準。
 
-- 模型：`gemini-3-flash-preview`（可用環境變數 `GEMINI_MODEL` 覆寫），
-  以 `x-goog-api-key` header 呼叫 generateContent，要求 JSON 輸出。
-- 標示政策：頁面明確標示「AI 摘要（Gemini，僅依來源文字）」與產生時間/模型，
-  原始來源連結保留；prompt 嚴格限制僅根據來源欄位整理。AI 摘要僅供快速閱讀，以原文為準。
-- 漏洞白話說明：漏洞區 AI 摘要以白話簡易中文說明四件事——這是什麼漏洞、影響誰、
-  攻擊者能做什麼（具體後果）、是否已被實際攻擊利用（KEV 明說）；建議行動須具體
-  （升級版本/修補/停用/查日誌），來源未提供修補版本時寫「來源未提供修補版本，請查原廠公告」。
-- 快取：`data/ai-cache.json`，以「區塊＋prompt 版本＋項目 id＋來源文字欄位雜湊」為鍵；
-  來源文字未變不重複呼叫（fetch 每輪重建 items，AI 欄位靠快取還原）。
-  prompt 改版時調高 `scripts/analyze.py` 的 `PROMPT_VERSIONS[區塊]`，該區塊舊分析自動失效重產，
-  其他區塊快取不受影響（漏洞白話版為 vulns prompt v2）。
-- 額度控制：每輪最多 40 次呼叫（`GEMINI_MAX_CALLS`）、間隔 2 秒
-  （`GEMINI_PACE_SECONDS`）；達上限餘下項目下輪再分析。
-- 失敗行為：無金鑰時跳過（`analysis_status.status = skipped_no_key`）；
-  API 失敗/限流（429 立即停止本輪）保留既有分析，狀態標 `partial`/`failed`
-  與錯誤訊息寫入 data 檔，不呈現為成功；分析步驟永遠不讓 workflow 失敗。
-
-### 設定 GEMINI_API_KEY（repo 管理員操作）
-
-GitHub repo → Settings → Secrets and variables → Actions →
-New repository secret：Name 填 `GEMINI_API_KEY`，Value 填 Gemini API 金鑰。
-金鑰只存 GitHub Secrets，不得寫入 repo 任何檔案。未設定時網站照常更新，
-只是沒有 AI 摘要。
+- 漏洞說明講清楚四件事：這是什麼漏洞、影響誰、攻擊者能做什麼（具體後果）、
+  是否已被實際攻擊利用（KEV 明說）。具體處置（升級版本/修補/停用/查日誌）
+  才寫 `ai_action`；來源未提供處置時不寫、不顯示，不用套話湊字。
+- 原 `scripts/analyze.py` 的 Gemini API 分析已停用（費用考量），保留供參考；
+  不需要設定 `GEMINI_API_KEY` secret。
 
 ## 本機執行與測試
 
@@ -100,16 +96,15 @@ python -m unittest discover -s tests -v   # 資料整理測試（去重/日期/�
 python scripts/fetch_events.py            # 產生 data/events.json
 python scripts/fetch_vulns.py             # 產生 data/vulns.json
 python scripts/fetch_vendors.py           # 產生 data/vendors.json
-python scripts/analyze.py                 # Gemini AI 分析（需 GEMINI_API_KEY，無金鑰自動跳過）
+# scripts/analyze.py 為已停用的 Gemini 分析，保留供參考，不需執行
 python -m http.server 8000                # 本機預覽
 ```
 
-僅用 Python 標準函式庫，Actions 不需 pip 安裝。
+僅用 Python 標準函式庫，不需 pip 安裝。
 
 ## Pages / Actions 管理員設定（repo 設定）
 
-- GitHub Pages：Settings → Pages → Source 選「Deploy from a branch」、Branch `main`、資料夾 `/ (root)`（已啟用則沿用）。
-- Actions 寫入權限：Settings → Actions → General → Workflow permissions 選
-  **「Read and write permissions」**，workflow 才能 commit 更新後的 `data/*.json`。
-  （workflow 內已宣告 `permissions: contents: write`，但 repo 層級設定仍需允許。）
-- 排程 workflow 僅在 default branch（main）上生效；fork 需自行啟用 Actions。
+- GitHub Pages：Settings → Pages → Source 選「Deploy from a branch」、Branch `main`、資料夾 `/ (root)`（已啟用則沿用）。Pages 僅呈現，不需其他設定。
+- GitHub Actions：已停用（Settings → Actions → General → Disable actions，
+  或逐一 disable 兩個 workflow）。資料更新由 Muse 排程上傳，不依賴 Actions；
+  勿重新啟用 workflow（會執行已停用的 Gemini 分析並產生 API 費用）。

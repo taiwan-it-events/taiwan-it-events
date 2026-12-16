@@ -11,9 +11,8 @@
 ${i.kind.includes("KEV")?`<span class="badge kev">⚠ 已知遭利用</span>`:""}<span class="badge">${esc(i.kind)}</span><h3>${esc(i.id)}</h3>
 <p class="affected"><span class="label">受影響產品／版本：</span>${esc(i.affected)}</p>
 ${i.severity?row("嚴重程度",`<span class="sev sev-${esc(i.severity)}">${esc(i.severity)}</span>（CVSS ${esc(i.cvss)}）`):row("CVSS",esc(i.cvss))}
-${aiBlock(i,"白話說明（AI 摘要）")}
-${row("名稱／摘要",esc(i.title))}${row(i.published_label||"公開日期",esc(i.published))}
-${row("漏洞原因（CWE）",esc(i.cause))}${row("影響範圍",esc(i.impact))}
-${row("建議處置",esc(i.action))}${row("KEV 處置期限",esc(i.due_date))}
-${row("已知勒索軟體利用",esc(i.ransomware))}
+${aiBlock(i)}
+${row(i.published_label||"公開日期",esc(i.published))}${row("漏洞原因（CWE）",esc(i.cause))}
+${i.due_date&&i.due_date!=="未提供"?row("KEV 處置期限",esc(i.due_date)):""}
+${i.ransomware&&i.ransomware!=="未提供"?row("勒索軟體利用",esc(i.ransomware)):""}
 ${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>

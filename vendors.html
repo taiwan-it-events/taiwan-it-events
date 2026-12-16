@@ -10,6 +10,5 @@
 <script>loadSection("data/vendors.json",i=>`<article class="card">
 <span class="badge">${esc(i.product)}</span><span class="badge">${esc(i.category)}</span>
 <h3>${esc(i.title)}</h3>
-${row("日期",esc(i.date))}${row("事件／變更摘要",esc(i.summary))}
-${row("可能影響",esc(i.impact))}${row("IT 主管應關注／行動",esc(i.action))}
+${row("日期",esc(i.date))}
 ${aiBlock(i)}${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>
