@@ -1,5 +1,6 @@
 """供應商/產品情報：依 config/sources.json 抓官方 RSS / GCP 狀態 JSON。
-影響與行動僅依來源內容；來源未說明影響時明確標示，不推測。"""
+僅保留標題/日期/產品/分類/來源；英文敘述與通用影響/行動套話不收錄，
+白話中文說明由 Muse 排程分析後寫入 ai_summary（具體處置才寫 ai_action）。"""
 import sys
 import xml.etree.ElementTree as ET
 from datetime import timedelta
@@ -11,12 +12,6 @@ from common import (MISSING, clean_text, dedupe, fetch, fetch_json, fmt_date,
 
 LOOKBACK_DAYS = 14
 MAX_PER_SOURCE = 10
-IMPACT_UNKNOWN = "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。"
-ACTION_BY_CATEGORY = {
-    "服務健康": "確認本公司是否使用受影響服務/區域；若受影響，通知使用者並追蹤官方狀態頁至恢復。",
-    "安全公告": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
-    "產品更新": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-}
 
 
 def parse_rss(raw):
@@ -51,9 +46,6 @@ def rss_items(product, src, cutoff):
             "product": product["name"],
             "category": src.get("category", MISSING),
             "title": clean_text(it["title"], 200),
-            "summary": clean_text(it["summary"], 280),
-            "impact": IMPACT_UNKNOWN,
-            "action": ACTION_BY_CATEGORY.get(src.get("category"), "依來源連結評估。"),
             "source_url": it["link"],
             "source_name": src["name"],
         })
@@ -68,16 +60,11 @@ def gcp_items(product, src, cutoff):
         dt = parse_date(inc.get("begin") or inc.get("created"))
         if dt and dt < cutoff:
             continue
-        updates = inc.get("updates") or []
-        latest = updates[-1].get("text") if updates else None
         out.append({
             "date": fmt_date(inc.get("begin") or inc.get("created")),
             "product": product["name"],
             "category": src.get("category", "服務健康"),
             "title": clean_text(inc.get("external_desc") or inc.get("service_name"), 200),
-            "summary": clean_text(latest or inc.get("external_desc"), 280),
-            "impact": IMPACT_UNKNOWN,
-            "action": ACTION_BY_CATEGORY["服務健康"],
             "source_url": f"https://status.cloud.google.com/incidents/{inc.get('id')}",
             "source_name": src["name"],
         })

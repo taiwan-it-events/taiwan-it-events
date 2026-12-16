@@ -1,11 +1,13 @@
-"""漏洞情報：CISA KEV（已知遭利用）+ NIST NVD 近期高 CVSS CVE，合併去重。"""
+"""漏洞情報：CISA KEV（已知遭利用）+ NIST NVD 近期高 CVSS CVE，合併去重。
+僅保留識別碼/日期/CVSS/受影響產品/CWE/期限/來源；英文敘述與通用處置套話不收錄，
+白話中文說明由 Muse 排程分析後寫入 ai_summary（具體處置才寫 ai_action）。"""
 import sys
 import urllib.parse
 from datetime import timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (MISSING, clean_text, dedupe, fetch_json, field, fmt_date,
+from common import (MISSING, dedupe, fetch_json, field, fmt_date,
                     load_json, now_taipei, parse_date, write_data)
 
 KEV_PAGE = "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
@@ -34,16 +36,14 @@ def kev_items(catalog, recent=30):
         items.append({
             "id": v.get("cveID"),
             "kind": "CISA KEV（已知遭利用）",
-            "title": field(v.get("vulnerabilityName")),
             "published": fmt_date(v.get("dateAdded")),
             "published_label": "KEV 收錄日期",
             "cvss": MISSING,  # KEV 目錄本身不提供 CVSS，不補造
             "affected": field(" / ".join(x for x in [v.get("vendorProject"), v.get("product")] if x)),
             "cause": field(", ".join(v.get("cwes") or [])),
-            "impact": clean_text(v.get("shortDescription")),
-            "action": field(v.get("requiredAction")),
             "due_date": fmt_date(v.get("dueDate")),
-            "ransomware": field(v.get("knownRansomwareCampaignUse")),
+            "ransomware": {"Known": "已知遭勒索軟體利用"}.get(
+                v.get("knownRansomwareCampaignUse"), MISSING),
             "source_url": KEV_PAGE,
             "source_name": "CISA KEV Catalog",
         })
@@ -80,14 +80,12 @@ def nvd_items(payload, min_cvss=9.0):
         score, ver, sev = nvd_cvss(cve)
         if score is None or score < min_cvss:
             continue
-        desc = next((d["value"] for d in cve.get("descriptions", []) if d.get("lang") == "en"), None)
         cwes = sorted({d.get("value") for w in cve.get("weaknesses", [])
                        for d in w.get("description", []) if d.get("value")})
         refs = [r.get("url") for r in cve.get("references", []) if r.get("url")]
         items.append({
             "id": cve.get("id"),
             "kind": "CVE（NVD）",
-            "title": clean_text(desc, 160),
             "published": fmt_date(cve.get("published")),
             "published_label": "CVE 公開日期",
             "cvss": f"{score}（CVSS v{ver}，{sev}）",
@@ -95,8 +93,6 @@ def nvd_items(payload, min_cvss=9.0):
             "severity": severity_label(score),
             "affected": nvd_affected(cve),
             "cause": field(", ".join(cwes)),
-            "impact": clean_text(desc),
-            "action": "依來源連結之廠商公告更新/緩解；NVD 本身未提供處置步驟時以廠商公告為準。",
             "due_date": MISSING,
             "ransomware": MISSING,
             "source_url": f"https://nvd.nist.gov/vuln/detail/{cve.get('id')}",
