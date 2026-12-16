@@ -2,8 +2,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>台灣科技活動、漏洞與產品情報</title>
 <link rel="stylesheet" href="assets/style.css"></head><body>
 <header><h1>台灣科技活動、漏洞與產品情報</h1>
-<p class="meta">由 Muse 排程爬取、整理分析後更新，GitHub Pages 僅呈現；僅使用官方或可核實公開來源，每筆附來源連結與資料更新時間，來源未提供欄位標示「未提供」。</p></header>
-<nav><a href="index.html" aria-current="page">首頁</a><a href="events.html">台灣研討會與工作坊</a><a href="vulns.html">CVE／KEV 漏洞情報</a><a href="vendors.html">供應商／產品情報</a><a href="manage.html">關注產品維護</a></nav>
+<p class="meta">台灣研討會、CVE／KEV 漏洞與供應商產品情報，資料來自官方與可核實公開來源。</p></header>
+<nav><a href="index.html" aria-current="page">首頁</a><a href="events.html">台灣研討會與工作坊</a><a href="vulns.html">CVE／KEV 漏洞情報</a><a href="vendors.html">供應商／產品情報</a></nav>
 <main><div class="grid">
 <article class="card"><h3><a href="events.html">台灣研討會與工作坊</a></h3>
 <p>每日 08:30（Asia/Taipei）更新。台灣舉辦或與台灣相關的研討會／工作坊：基礎架構與雲端（AWS、GCP、Azure）、資訊安全、AI、數位轉型。</p><p class="meta" id="c-events"></p></article>
@@ -12,10 +12,10 @@
 <article class="card"><h3><a href="vendors.html">供應商／產品情報</a></h3>
 <p>每日 08:30（Asia/Taipei）更新。SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、Fortinet FortiGate、Palo Alto Networks 的服務健康、產品更新與安全公告。</p><p class="meta" id="c-vendors"></p></article>
 </div></main>
-<footer>產品與來源清單以 repo 內 config/sources.json 版本控管；新增/移除方式見 README.md。</footer>
+<footer>資料來源：官方公告與公開來源，每筆附來源連結。</footer>
 <script>
 for(const [id,file] of [["c-events","data/events.json"],["c-vulns","data/vulns.json"],["c-vendors","data/vendors.json"]]){
  fetch(file,{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  document.getElementById(id).textContent=`共 ${d.count} 筆｜更新：${d.generated_at}`+(d.stale?"（抓取失敗，顯示上次資料）":"");
- }).catch(()=>{document.getElementById(id).textContent="資料載入失敗";});}
+  document.getElementById(id).textContent=`共 ${d.count} 筆｜更新：${d.generated_at}`+(d.stale?"（顯示最近一次更新資料）":"");
+ }).catch(()=>{document.getElementById(id).textContent="資料暫時無法載入";});}
 </script></body></html>

@@ -74,18 +74,17 @@ GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整�
 存在瀏覽器 localStorage，下次開啟沿用。
 
 - 清單設定：`config/watched-products.json`，每項 `{id, name, keywords[]}`。
-  初始清單：SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、
-  Fortinet FortiGate、Palo Alto Networks。
+  目前清單（14 項）：SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、
+  Fortinet FortiGate、Palo Alto Networks、微軟、Windows、Linux、CISCO、Radware。
+  「微軟」為較廣類別，會同時命中 Microsoft 365／Azure 相關項目。
 - 對應（mapping）規則：關鍵字不分大小寫、子字串包含即命中。漏洞頁比對
   受影響產品（`affected`）與白話說明（`ai_summary`）；供應商頁比對產品欄位
   （`product`）。例如 VMware 以 `vmware`/`vcenter`/`esxi`/`vsphere` 命中，
   Fortinet FortiGate 以 `fortigate`/`fortios`/`fortinet` 命中。關鍵字太短
   （如 `sap`、`aws`）可能誤命中其他文字，調整時請留意。
-- 維護方式：開 `manage.html`（關注產品維護）可新增/刪除產品、編輯名稱與
-  關鍵字，草稿存在瀏覽器 localStorage。靜態站無法直接儲存：按「產生 JSON」
-  後複製或下載，把內容 commit 到 repo 的 `config/watched-products.json`
-  （維護頁附 GitHub 編輯連結），或交給 Muse 代為更新；commit 後 Pages
-  重新部署即生效，兩頁篩選共用同一份清單。
+- 維護方式：關注產品清單由 Muse 維護（公開網站不提供維護頁）。需要新增/
+  移除產品或調整關鍵字時告知 Muse，更新 `config/watched-products.json`
+  並上傳後，兩頁篩選共用同一份清單。
 
 ## 資料處理規則
 
@@ -93,7 +92,7 @@ GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整�
   供應商以（來源連結＋標題）去重。
 - 過期：活動日期早於當日（Asia/Taipei）即下架；供應商僅保留近 14 天、每來源最多 10 筆。
 - 缺漏欄位：一律顯示「未提供」。KEV 目錄本身不提供 CVSS，不補造；合併 NVD 後才顯示。
-- 抓取失敗：單一來源失敗在頁面來源狀態標示「✗ 抓取失敗」與錯誤訊息；
+- 抓取失敗：單一來源失敗在頁面以中性文字標示「部分來源暫時無法取得」；
   全部失敗時保留舊資料、標記 stale，workflow 仍可 commit 狀態變化但不會把空資料當成功。
 - 呈現欄位：不收錄英文敘述（NVD/KEV description、RSS summary）與通用影響/行動套話；
   白話中文說明由 Muse 分析後寫入 `ai_summary`，具體處置才寫 `ai_action`，
