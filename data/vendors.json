@@ -1,0 +1,843 @@
+{
+  "generated_at": "2026-12-17 00:41:07 UTC+08:00",
+  "timezone": "Asia/Taipei",
+  "stale": false,
+  "source_status": [
+    {
+      "id": "sap-news",
+      "name": "SAP｜SAP News（官方新聞）",
+      "status": "ok",
+      "detail": "近 14 天 10 筆"
+    },
+    {
+      "id": "m365-health",
+      "name": "Microsoft 365｜Microsoft 365 服務健康狀態 RSS",
+      "status": "ok",
+      "detail": "近 14 天 1 筆"
+    },
+    {
+      "id": "m365-blog",
+      "name": "Microsoft 365｜Microsoft 365 Blog（官方）",
+      "status": "ok",
+      "detail": "近 14 天 0 筆"
+    },
+    {
+      "id": "azure-health",
+      "name": "Microsoft Azure｜Azure 狀態 RSS（官方）",
+      "status": "ok",
+      "detail": "近 14 天 0 筆"
+    },
+    {
+      "id": "azure-blog",
+      "name": "Microsoft Azure｜Azure Blog（官方）",
+      "status": "ok",
+      "detail": "近 14 天 2 筆"
+    },
+    {
+      "id": "gcp-incidents",
+      "name": "Google Cloud (GCP)｜Google Cloud 狀態事件 JSON（官方）",
+      "status": "ok",
+      "detail": "近 14 天 0 筆"
+    },
+    {
+      "id": "gcp-blog",
+      "name": "Google Cloud (GCP)｜Google Cloud Blog（官方）",
+      "status": "ok",
+      "detail": "近 14 天 10 筆"
+    },
+    {
+      "id": "aws-health",
+      "name": "AWS｜AWS 服務健康 RSS（官方）",
+      "status": "ok",
+      "detail": "近 14 天 0 筆"
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS｜AWS What's New RSS（官方）",
+      "status": "ok",
+      "detail": "近 14 天 10 筆"
+    },
+    {
+      "id": "vmware-blog",
+      "name": "VMware（Broadcom）｜VMware Blog（官方）",
+      "status": "ok",
+      "detail": "近 14 天 10 筆"
+    },
+    {
+      "id": "omnissa-blog",
+      "name": "Omnissa｜Omnissa Blog（官方，2026-12-17 驗證時連線失敗，保留並標示抓取狀態）",
+      "status": "failed",
+      "detail": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "id": "fortinet-psirt",
+      "name": "Fortinet FortiGate｜Fortinet PSIRT 安全公告 RSS（官方）",
+      "status": "ok",
+      "detail": "近 14 天 10 筆"
+    },
+    {
+      "id": "paloalto-advisories",
+      "name": "Palo Alto Networks｜Palo Alto Networks 安全公告 RSS（官方）",
+      "status": "ok",
+      "detail": "近 14 天 10 筆"
+    },
+    {
+      "id": "paloalto-blog",
+      "name": "Palo Alto Networks｜Palo Alto Networks Blog（官方）",
+      "status": "ok",
+      "detail": "近 14 天 5 筆"
+    }
+  ],
+  "count": 68,
+  "items": [
+    {
+      "date": "2026-12-17",
+      "product": "Microsoft 365",
+      "category": "服務健康",
+      "title": "Microsoft Admin Center",
+      "summary": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference&nbsp; https://www.twitter.com/MSFT365Status &nbsp;for additional insights into widespread, active…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "確認本公司是否使用受影響服務/區域；若受影響，通知使用者並追蹤官方狀態頁至恢復。",
+      "source_url": "https://status.cloud.microsoft/",
+      "source_name": "Microsoft 365 服務健康狀態 RSS"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
+      "summary": "At the wind energy pioneer, behind every turbine installation is an HR function.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Accelerating research and scientific discovery in the agentic era",
+      "summary": "In the high-stakes world of research, the most precious resource isn't funding or lab space – it’s time. For decades, the public sector and higher education institutions have operated as the primary engine for global innovation. Yet today, researchers confront a troubling reality…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Advancing sovereign hyperscaler innovation in Germany",
+      "summary": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK) , where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an exi…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+      "summary": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experi…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+      "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings thr…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+      "summary": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recom…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+      "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Optimizing token usage with semantic caching",
+      "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consiste…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+      "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and li…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+      "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certificates when they need them, including during demand spikes from employee sign-ins…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+      "summary": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Using these APIs, you can programmatically create, view, approve, reject, and canc…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+      "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+      "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get agg…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Direct Connect announces new location near Santiago, Chile",
+      "summary": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except tho…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Deadline Cloud now supports multi-region fleets",
+      "summary": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Architectural Enhancements in Streaming Data Ingestion: What’s New in Tanzu Greenplum Streaming Server",
+      "summary": "Ingesting large streams of real-time data into your analytical database is only half the battle; doing it without exhausting database connections, over-provisioning compute, or sacrificing internal security is the real challenge. That’s why data engineers running high-throughput…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/tanzu/architectural-enhancements-in-streaming-data-ingestion-whats-new-in-tanzu-greenplum-streaming-server/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Stretched clusters on VMware Cloud on AWS now run vSAN ESA",
+      "summary": "With the latest VMware Cloud on AWS release, the vSAN Express Storage Architecture (ESA) is now supported on stretched clusters. vSAN ESA is available on i4i.metal and i7i.metal-24xl instance types for newly deployed stretched cluster software-defined data centers (SDDCs) and for…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/stretched-clusters-on-vmware-cloud-on-aws-now-run-vsan-esa/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Kerberos Integrated Authentication for vCenter Server Using VCF PowerCLI",
+      "summary": "VMware Cloud Foundation (VCF) Single Sign-On (SSO) supports multiple identity providers, giving organizations the flexibility to choose an authentication mechanism that aligns with their enterprise identity and security requirements. For automation and programmatic workflows, VCF…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/kerberos-integrated-authentication-for-vcenter-server-using-vcf-powercli/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend",
+      "summary": "Microsoft released the December 8 .NET Framework update, and a public proof of concept appeared the same day. Exploitation in the wild was seen on December 9, and CISA added CVE-2026-142748 (NemesIIS) to the KEV catalog that day with a federal deadline of December 12. The flaw wa…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/load-balancing/2026/12/15/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Event-Driven Security Automation: Enhancing Workload Security in the AI Era",
+      "summary": "Attackers now run reconnaissance in seconds, exploit in minutes, and move laterally before anyone detects them. Meanwhile, a security configuration on your workload slips out of place. SSH gets switched on, a sudoers file is edited, or an endpoint detection and response (EDR) age…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/15/event-driven-security-automation-enhancing-workload-security-in-the-ai-era/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Double Your Host Memory Without Buying Another DIMM",
+      "summary": "Cut Hardware Costs with VMware Cloud Foundation 9.1 Memory Tiering (and the Lab to Prove It)&#160; At a Glance 2X Host Memory Capacity: Pair traditional DRAM (Tier 0) with lower-cost PCIe NVMe SSDs (Tier 1) at the recommended 1:1 ratio to double usable memory and boost VM density…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/15/double-host-memory-without-buying-dimm/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Secure Cloud-Native Kubernetes Supply Chain and Application Delivery on VCF",
+      "summary": "A Production-Ready Blueprint for Cloud-Native Application Delivery with VMware vSphere Kubernetes Service (VKS) Add-ons and Supervisor Services Resources: Broadcom TechDocs — Modern Applications &#124; GitHub — vks-consumption-models/cncf-e2e/connected 10 minute demo by Skand Pur…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/15/secure-cloud-native-kubernetes-supply-chain-and-application-delivery-on-vcf/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-16",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0337",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "The Most Expensive Holiday Gift Is the One Nobody Wants",
+      "summary": "No matter how intelligent technology gets, customers will always find ways to surprise us.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "Meyer Turku Sets Course for SAP Cloud ERP",
+      "summary": "The move enables new growth opportunities and provides the ship builder with stronger capabilities to develop its business.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "From Lean to everyday QA: Formal methods for technical docs",
+      "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "How to run governed BigQuery forecasting from Google Antigravity",
+      "summary": "Forecasting on warehouse data often means switching between your code editor, the BigQuery console, CSV exports, and a custom forecasting script. The shortcut, pasting a sensitive schema into an unmanaged chat, is worse because your data leaves the controls that your organization…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
+      "source_name": "Google Cloud Blog（官方）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+      "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Das…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+      "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings &gt; Tax and invoices. Sellers can now manage their tax summa…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+      "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage in…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+      "source_name": "AWS What's New RSS（官方）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Save the Registration Date for Las Vegas",
+      "summary": "If your calendar rhythm usually involves heading to the desert in the late summer, it is time for a quick update. The VMware Explore 2027 flagship event is moving to the spring. Join us at VMware Explore Las Vegas &#124; Resorts WorldMay 10 – 13, 2027 While the season and the ven…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/explore/save-the-registration-date/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "VCFにおける耐量子計算機暗号（PQC）：最新アップデート",
+      "summary": "本ブログ記事は、2026年12月4日にVMware Cloud Foundation（VCF）公式ブログで公開された「Cryptography in VMware Cloud Foundation: An Update」の翻訳版です。 量子コンピュータやAIの急速な進化に伴い、暗号技術の刷新（耐量子計算機暗号：PQCへの移行）は、もはや遠い未来の課題ではなくなりつつあります。日本国内でも金融機関や重要インフラを中心に「2030年問題」を見据えた対応が進む中、「既存のVMware環境はどこまで安全なのか？」「インフラ担当者は今から何を準備すべきか？」と疑問…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-cryptography-vcf-update.html",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+      "summary": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Chained Upgrades in VMware vSphere Kubernetes Service 3.8",
+      "summary": "Kubernetes moves quickly, and keeping up is a constant job. A new minor release ships about three times a year, roughly every four months, and the project maintains release branches for only the three most recent minor releases. Each one receives about 14 months of upstream patch…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8/",
+      "source_name": "VMware Blog（官方）"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "SSHole password authentication bypass (CVE-2026-123158)",
+      "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of ac…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-11",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
+      "summary": "The award is earned through authentic, verified customer feedback.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
+      "summary": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our researchers are advancing enterprise AI.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
+      "summary": "WALLDORF — The company now has a scalable, data-driven system.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical work…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "source_name": "Azure Blog（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Out-of-bound write",
+      "summary": "CVSSv3 Score: 7.7 An Out-of-bounds Write vulnerability [CWE-787] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests. Revised on 2026-12-10 00:00:00",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "產品更新",
+      "title": "When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible",
+      "summary": "Every student deserves a safe digital learning environment. Every teacher should be able to embrace new technologies without worrying about cybersecurity. And every school should be able to afford the foundational perimeter &#8230; The post When Cyber Shifts at AI Speed: Why Pris…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/",
+      "source_name": "Palo Alto Networks Blog（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+      "summary": "Joint customers have a production-ready path to accelerate their migration programs.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "Promocean Puts AI to Work on Procurement with SAP Business AI",
+      "summary": "Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
+      "summary": "WALLDORF — The European leader in building energy services will scale AI-driven innovation.",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
+      "source_name": "SAP News（官方新聞）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
+      "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker me…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Path confusion vulnerability in GUI",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-14 00:00:00",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Incorrect comparison in clusterd",
+      "summary": "CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability [CWE-697] in FortiManager, FortiAnalyzer, FortiManager Cloud, FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests.Note that FortiManager and FortiManager C…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Missing release of memory after effective lifetime in iked",
+      "summary": "CVSSv3 Score: 7.5 A Missing Release of Memory after Effective Lifetime[CWE-401] vulnerability in FortiOS may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests, if IKE-over-TLS is enabled (disabled by default) Revised on 2026-12-10 00:00:00",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Authentication bypass in administrative interface",
+      "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on For…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Denial of service in the SSLVPN",
+      "summary": "CVSSv3 Score: 5.9 An excessive iteration vulnerability [CWE-834] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned F…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Improper authentication in OFTP",
+      "summary": "CVSSv3 Score: 8.3 An improper authentication vulnerability [CWE-287] in FortiManager, FortiAnalyzer may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests. Revised on 2026-12-09 00:00:00",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Fortinet FortiGate",
+      "category": "安全公告",
+      "title": "Improper input validation in Windows Agent Templates",
+      "summary": "CVSSv3 Score: 2.2 An improper input validation vulnerability [CWE-20] in FortiSIEM Windows Agent templates may allow an authenticated attacker to submit invalid parameters via proxied requests. Revised on 2026-12-09 00:00:00",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Palo Alto Networks",
+      "category": "產品更新",
+      "title": "UK NCAP: A New Era of Collective Defence",
+      "summary": "The UK National Cyber Action Plan (NCAP), arrives at a watershed moment for national resilience. Alongside the 10th anniversary of the National Cyber Security Centre in October and the progression of the &#8230; The post UK NCAP: A New Era of Collective Defence appeared first on…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/",
+      "source_name": "Palo Alto Networks Blog（官方）"
+    },
+    {
+      "date": "2026-12-09",
+      "product": "Palo Alto Networks",
+      "category": "產品更新",
+      "title": "Built-in Protection: How Australia’s Public Safety Legacy and Proposed New AI Laws Offer a Global Blueprint for Cyber Defence",
+      "summary": "The security challenges posed by autonomous artificial intelligence can seem daunting, until you consider how societies have successfully navigated high-stakes technological shifts in the past. Take the automobile. As car ownership surged &#8230; The post Built-in Protection: How…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence/",
+      "source_name": "Palo Alto Networks Blog（官方）"
+    },
+    {
+      "date": "2026-12-08",
+      "product": "Palo Alto Networks",
+      "category": "產品更新",
+      "title": "The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric",
+      "summary": "When five sales reps and their customers called me in a single morning with questions about what they needed to do about ARTEX, it became clear the conversation had profoundly changed. Until &#8230; The post The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric/",
+      "source_name": "Palo Alto Networks Blog（官方）"
+    },
+    {
+      "date": "2026-12-03",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "source_name": "Azure Blog（官方）"
+    },
+    {
+      "date": "2026-12-03",
+      "product": "Palo Alto Networks",
+      "category": "產品更新",
+      "title": "Securing Critical National Infrastructure in the Age of Hybrid Warfare",
+      "summary": "In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in &#8230; The post Securing Cr…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/",
+      "source_name": "Palo Alto Networks Blog（官方）"
+    }
+  ],
+  "filter_note": "收錄近 14 天、每來源最多 10 筆。定價/生命週期變更若官方未以 RSS 發布，可能不在此列，請見 README 的手動連結。"
+}
