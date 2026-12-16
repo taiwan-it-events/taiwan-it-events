@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from common import TAIPEI, dedupe, field, parse_date  # noqa: E402
 from fetch_events import process_events  # noqa: E402
 from fetch_vendors import parse_rss  # noqa: E402
-from fetch_vulns import kev_items, merge, nvd_items  # noqa: E402
+from fetch_vulns import kev_items, merge, nvd_items, severity_label  # noqa: E402
 
 
 class TestDates(unittest.TestCase):
@@ -70,6 +70,20 @@ class TestVulns(unittest.TestCase):
         self.assertEqual(len(merged), 1)  # 同 CVE 合併不重複
         self.assertIn("9.8", merged[0]["cvss"])  # CVSS 由 NVD 補上
         self.assertIn("KEV", merged[0]["kind"])
+        self.assertEqual(merged[0]["cvss_score"], 9.8)  # 合併補上分數
+        self.assertEqual(merged[0]["severity"], "重大")  # 與白話嚴重程度
+
+    def test_severity_label_mapping(self):
+        self.assertEqual(severity_label(10.0), "重大")
+        self.assertEqual(severity_label(9.0), "重大")
+        self.assertEqual(severity_label(8.9), "高")
+        self.assertEqual(severity_label(7.0), "高")
+        self.assertEqual(severity_label(6.9), "中")
+        self.assertEqual(severity_label(4.0), "中")
+        self.assertEqual(severity_label(3.9), "低")
+        self.assertEqual(severity_label(0.1), "低")
+        self.assertEqual(severity_label(0), "無")
+        self.assertIsNone(severity_label(None))  # 無分數不顯示、不臆測
 
 
 class TestVendors(unittest.TestCase):

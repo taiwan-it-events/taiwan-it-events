@@ -116,10 +116,32 @@ class TestAnalyze(AnalyzeTestBase):
         prompt = analyze.build_prompt(ITEM)
         self.assertIn("只能根據這些欄位", prompt)
         self.assertIn("CVE-2026-0001", prompt)
+        # 白話說明四要素與具體行動/缺修補版本時的固定說法
+        for phrase in ("白話", "這是什麼漏洞", "影響誰", "攻擊者能做什麼",
+                       "已被實際攻擊利用", "來源未提供修補版本，請查原廠公告"):
+            self.assertIn(phrase, prompt)
         self.assertEqual(analyze.parse_response(GOOD)["action"], "儘速更新至修補版本。")
         self.assertIsNone(analyze.parse_response({"candidates": []}))
         self.assertIsNone(analyze.parse_response(
             {"candidates": [{"content": {"parts": [{"text": "不是 JSON"}]}}]}))
+
+    def test_prompt_version_invalidates_vulns_cache_only(self):
+        # 舊版（vulns prompt v1）快取鍵在現行 v2 下不命中 → 重新呼叫 API 重產
+        with mock.patch.dict(analyze.PROMPT_VERSIONS, {"vulns": 1}):
+            old_key = analyze.cache_key(ITEM, "vulns")
+        self.assertNotEqual(old_key, analyze.cache_key(ITEM, "vulns"))
+        cache = {old_key: {"summary": "舊版摘要", "action": "舊行動",
+                           "model": "m", "generated_at": "2026-12-16 00:00:00 CST"}}
+        status, _ = analyze.analyze_file(
+            "data/vulns.json", cache, "test-key", 40,
+            opener=fake_opener(GOOD), sleep=lambda s: None)
+        self.assertEqual(status["called"], 1)
+        self.assertEqual(status["cached"], 0)
+        self.assertIn("遠端程式碼執行", self.read()["items"][0]["ai_summary"])
+        # vendors 版本未變：同項目在 vendors 區塊的鍵不因 vulns 改版而變
+        self.assertEqual(analyze.PROMPT_VERSIONS["vendors"], 1)
+        self.assertNotEqual(analyze.cache_key(ITEM, "vendors"),
+                            analyze.cache_key(ITEM, "vulns"))
 
 
 if __name__ == "__main__":
