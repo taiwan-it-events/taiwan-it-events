@@ -1,3 +1,5 @@
+# 已停用（2026-12-17）：改由 Muse 排程爬取+分析+上傳，GitHub Pages 僅呈現。
+# 本 workflow 已在 repo Actions 設定停用，保留檔案供參考，勿重新啟用（會花 Gemini API 費用）。
 name: 每日更新（研討會＋供應商情報）
 # 每日台灣時間 08:00 = UTC 00:00
 on:
