@@ -18,9 +18,17 @@ async function loadSection(jsonPath,renderItem){
   const box=document.getElementById("search");
   if(box)box.addEventListener("input",()=>draw(box.value.trim().toLowerCase()));
 }
-function row(label,value){return `<p><span class="label">${esc(label)}：</span>${value}</p>`}function aiBlock(i,label){
+function row(label,value){return `<p><span class="label">${esc(label)}：</span>${value}</p>`}// 通用套話/無具體處置的 ai_action 不顯示（只呈現具體、依來源的處置）
+const GENERIC_ACTION=["來源未提供","來源未說明","無法判斷","依來源連結","確認本公司",
+  "評估是否影響","盤點是否使用","請查原廠公告","以廠商公告為準"];
+function concreteAction(i){
+  const a=(i.ai_action||"").trim();
+  return a&&!GENERIC_ACTION.some(g=>a.includes(g))?a:"";
+}
+function aiBlock(i){
   if(!i.ai_summary)return "";
-  return `<div class="ai"><p><span class="label">${esc(label||"AI 摘要")}（Gemini，僅依來源文字）：</span>${esc(i.ai_summary)}</p>`+
-    (i.ai_action?`<p><span class="label">AI 建議行動：</span>${esc(i.ai_action)}</p>`:"")+
-    `<p class="meta">AI 分析產生時間：${esc(i.ai_generated_at||"未提供")}｜模型：${esc(i.ai_model||"未提供")}｜請以來源連結原文為準</p></div>`;
+  const act=concreteAction(i);
+  return `<div class="ai"><p><span class="label">白話說明（僅依來源文字）：</span>${esc(i.ai_summary)}</p>`+
+    (act?`<p><span class="label">具體處置：</span>${esc(act)}</p>`:"")+
+    (i.ai_generated_at?`<p class="meta">說明更新時間：${esc(i.ai_generated_at)}｜請以來源連結原文為準</p>`:"")+"</div>";
 }
