@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17 01:22:59 UTC+08:00",
+  "generated_at": "2026-12-17 00:40:42 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
     {
       "id": "curated",
-      "name": "人工核實活動清單 config/events.json",
+      "name": "活動清單",
       "status": "ok",
       "detail": "收錄 8 筆，移除 0 筆（過期/無法核實）"
     }

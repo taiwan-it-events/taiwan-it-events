@@ -65,7 +65,7 @@
     },
     {
       "id": "omnissa-blog",
-      "name": "Omnissa｜Omnissa Blog（官方，2026-12-17 驗證時連線失敗，保留並標示抓取狀態）",
+      "name": "Omnissa｜Omnissa Blog（官方）",
       "status": "failed",
       "detail": "RemoteDisconnected: Remote end closed connection without response"
     },
@@ -635,5 +635,5 @@
       "source_name": "Palo Alto Networks Blog（官方）"
     }
   ],
-  "filter_note": "收錄近 14 天、每來源最多 10 筆。定價/生命週期變更若官方未以 RSS 發布，可能不在此列，請見 README 的手動連結。"
+  "filter_note": "收錄近 14 天公告。"
 }

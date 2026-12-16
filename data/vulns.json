@@ -1299,5 +1299,5 @@
       "ai_generated_at": "2026-12-17 01:58:22 UTC+08:00"
     }
   ],
-  "filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示；標「已知遭利用」者為 CISA 確認已被實際攻擊利用，請優先處理。"
+  "filter_note": "收錄 CISA KEV 最近收錄與 NVD 近 7 天 CVSS≥9.0 之 CVE；標示「已知遭利用」者經 CISA 確認已被實際攻擊利用。"
 }
