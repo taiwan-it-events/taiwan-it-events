@@ -1,0 +1,21 @@
+// 共用渲染：讀 data/*.json，顯示更新時間、來源狀態（失敗如實標示）、關鍵字搜尋。
+function esc(s){return String(s??"未提供").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function link(url,text){return url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text||url)}</a>`:esc(text||"未提供")}
+async function loadSection(jsonPath,renderItem){
+  const meta=document.getElementById("meta"),status=document.getElementById("status"),
+        grid=document.getElementById("grid"),note=document.getElementById("note");
+  let data;
+  try{const r=await fetch(jsonPath,{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);data=await r.json();}
+  catch(e){meta.innerHTML=`<span class="stale">資料載入失敗：${esc(e.message)}</span>`;return;}
+  meta.innerHTML=`資料更新時間：${esc(data.generated_at)}（Asia/Taipei）｜共 ${data.count} 筆`+
+    (data.stale?`｜<span class="stale">⚠ 本次抓取全部失敗，以下為上次成功資料（stale）</span>`:"");
+  if(note&&(data.filter_note||data.kve_note))note.textContent=[data.filter_note,data.kve_note].filter(Boolean).join(" ");
+  status.innerHTML="<strong>來源狀態</strong><br>"+(data.source_status||[]).map(s=>
+    `<span class="${s.status==="ok"?"ok":"failed"}">${s.status==="ok"?"✓":"✗ 抓取失敗"}</span> ${esc(s.name)}：${esc(s.detail)}`).join("<br>");
+  const draw=q=>{const items=(data.items||[]).filter(i=>!q||JSON.stringify(i).toLowerCase().includes(q));
+    grid.innerHTML=items.length?items.map(renderItem).join(""):"<p>沒有符合的資料。</p>";};
+  draw("");
+  const box=document.getElementById("search");
+  if(box)box.addEventListener("input",()=>draw(box.value.trim().toLowerCase()));
+}
+function row(label,value){return `<p><span class="label">${esc(label)}：</span>${value}</p>`}
