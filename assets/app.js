@@ -1,6 +1,4 @@
-// 共用渲染：讀 data/*.json，顯示更新時間、來源狀態（失敗如實標示）、關鍵字搜尋。
-// 關注產品篩選：讀 config/watched-products.json，以關鍵字（不分大小寫子字串）
-// 對應（mapping）漏洞受影響產品與供應商產品欄位；維護見 manage.html。
+// 共用渲染與關注產品篩選。
 function esc(s){return String(s??"未提供").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function link(url,text){return url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text||url)}</a>`:esc(text||"未提供")}
 // 回傳文字命中的關注產品名稱陣列（依設定順序）；text 為比對用字串。
@@ -15,7 +13,7 @@ async function loadWatched(){
     if(!r.ok)throw new Error("HTTP "+r.status);
     const d=await r.json();
     return Array.isArray(d.products)?d.products.filter(p=>p&&p.id&&p.name):[];
-  }catch(e){return null;}  // 載入失敗回 null，頁面如實標示、不假裝可篩選
+  }catch(e){return null;}
 }
 // opts.watched: {storageKey, matchText(item)->string} 啟用關注產品篩選列（#filter）。
 async function loadSection(jsonPath,renderItem,opts){
@@ -25,12 +23,12 @@ async function loadSection(jsonPath,renderItem,opts){
         filterEl=document.getElementById("filter");
   let data;
   try{const r=await fetch(jsonPath,{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);data=await r.json();}
-  catch(e){meta.innerHTML=`<span class="stale">資料載入失敗：${esc(e.message)}</span>`;return;}
+  catch(e){meta.innerHTML=`<span class="stale">資料暫時無法載入，請稍後再試。</span>`;return;}
   meta.innerHTML=`資料更新時間：${esc(data.generated_at)}（Asia/Taipei）｜共 ${data.count} 筆`+
-    (data.stale?`｜<span class="stale">⚠ 本次抓取全部失敗，以下為上次成功資料（stale）</span>`:"");
+    (data.stale?`｜<span class="stale">顯示最近一次更新資料</span>`:"");
   if(note&&data.filter_note)note.textContent=data.filter_note;
-  status.innerHTML="<strong>來源狀態</strong><br>"+(data.source_status||[]).map(s=>
-    `<span class="${s.status==="ok"?"ok":"failed"}">${s.status==="ok"?"✓":"✗ 抓取失敗"}</span> ${esc(s.name)}：${esc(s.detail)}`).join("<br>");
+  const failed=(data.source_status||[]).filter(s=>s.status!=="ok");
+  status.innerHTML=failed.length?`<span class="failed">部分來源暫時無法取得：${failed.map(s=>esc(s.name)).join("、")}</span>`:"";
   const items=data.items||[];
   let watched=null,state={only:false,selected:null};
   if(opts.watched){
@@ -43,7 +41,7 @@ async function loadSection(jsonPath,renderItem,opts){
       if(!state.selected)state.selected=watched.map(p=>p.id);
       buildFilter();
     }else if(filterEl){
-      filterEl.innerHTML=`<span class="stale">關注產品清單（config/watched-products.json）載入失敗，篩選功能暫不可用。</span>`;
+      filterEl.innerHTML=`<span class="stale">篩選功能暫時無法使用。</span>`;
     }
   }
   function buildFilter(){
@@ -53,7 +51,7 @@ async function loadSection(jsonPath,renderItem,opts){
       `<label class="filter-master"><input type="checkbox" id="watched-only"${state.only?" checked":""}> 只看關注產品</label>`+
       watched.map(p=>`<label class="filter-item"><input type="checkbox" class="watched-product" value="${esc(p.id)}"${state.selected.includes(p.id)?" checked":""}> ${esc(p.name)}（${counts[p.id]}）</label>`).join("")+
       `<span class="meta" id="filter-count"></span>`+
-      `<span class="meta">關注產品清單可在<a href="manage.html">關注產品維護</a>頁調整。</span>`;
+
     filterEl.querySelector("#watched-only").addEventListener("change",e=>{
       state.only=e.target.checked;save();draw(currentQuery());});
     filterEl.querySelectorAll(".watched-product").forEach(cb=>cb.addEventListener("change",()=>{
@@ -93,8 +91,8 @@ function concreteAction(i){
 function aiBlock(i){
   if(!i.ai_summary)return "";
   const act=concreteAction(i);
-  return `<div class="ai"><p><span class="label">白話說明（僅依來源文字）：</span>${esc(i.ai_summary)}</p>`+
+  return `<div class="ai"><p><span class="label">說明：</span>${esc(i.ai_summary)}</p>`+
     (act?`<p><span class="label">具體處置：</span>${esc(act)}</p>`:"")+
-    (i.ai_generated_at?`<p class="meta">說明更新時間：${esc(i.ai_generated_at)}｜請以來源連結原文為準</p>`:"")+"</div>";
+    "</div>";
 }
 if(typeof module!=="undefined"&&module.exports)module.exports={matchWatched,concreteAction,esc};
