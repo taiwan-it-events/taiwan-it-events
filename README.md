@@ -10,23 +10,14 @@ GitHub Pages 靜態網站，由 GitHub Actions 定時更新（不依賴個人電
 | 頁面 | 內容 | 更新排程 |
 |---|---|---|
 | `events.html` 台灣研討會與工作坊 | 台灣舉辦/與台灣相關活動：基礎架構與雲端（AWS、GCP、Azure）、資安、AI、數位轉型 | 每日 08:00 Asia/Taipei（Actions cron `0 0 * * *` UTC） |
-| `vulns.html` CVE／KEV／KVE 漏洞情報 | NVD 近 7 天 CVSS≥9.0 CVE + CISA KEV 最近收錄 30 筆，合併去重 | 每 4 小時（cron `0 */4 * * *`） |
+| `vulns.html` CVE／KEV 漏洞情報 | NVD 近 7 天 CVSS≥9.0 CVE + CISA KEV 最近收錄 30 筆，合併去重 | 每 4 小時（cron `0 */4 * * *`） |
 | `vendors.html` 供應商／產品情報 | SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、Fortinet FortiGate、Palo Alto Networks：服務健康、產品更新、安全公告 | 每日 08:00 Asia/Taipei |
 
 兩個 workflow 也支援 `workflow_dispatch` 手動執行；資料無變更時不 commit。
 
-## KVE 與 KEV 查證結論（2026-12-17）
+## 漏洞情報範圍
 
-兩者是不同系統，本站不混用名稱：
-
-- **KEV** = CISA **Known Exploited Vulnerabilities**（已知遭利用漏洞）目錄，美國 CISA 維護，
-  收錄有可靠證據已遭實際利用的 CVE，官方 JSON feed 公開：
-  `https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json`。本站自動蒐集。
-- **KVE** = **Korea Vulnerabilities and Exposures**，韓國 KISA/KrCERT 管理的漏洞編號系統
-  （格式如 `KVE-2025-0750`），官方入口 https://knvd.krcert.or.kr 。
-  查證結果：KVE 條目多未公開（bug bounty 政策下受影響產品與影響不揭露），
-  **無公開的機器可讀 feed/API**，因此本站**不自動蒐集 KVE、不捏造 KVE 資料**，
-  僅在漏洞頁說明並連結官方入口。若日後 KISA 公開 feed，可在 `config/sources.json` 新增來源。
+本站漏洞區涵蓋 CVE（NIST NVD）與 CISA KEV（Known Exploited Vulnerabilities，已知遭利用漏洞目錄，官方 JSON feed 自動蒐集）；標「已知遭利用」者為 CISA 確認已被實際攻擊利用。
 
 ## 來源清單（2026-12-17 逐一實測）
 
@@ -81,10 +72,14 @@ AI 摘要與建議行動（`ai_summary`/`ai_action`/`ai_model`/`ai_generated_at`
 - 模型：`gemini-3-flash-preview`（可用環境變數 `GEMINI_MODEL` 覆寫），
   以 `x-goog-api-key` header 呼叫 generateContent，要求 JSON 輸出。
 - 標示政策：頁面明確標示「AI 摘要（Gemini，僅依來源文字）」與產生時間/模型，
-  原始來源連結保留；prompt 嚴格限制僅根據來源欄位整理，資訊不足時
-  建議行動寫「來源未說明，無法判斷」。AI 摘要僅供快速閱讀，以原文為準。
-- 快取：`data/ai-cache.json`，以「項目 id＋來源文字欄位雜湊」為鍵；
+  原始來源連結保留；prompt 嚴格限制僅根據來源欄位整理。AI 摘要僅供快速閱讀，以原文為準。
+- 漏洞白話說明：漏洞區 AI 摘要以白話簡易中文說明四件事——這是什麼漏洞、影響誰、
+  攻擊者能做什麼（具體後果）、是否已被實際攻擊利用（KEV 明說）；建議行動須具體
+  （升級版本/修補/停用/查日誌），來源未提供修補版本時寫「來源未提供修補版本，請查原廠公告」。
+- 快取：`data/ai-cache.json`，以「區塊＋prompt 版本＋項目 id＋來源文字欄位雜湊」為鍵；
   來源文字未變不重複呼叫（fetch 每輪重建 items，AI 欄位靠快取還原）。
+  prompt 改版時調高 `scripts/analyze.py` 的 `PROMPT_VERSIONS[區塊]`，該區塊舊分析自動失效重產，
+  其他區塊快取不受影響（漏洞白話版為 vulns prompt v2）。
 - 額度控制：每輪最多 40 次呼叫（`GEMINI_MAX_CALLS`）、間隔 2 秒
   （`GEMINI_PACE_SECONDS`）；達上限餘下項目下輪再分析。
 - 失敗行為：無金鑰時跳過（`analysis_status.status = skipped_no_key`）；
