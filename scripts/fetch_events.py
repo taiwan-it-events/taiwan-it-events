@@ -39,7 +39,7 @@ def process_events(raw_events, today=None):
 def main():
     cfg = load_json("config/events.json", {}) or {}
     items, dropped = process_events(cfg.get("events", []))
-    status = [{"id": "curated", "name": "人工核實活動清單 config/events.json",
+    status = [{"id": "curated", "name": "活動清單",
                "status": "ok", "detail": f"收錄 {len(items)} 筆，移除 {len(dropped)} 筆（過期/無法核實）"}]
     data = write_data("data/events.json", items, status, {"dropped": dropped})
     print(f"events: {data['count']} items, dropped {len(dropped)}")

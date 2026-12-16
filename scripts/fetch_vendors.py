@@ -93,7 +93,7 @@ def main():
                                "status": "failed", "detail": f"{type(e).__name__}: {e}"})
     items = dedupe(items, lambda x: (x["source_url"], x["title"].lower()))
     items.sort(key=lambda x: x["date"], reverse=True)
-    extra = {"filter_note": f"收錄近 {LOOKBACK_DAYS} 天、每來源最多 {MAX_PER_SOURCE} 筆。定價/生命週期變更若官方未以 RSS 發布，可能不在此列，請見 README 的手動連結。"}
+    extra = {"filter_note": f"收錄近 {LOOKBACK_DAYS} 天公告。"}
     data = write_data("data/vendors.json", items, status, extra)
     ok = sum(s["status"] == "ok" for s in status)
     print(f"vendors: {data['count']} items, stale={data['stale']}, sources ok={ok}/{len(status)}")

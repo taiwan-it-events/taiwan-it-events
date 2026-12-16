@@ -153,7 +153,7 @@ def main():
             status.append({"id": src["id"], "name": src["name"], "status": "failed",
                            "detail": f"{type(e).__name__}: {e}"})
     items = merge(kev, nvd)[: params.get("max_items", 50) + params.get("kev_recent", 30)]
-    extra = {"filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示；標「已知遭利用」者為 CISA 確認已被實際攻擊利用，請優先處理。"}
+    extra = {"filter_note": "收錄 CISA KEV 最近收錄與 NVD 近 7 天 CVSS≥9.0 之 CVE；標示「已知遭利用」者經 CISA 確認已被實際攻擊利用。"}
     data = write_data("data/vulns.json", items, status, extra)
     print(f"vulns: {data['count']} items, stale={data['stale']}, "
           f"sources ok={sum(s['status']=='ok' for s in status)}/{len(status)}")
