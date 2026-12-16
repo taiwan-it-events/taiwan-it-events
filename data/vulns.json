@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 00:50:05 UTC+08:00",
+  "generated_at": "2026-12-17 00:40:44 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -1288,5 +1288,14 @@
     }
   ],
   "kve_note": "KVE（Korea Vulnerabilities and Exposures，韓國 KISA/KrCERT）條目多未公開且無公開機器可讀 feed，本站不自動蒐集、不捏造；官方入口：https://knvd.krcert.or.kr",
-  "filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示。"
+  "filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示。",
+  "analysis_status": {
+    "status": "skipped_no_key",
+    "model": "gemini-3-flash-preview",
+    "checked_at": "2026-12-17 00:58:10 UTC+08:00",
+    "cached": 0,
+    "called": 0,
+    "failed": 0,
+    "errors": []
+  }
 }

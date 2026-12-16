@@ -839,5 +839,14 @@
       "source_name": "Palo Alto Networks Blog（官方）"
     }
   ],
-  "filter_note": "收錄近 14 天、每來源最多 10 筆。定價/生命週期變更若官方未以 RSS 發布，可能不在此列，請見 README 的手動連結。"
+  "filter_note": "收錄近 14 天、每來源最多 10 筆。定價/生命週期變更若官方未以 RSS 發布，可能不在此列，請見 README 的手動連結。",
+  "analysis_status": {
+    "status": "skipped_no_key",
+    "model": "gemini-3-flash-preview",
+    "checked_at": "2026-12-17 00:58:10 UTC+08:00",
+    "cached": 0,
+    "called": 0,
+    "failed": 0,
+    "errors": []
+  }
 }
