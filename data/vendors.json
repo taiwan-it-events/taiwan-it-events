@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 00:41:07 UTC+08:00",
+  "generated_at": "2026-12-17 01:23:06 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -67,7 +67,7 @@
       "id": "omnissa-blog",
       "name": "Omnissa｜Omnissa Blog（官方，2026-12-17 驗證時連線失敗，保留並標示抓取狀態）",
       "status": "failed",
-      "detail": "RemoteDisconnected: Remote end closed connection without response"
+      "detail": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
       "id": "fortinet-psirt",
@@ -99,7 +99,116 @@
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "確認本公司是否使用受影響服務/區域；若受影響，通知使用者並追蹤官方狀態頁至恢復。",
       "source_url": "https://status.cloud.microsoft/",
-      "source_name": "Microsoft 365 服務健康狀態 RSS"
+      "source_name": "Microsoft 365 服務健康狀態 RSS",
+      "ai_summary": "此情報指出當 Microsoft 365 管理員無法透過管理中心存取服務健康狀態時，可經由此站點或官方 Twitter 獲取服務問題資訊。來源目前未說明對特定環境的具體影響，需依連結進一步評估。",
+      "ai_action": "確認本公司是否使用受影響服務或區域；若受影響，請通知使用者並追蹤官方狀態頁面直至恢復。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:53 UTC+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+      "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often fo…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud Dataflow 推出排程自動擴充（Schedule-Based Autoscaling）與延遲層級（Latency Tiers）功能。此更新旨在優化串流管線在流量高峰時的擴充效率，解決即時數據處理的延遲或資源過度配置問題。",
+      "ai_action": "評估此更新是否影響現有架構、授權或成本，並於必要時排入變更或採購評估流程。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:59 UTC+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Which ADK runtime control to choose and when",
+      "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "此為 Google Cloud (GCP) 的產品更新，說明如何選擇 ADK 執行階段控制。內容指出 AI 代理程式在從實驗轉向生產環境時，重試機制或錯誤的工具調用可能導致非預期的推論費用與回應延遲。",
+      "ai_action": "評估此更新是否影響現有架構、授權或成本，必要時應排入變更或採購評估程序。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:05 UTC+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "The best of Cyber Defense Summit 2026, now on demand",
+      "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 提供 2026 年網路防禦峰會的回顧內容，探討威脅者如何利用自動化代理網路在六小時內入侵系統。此內容旨在協助資安人員掌握最新威脅趨勢並提升防禦能力。",
+      "ai_action": "評估峰會內容是否涉及現有架構、授權或成本之變動，並視需求排入後續的變更或採購評估。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:12 UTC+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+      "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "此情報介紹 Google Cloud 的 borderless Lakehouse 架構，說明 Moloco 如何利用該技術每日處理超過一兆次廣告競價請求與六十億個事件。該方案旨在解決海量數據攝取時，在查詢速度、管線穩定性與儲存成本之間的工程權衡問題。",
+      "ai_action": "評估此架構是否影響公司現有架構、授權或成本，並於必要時將其排入變更或採購評估流程。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:18 UTC+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+      "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database , Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud .…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 推出新功能，讓 Gemini 代理程式能透過 ADK、MCP 與 A2UI 連接至 Oracle Autonomous AI Database、Exadata 等多種 Oracle 資料庫服務。此更新旨在協助企業整合分散於不同 Oracle 系統的資料。",
+      "ai_action": "評估此更新是否影響現有架構、授權或成本，並於必要時排入變更或採購評估。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:23 UTC+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 推出在 Google Antigravity 中以團隊形式運行 Swarm 與 Orchestrator 的功能，支援測試多代理工作流與 Gemini 4 Neon 等新模型。此更新旨在協助開發者將新模型與工作流應用於實際工作中。",
+      "ai_action": "評估是否影響現有架構、授權或成本；必要時排入變更或採購評估。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:29 UTC+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "product": "VMware（Broadcom）",
+      "category": "產品更新",
+      "title": "Getting Started with AI infrastructure quickstart in VCF",
+      "summary": "Part 1 of the AI infrastructure quickstart series: what is AI infrastructure quickstart and how to deploy its VMware vCenter plug-in. Every enterprise AI project eventually reaches the same practical question: how do we turn a collection of GPU servers, networks, storage, and sof…",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
+      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started/",
+      "source_name": "VMware Blog（官方）",
+      "ai_summary": "本情報為 VMware Cloud Foundation (VCF) 的產品更新，介紹 AI 基礎架構快速啟動（AI infrastructure quickstart）系列及其 vCenter 外掛程式的部署方式。其目的在於協助企業將 GPU 伺服器、網路與儲存設備整合為 AI 專案所需的基礎設施。",
+      "ai_action": "建議 IT 主管評估此更新是否影響現有架構、授權或成本，並視需求排入變更或採購評估流程。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:36 UTC+08:00"
     },
     {
       "date": "2026-12-16",
@@ -110,7 +219,11 @@
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
       "source_url": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
-      "source_name": "SAP News（官方新聞）"
+      "source_name": "SAP News（官方新聞）",
+      "ai_summary": "本情報為 SAP 產品更新，介紹風能企業 Enercon 如何透過企業服務管理（ESM）優化其人力資源（HR）服務交付流程。該案例展示了 HR 功能在支援大型設備安裝中的角色。",
+      "ai_action": "評估此更新是否影響現有架構、授權或成本，並視需求排入變更或採購評估流程。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:41 UTC+08:00"
     },
     {
       "date": "2026-12-16",
@@ -121,7 +234,11 @@
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
       "source_url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
-      "source_name": "Google Cloud Blog（官方）"
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 發布關於在代理時代（agentic era）加速研究與科學發現的產品更新。該更新主要針對公共部門與高等教育機構，旨在解決研究人員面臨的時間資源挑戰並推動全球創新。",
+      "ai_action": "評估此更新是否影響現有架構、授權或成本，並於必要時排入變更或採購評估流程。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:48 UTC+08:00"
     },
     {
       "date": "2026-12-16",
@@ -132,7 +249,11 @@
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
       "source_url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
-      "source_name": "Google Cloud Blog（官方）"
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 與 Thales 在德國推動主權超大規模雲端創新，旨在提供超越在地資料儲存的可稽核營運獨立性。此更新為繼法國 S3NS 藍圖後的另一里程碑，強化數位主權相關功能。",
+      "ai_action": "評估此更新是否影響現有架構、授權或成本，必要時排入變更或採購評估。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:26:54 UTC+08:00"
     },
     {
       "date": "2026-12-16",
@@ -143,7 +264,11 @@
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
       "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-      "source_name": "Google Cloud Blog（官方）"
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 的 Agents CLI 更新，支援 LangGraph、Claude Agent SDK 及自定義 Hook，並提供 Python、Go 等多種語言範本。此更新旨在協助開發團隊在不統一框架的情況下，更彈性地建構與運行 AI Agent。",
+      "ai_action": "評估此更新是否影響現有的 AI 開發架構、授權或成本，必要時請排入變更或採購評估流程。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:27:00 UTC+08:00"
     },
     {
       "date": "2026-12-16",
@@ -154,51 +279,33 @@
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
       "source_url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
-      "source_name": "Google Cloud Blog（官方）"
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "此為 Google Cloud 的產品更新，探討如何優化網站內容以因應 AI 爬蟲與 LLM 驅動的搜尋引擎。內容指出傳統 SEO 模式正在改變，網站需調整以利 AI 助理讀取資訊。",
+      "ai_action": "評估此更新是否影響現有架構、授權或成本，並視需求排入變更或採購評估。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:27:06 UTC+08:00"
     },
     {
       "date": "2026-12-16",
-      "product": "Google Cloud (GCP)",
+      "product": "AWS",
       "category": "產品更新",
-      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
-      "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings thr…",
+      "title": "AWS Security Hub now includes core capabilities at no additional charge",
+      "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essent…",
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
-      "source_name": "Google Cloud Blog（官方）"
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+      "source_name": "AWS What's New RSS（官方）"
     },
     {
       "date": "2026-12-16",
-      "product": "Google Cloud (GCP)",
+      "product": "AWS",
       "category": "產品更新",
-      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
-      "summary": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recom…",
+      "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+      "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently access…",
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
-      "source_name": "Google Cloud Blog（官方）"
-    },
-    {
-      "date": "2026-12-16",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
-      "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can…",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
-      "source_name": "Google Cloud Blog（官方）"
-    },
-    {
-      "date": "2026-12-16",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "Optimizing token usage with semantic caching",
-      "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consiste…",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
-      "source_name": "Google Cloud Blog（官方）"
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+      "source_name": "AWS What's New RSS（官方）"
     },
     {
       "date": "2026-12-16",
@@ -389,25 +496,14 @@
     },
     {
       "date": "2026-12-15",
-      "product": "Google Cloud (GCP)",
+      "product": "Microsoft Azure",
       "category": "產品更新",
-      "title": "From Lean to everyday QA: Formal methods for technical docs",
-      "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair…",
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog .",
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
-      "source_name": "Google Cloud Blog（官方）"
-    },
-    {
-      "date": "2026-12-15",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "How to run governed BigQuery forecasting from Google Antigravity",
-      "summary": "Forecasting on warehouse data often means switching between your code editor, the BigQuery console, CSV exports, and a custom forecasting script. The shortcut, pasting a sensitive schema into an unmanaged chat, is worse because your data leaves the controls that your organization…",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
-      "source_name": "Google Cloud Blog（官方）"
+      "source_url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "source_name": "Azure Blog（官方）"
     },
     {
       "date": "2026-12-15",
@@ -418,28 +514,6 @@
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
       "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
-      "source_name": "AWS What's New RSS（官方）"
-    },
-    {
-      "date": "2026-12-15",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-      "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings &gt; Tax and invoices. Sellers can now manage their tax summa…",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
-      "source_name": "AWS What's New RSS（官方）"
-    },
-    {
-      "date": "2026-12-15",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
-      "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage in…",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
       "source_name": "AWS What's New RSS（官方）"
     },
     {
@@ -474,17 +548,6 @@
       "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
       "source_url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
       "source_name": "SAP News（官方新聞）"
-    },
-    {
-      "date": "2026-12-14",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "Chained Upgrades in VMware vSphere Kubernetes Service 3.8",
-      "summary": "Kubernetes moves quickly, and keeping up is a constant job. A new minor release ships about three times a year, roughly every four months, and the project maintains release branches for only the three most recent minor releases. Each one receives about 14 months of upstream patch…",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8/",
-      "source_name": "VMware Blog（官方）"
     },
     {
       "date": "2026-12-14",
@@ -578,33 +641,11 @@
       "date": "2026-12-10",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-      "summary": "未提供",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
       "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
       "summary": "未提供",
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-      "summary": "未提供",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
     },
     {
@@ -622,22 +663,44 @@
       "date": "2026-12-10",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
       "summary": "未提供",
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
     },
     {
       "date": "2026-12-10",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
       "summary": "未提供",
       "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
       "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
+      "summary": "未提供",
+      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
+      "action": "盤點是否使用受影響產品/版本，依公告評估更新或緩解時程。",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0341",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）"
     },
     {
@@ -818,17 +881,6 @@
     },
     {
       "date": "2026-12-03",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft…",
-      "impact": "來源未說明對本公司環境的影響，需依來源連結評估（是否使用受影響服務/版本）。",
-      "action": "評估是否影響現有架構、授權或成本；必要時排入變更/採購評估。",
-      "source_url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "source_name": "Azure Blog（官方）"
-    },
-    {
-      "date": "2026-12-03",
       "product": "Palo Alto Networks",
       "category": "產品更新",
       "title": "Securing Critical National Infrastructure in the Age of Hybrid Warfare",
@@ -843,9 +895,9 @@
   "analysis_status": {
     "status": "partial",
     "model": "gemini-3-flash-preview",
-    "checked_at": "2026-12-17 01:18:35 UTC+08:00",
+    "checked_at": "2026-12-17 01:27:08 UTC+08:00",
     "cached": 0,
-    "called": 0,
+    "called": 13,
     "failed": 0,
     "errors": [
       "已達每輪呼叫上限，餘下項目下輪再分析"

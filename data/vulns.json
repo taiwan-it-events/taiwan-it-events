@@ -1028,7 +1028,11 @@
       "due_date": "2026-12-13",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "JetBrains TeamCity 存在授權繞過漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可藉此冒充並接管授權的建置代理（build agent），進而攔截建置程序。",
+      "ai_action": "應依照廠商指示進行緩解，評估資產的網路暴露風險，並於 2026 年 12 月 13 日前完成修補或遵循相關安全指引。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:10 UTC+08:00"
     },
     {
       "id": "CVE-2026-147577",
@@ -1044,7 +1048,11 @@
       "due_date": "2026-12-13",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Fortinet FortiAnalyzer 與 FortiManager 存在身分驗證不當漏洞（CWE-287），且已知遭到利用。未經身分驗證的攻擊者可透過特製的 HTTP 或 HTTPS 請求，在受影響設備上執行管理指令。",
+      "ai_action": "應依照原廠說明採取緩解措施並評估資產的網路暴露風險；若無法取得緩解方案，應考慮停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:16 UTC+08:00"
     },
     {
       "id": "CVE-2026-0342",
@@ -1060,7 +1068,11 @@
       "due_date": "2026-12-24",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Palo Alto Networks PAN-OS 的 SAML 驗證機制存在密碼簽章驗證不當漏洞（CVE-2026-0342），且已被列入已知遭利用漏洞清單。未經身分驗證的攻擊者可藉此導致阻斷服務（DoS），或使受影響的防火牆對內部服務發出未經授權的請求。",
+      "ai_action": "應依據廠商指示採取緩解措施，並遵循 CISA BOD 26-04 指引進行修補與鑑識評估；若無法執行緩解措施，應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:22 UTC+08:00"
     },
     {
       "id": "CVE-2026-105519",
@@ -1076,7 +1088,11 @@
       "due_date": "2026-12-13",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Microsoft Windows IIS 存在路徑等價解析不當漏洞（CVE-2026-105519），已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的攻擊者可透過網路執行程式碼，但攻擊成功前提是應用程式需使用 ASP.NET 表單驗證及特定配置。",
+      "ai_action": "請依據廠商說明執行緩解措施，並遵循 CISA BOD 26-04 指引進行修補；若無可用緩解方案，應考慮停止使用該產品並評估資產的網路暴露風險。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:28 UTC+08:00"
     },
     {
       "id": "CVE-2026-23871",
@@ -1092,7 +1108,11 @@
       "due_date": "2026-12-23",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Meta Platforms 的 WhatsApp 存在輸入驗證不當漏洞（CWE-20），且已被列入已知遭利用漏洞清單。攻擊者可透過特製的廣告回覆訊息發送惡意媒體連結，導致受害者裝置在渲染訊息時向攻擊者洩漏其 IP 資訊。",
+      "ai_action": "應依照廠商指示採取緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解措施，則應評估停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:33 UTC+08:00"
     },
     {
       "id": "CVE-2026-52910",
@@ -1108,7 +1128,11 @@
       "due_date": "2026-12-12",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Linux Kernel 的 BPF reuseport 機制存在競態條件漏洞（CVE-2026-52910），已被列入 CISA KEV 名單。此漏洞因同步處理不當，可能導致釋放後使用（use-after-free）與記憶體損壞，使本地攻擊者可進行利用。",
+      "ai_action": "請依照廠商說明執行緩解措施並評估資產的網路暴露風險，且須於 2026 年 12 月 12 日前完成修補以符合 CISA BOD 26-04 指引。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:39 UTC+08:00"
     },
     {
       "id": "CVE-2026-142748",
@@ -1124,7 +1148,11 @@
       "due_date": "2026-12-12",
       "ransomware": "Known",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Microsoft .NET Framework 的 ASP.NET 動態編譯管線存在程式碼注入漏洞，且已知遭利用於勒索軟體攻擊。未經身分驗證的攻擊者可透過特製的 HTTP 請求路徑執行任意程式碼。",
+      "ai_action": "請依照廠商說明實施緩解措施並評估資產的網路暴露風險，且須於 2026 年 12 月 12 日前完成處置。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:45 UTC+08:00"
     },
     {
       "id": "CVE-2026-145717",
@@ -1140,7 +1168,11 @@
       "due_date": "2026-12-12",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "F5 BIG-IP Access Policy Manager (APM) 存在動態評估程式碼指令中和不當（Eval Injection）漏洞，當系統配置 VDI 設定檔時，未經身分驗證的遠端攻擊者可發送特製請求進行攻擊。此漏洞已被 CISA 列入已知遭利用漏洞清單。",
+      "ai_action": "請依照廠商說明採取緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解方案，應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:51 UTC+08:00"
     },
     {
       "id": "CVE-2026-144435",
@@ -1156,7 +1188,11 @@
       "due_date": "2026-12-23",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "F5 AI Guardrails 與 Red Team 存在伺服器端請求偽造 (SSRF) 漏洞，且已被列入 CISA 已知遭利用漏洞清單。當啟用特定非預設設定時，具備高權限的管理員可導致系統發送 HTTP 請求。",
+      "ai_action": "應依原廠說明採取緩解措施並評估資產的網際網路暴露風險，若無法取得緩解方案則應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:23:57 UTC+08:00"
     },
     {
       "id": "CVE-2026-131530",
@@ -1172,7 +1208,11 @@
       "due_date": "2026-12-12",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Cisco Secure Email Gateway 的 Anti-Spam 引擎存在動態評估程式碼指令中和不當漏洞（CWE-95），已被列入 CISA 已知遭利用清單。未經授權的遠端攻擊者可透過發送特製郵件標頭，在受影響系統中執行任意程式碼。",
+      "ai_action": "請依照廠商指示執行緩解措施並遵循 CISA BOD 26-04 指引，若無法取得緩解方案則應評估停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:04 UTC+08:00"
     },
     {
       "id": "CVE-2026-145693",
@@ -1188,7 +1228,11 @@
       "due_date": "2026-12-10",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Microsoft Exchange Server 存在跨網站指令碼（XSS）漏洞，且已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的攻擊者可透過特製郵件，在使用者查看網頁版 Outlook (OWA) 時執行惡意腳本並控制其工作階段。",
+      "ai_action": "請依照原廠說明採取緩解措施，評估資產的網路暴露風險，並於 2026 年 12 月 10 日前完成修補或遵循相關安全指引。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:10 UTC+08:00"
     },
     {
       "id": "CVE-2026-139934",
@@ -1204,7 +1248,11 @@
       "due_date": "2026-12-07",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Microsoft Azure API Management (APIM) 存在授權錯誤漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可對受影響的 APIM 傳統執行個體發送特製請求，執行包含金鑰管理在內的未經授權管理操作。",
+      "ai_action": "應依照廠商指示採取緩解措施並評估資產的網際網路暴露情況，於 2026 年 12 月 7 日截止日前完成修補或遵循相關合規指引。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:15 UTC+08:00"
     },
     {
       "id": "CVE-2026-80325",
@@ -1220,7 +1268,11 @@
       "due_date": "2026-12-07",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Ping Identity 的 PingIDM 存在關鍵資源權限分配錯誤漏洞（CVE-2026-80325），且已被列入 CISA 已知遭利用漏洞清單。已驗證的使用者可透過策略物件驗證在 IDM 伺服器執行任意腳本，進而取得應用程式的未授權控制權。",
+      "ai_action": "請依照原廠說明實施緩解措施，並遵循 CISA BOD 26-04 指引於 2026 年 12 月 7 日前完成修補或評估資產暴露風險；若無可用緩解措施，應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:21 UTC+08:00"
     },
     {
       "id": "CVE-2026-80326",
@@ -1236,7 +1288,11 @@
       "due_date": "2026-12-07",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Ping Identity 的 PingIDM 存在權限保留不當漏洞（CVE-2026-80326），已被列入 CISA 已知遭利用漏洞清單。低權限使用者可藉由管理物件複製功能繞過欄位級存取控制，進而取得提升的權限或對應用程式的未授權控制。",
+      "ai_action": "請立即依照廠商指示採取緩解措施，並確保符合 CISA BOD 26-04 規範；若為雲端服務且無法取得緩解措施，應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:27 UTC+08:00"
     },
     {
       "id": "CVE-2026-87887",
@@ -1252,7 +1308,11 @@
       "due_date": "2026-12-17",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Acronis Backup 的 cPanel & WHM 插件與 Plesk 擴充功能存在授權錯誤漏洞 (CVE-2026-87887)，可能導致敏感資訊外洩。此漏洞已被確認遭利用並列入 CISA KEV 清單。",
+      "ai_action": "請依照廠商說明執行緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解方案，應評估停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:34 UTC+08:00"
     },
     {
       "id": "CVE-2026-125160",
@@ -1268,7 +1328,11 @@
       "due_date": "2026-12-14",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "TYPO3 CMS 存在資訊洩漏漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可透過錯誤訊息獲取上傳路徑與檔案 URL，進而可能導致跨站腳本攻擊（XSS）。",
+      "ai_action": "應依照廠商指示進行修補或採取緩解措施，並於 2026 年 12 月 14 日前完成，若無緩解方案則應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:40 UTC+08:00"
     },
     {
       "id": "CVE-2026-61500",
@@ -1284,7 +1348,11 @@
       "due_date": "2026-12-03",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Rejetto HTTP File Server (HFS) 存在弱加密虛擬隨機數生成器（PRNG）漏洞，已被列入 CISA 已知遭利用漏洞清單。遠端攻擊者可藉此取得工作階段金鑰並偽造管理員 Cookie，進而執行攻擊。",
+      "ai_action": "請依照廠商說明採取緩解措施並遵循 CISA BOD 26-04 指引進行更新；若無法取得緩解方案，應考慮停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:50 UTC+08:00"
     },
     {
       "id": "CVE-2026-120705",
@@ -1300,7 +1368,11 @@
       "due_date": "2026-11-30",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "OSGeo GeoServer 存在 XML 注入漏洞，且已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可藉此讀取伺服器本地檔案，或透過偽造的請求存取特定的 HTTP/HTTPS URL。",
+      "ai_action": "請依照廠商指示立即執行修補或緩解措施，並於 2026 年 11 月 30 日前完成；若無法執行緩解，應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:24:56 UTC+08:00"
     },
     {
       "id": "CVE-2026-129243",
@@ -1316,7 +1388,11 @@
       "due_date": "2026-11-30",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "OSGeo GeoServer 存在授權錯誤漏洞（CWE-863），已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可透過帶有前綴的服務參數繞過角色檢查，進而執行受保護的操作。",
+      "ai_action": "請依照廠商指示執行緩解措施並評估資產的網際網路暴露風險，確保於 2026 年 11 月 30 日前完成修補，或在無法緩解時停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:01 UTC+08:00"
     },
     {
       "id": "CVE-2026-136716",
@@ -1332,7 +1408,11 @@
       "due_date": "2026-11-30",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Drupal Core 存在異常條件檢查不當漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可利用暴露的安裝程式，在特定異常或未完成安裝的狀態下接管網站。",
+      "ai_action": "IT 部門應立即依照廠商指示採取緩解措施，評估資產的網路暴露風險，並於 2026 年 11 月 30 日前完成修補或遵循相關合規指引。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:07 UTC+08:00"
     },
     {
       "id": "CVE-2026-103406",
@@ -1348,7 +1428,11 @@
       "due_date": "2026-11-28",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "此漏洞影響 HPE 與 Juniper 的 Session Smart Conductor 及 Session Smart Router，屬於 OS 指令注入漏洞（CWE-78）。遠端攻擊者可透過特製的 salt minion ID 以 root 權限執行任意指令，且該漏洞已被確認遭利用。",
+      "ai_action": "請依照原廠說明立即實施緩解措施，並評估資產的網路暴露風險。若無法取得緩解方案，應考慮停止使用該產品，並於 2026 年 11 月 28 日前完成處置。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:13 UTC+08:00"
     },
     {
       "id": "CVE-2026-133469",
@@ -1364,7 +1448,11 @@
       "due_date": "2026-11-28",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Vates Xen Orchestra 存在輸入驗證不當漏洞（CVE-2026-133469），已被列入 CISA 已知遭利用漏洞清單。未經授權的攻擊者可透過特製的空 JSON 物件權杖繞過身分驗證，進而取得管理員權限執行操作。",
+      "ai_action": "請依照廠商說明立即執行修補或緩解措施，並於 2026 年 11 月 28 日前完成；若無法取得修補程式，應考慮停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:19 UTC+08:00"
     },
     {
       "id": "CVE-2025-41450",
@@ -1380,7 +1468,11 @@
       "due_date": "2026-12-09",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Danfoss AK-SM 800A 系列存在身分驗證不當漏洞，已被列入 CISA 已知遭利用漏洞清單。攻擊者可利用此漏洞產生網頁報告，導致內部 IP 位址、使用者名稱及商店名稱等敏感資訊外洩。",
+      "ai_action": "請依據廠商指示執行緩解措施並評估資產的網路暴露風險，若無可用緩解方案則應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:25 UTC+08:00"
     },
     {
       "id": "CVE-2023-25914",
@@ -1396,7 +1488,11 @@
       "due_date": "2026-11-28",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Danfoss AK-SM 800A 系列存在路徑遍歷漏洞（CWE-22），已被列入 CISA 已知遭利用漏洞清單。攻擊者可透過 XML 介面存取並讀取底層伺服器系統檔案。",
+      "ai_action": "應依照廠商指示採取緩解措施並評估資產的網路暴露情況，若無法取得緩解措施則應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:30 UTC+08:00"
     },
     {
       "id": "CVE-2023-25915",
@@ -1412,7 +1508,11 @@
       "due_date": "2026-11-28",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Danfoss AK-SM 800A 系列存在輸入驗證不當漏洞（CWE-20），已被列入 CISA 已知遭利用漏洞清單。遠端攻擊者可利用此漏洞在受影響系統上執行任意指令。",
+      "ai_action": "請依照原廠說明採取緩解措施並評估資產的網路暴露風險，若無法取得緩解方案則應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:35 UTC+08:00"
     },
     {
       "id": "CVE-2026-133324",
@@ -1428,7 +1528,11 @@
       "due_date": "2026-11-28",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Mitel MiCollab 的音訊、網頁及視訊會議 (AWV) 元件存在安全失效漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的攻擊者可藉此繞過驗證控制，進而執行未經授權的操作。",
+      "ai_action": "請立即依照原廠說明執行緩解措施，並確保符合 CISA BOD 26-04 規範；若無法取得緩解方案，應評估停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:41 UTC+08:00"
     },
     {
       "id": "CVE-2026-133275",
@@ -1444,20 +1548,22 @@
       "due_date": "2026-11-28",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Mitel MiCollab 的音訊、網頁及視訊會議 (AWV) 元件存在危險檔案類型上傳漏洞（CWE-434）。由於檔案類型驗證不足，未經授權的攻擊者可上傳任意檔案，且此漏洞已被列入已知遭利用清單。",
+      "ai_action": "請依照廠商指示執行緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解方案，應考慮停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:25:47 UTC+08:00"
     }
   ],
   "kve_note": "KVE（Korea Vulnerabilities and Exposures，韓國 KISA/KrCERT）條目多未公開且無公開機器可讀 feed，本站不自動蒐集、不捏造；官方入口：https://knvd.krcert.or.kr",
   "filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示。",
   "analysis_status": {
-    "status": "partial",
+    "status": "ok",
     "model": "gemini-3-flash-preview",
-    "checked_at": "2026-12-17 01:18:35 UTC+08:00",
-    "cached": 0,
-    "called": 40,
+    "checked_at": "2026-12-17 01:25:49 UTC+08:00",
+    "cached": 40,
+    "called": 27,
     "failed": 0,
-    "errors": [
-      "已達每輪呼叫上限，餘下項目下輪再分析"
-    ]
+    "errors": []
   }
 }

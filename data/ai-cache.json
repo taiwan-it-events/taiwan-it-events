@@ -5,11 +5,23 @@
     "model": "gemini-3-flash-preview",
     "summary": "SICAM FSI Manager（V1.5.0 以前版本）存在寫死憑證導致的身份驗證繞過漏洞。此漏洞（CVSS 9.3）可允許未經授權的遠端攻擊者執行任意程式碼。"
   },
+  "0c79b3d55d0c51f27e864cbd954438749ad1b6374b4fbb23fdccfef9a6d2e69a": {
+    "action": "應依照廠商指示採取緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解措施，則應評估停止使用該產品。",
+    "generated_at": "2026-12-17 01:23:33 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Meta Platforms 的 WhatsApp 存在輸入驗證不當漏洞（CWE-20），且已被列入已知遭利用漏洞清單。攻擊者可透過特製的廣告回覆訊息發送惡意媒體連結，導致受害者裝置在渲染訊息時向攻擊者洩漏其 IP 資訊。"
+  },
   "1318f817f8158e188a44f5d17b694448fd5c2abe7bdab629f01c8d7881621929": {
     "action": "請 IT 部門依據廠商公告進行系統更新或執行緩解措施。",
     "generated_at": "2026-12-17 01:16:50 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Oracle Fusion Middleware 的 Business Process Management Suite（BPM Composer 組件）存在嚴重漏洞，受影響版本包含 12.2.1.4.0 與 14.1.2.0.0。此漏洞允許未經身分驗證的攻擊者存取基礎設施，CVSS 評分達 9.0。"
+  },
+  "13d82994c915a1f1e54b421fa392c41df7e7072ddef7e1ad68a3ebff65087ce0": {
+    "action": "評估峰會內容是否涉及現有架構、授權或成本之變動，並視需求排入後續的變更或採購評估。",
+    "generated_at": "2026-12-17 01:26:12 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Google Cloud 提供 2026 年網路防禦峰會的回顧內容，探討威脅者如何利用自動化代理網路在六小時內入侵系統。此內容旨在協助資安人員掌握最新威脅趨勢並提升防禦能力。"
   },
   "17d2d65642eb2c570f0386f3ba99c8aa95c1b5e445459425007c0d4e92f55f96": {
     "action": "建議 IT 主管應依據廠商公告進行更新或採取緩解措施，因 NVD 來源未提供具體處置步驟。",
@@ -29,11 +41,41 @@
     "model": "gemini-3-flash-preview",
     "summary": "Oracle Hospitality OPERA 5 Property Services 的 Opera Servlet 組件存在嚴重漏洞（CVSS 9.0），影響版本為 5.6.27.0-5.6.27.9 及 5.6.28.0-5.6.28.3。低權限攻擊者可透過網路存取輕易利用此漏洞，其成因為缺少關鍵功能的身份驗證（CWE-306）。"
   },
+  "1e56f4f865ef1cc30c885f78f96a1b95f4dbda42d4e395111fd4913a33e0da0b": {
+    "action": "請依照廠商說明執行緩解措施並評估資產的網路暴露風險，且須於 2026 年 12 月 12 日前完成修補以符合 CISA BOD 26-04 指引。",
+    "generated_at": "2026-12-17 01:23:39 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Linux Kernel 的 BPF reuseport 機制存在競態條件漏洞（CVE-2026-52910），已被列入 CISA KEV 名單。此漏洞因同步處理不當，可能導致釋放後使用（use-after-free）與記憶體損壞，使本地攻擊者可進行利用。"
+  },
+  "240eb9aba81da21ed66a451639c625ab9962f87c7fddd4f92b21213fd2b831a7": {
+    "action": "評估此架構是否影響公司現有架構、授權或成本，並於必要時將其排入變更或採購評估流程。",
+    "generated_at": "2026-12-17 01:26:18 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "此情報介紹 Google Cloud 的 borderless Lakehouse 架構，說明 Moloco 如何利用該技術每日處理超過一兆次廣告競價請求與六十億個事件。該方案旨在解決海量數據攝取時，在查詢速度、管線穩定性與儲存成本之間的工程權衡問題。"
+  },
+  "2bfdfa511c8bda88dd543f2e40e208691dfd3f2b1af9fde8c294897f44113202": {
+    "action": "評估此更新是否影響現有架構、授權或成本，必要時排入變更或採購評估。",
+    "generated_at": "2026-12-17 01:26:54 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Google Cloud 與 Thales 在德國推動主權超大規模雲端創新，旨在提供超越在地資料儲存的可稽核營運獨立性。此更新為繼法國 S3NS 藍圖後的另一里程碑，強化數位主權相關功能。"
+  },
   "2c336873b13684090f0ce64fdfac60392af188a68dac3d0a7143e52f1998de15": {
     "action": "請 IT 主管依據廠商公告進行系統更新或緩解處置，具體步驟需參考來源連結之廠商說明。",
     "generated_at": "2026-12-17 01:18:04 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Ruijie ReyeeOS 2.248 的 Easydisc SON EasyDiscovery Discovery Daemon 組件存在安全漏洞。遠端攻擊者可透過操縱 networkId 參數執行 OS 指令注入攻擊，此漏洞 CVSS 評分為 9.3，屬於嚴重等級。"
+  },
+  "35785ef22e7eee4d97c6aec8cd471faae396ce6e6c48d9fdded9736584383b4a": {
+    "action": "請依照廠商說明採取緩解措施並遵循 CISA BOD 26-04 指引進行更新；若無法取得緩解方案，應考慮停止使用該產品。",
+    "generated_at": "2026-12-17 01:24:50 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Rejetto HTTP File Server (HFS) 存在弱加密虛擬隨機數生成器（PRNG）漏洞，已被列入 CISA 已知遭利用漏洞清單。遠端攻擊者可藉此取得工作階段金鑰並偽造管理員 Cookie，進而執行攻擊。"
+  },
+  "3846cef64dd9644ed444d9ceeea1e6a9ad2167e8808c2887a3a1cb9277d641da": {
+    "action": "請依照廠商說明採取緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解方案，應停止使用該產品。",
+    "generated_at": "2026-12-17 01:23:51 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "F5 BIG-IP Access Policy Manager (APM) 存在動態評估程式碼指令中和不當（Eval Injection）漏洞，當系統配置 VDI 設定檔時，未經身分驗證的遠端攻擊者可發送特製請求進行攻擊。此漏洞已被 CISA 列入已知遭利用漏洞清單。"
   },
   "3c7797b85e6a0c94c03772c1fc3b4463cd803933bc5c71dfbf604bf15b1fb9c6": {
     "action": "建議 IT 部門依據來源連結中的廠商公告，進行必要的系統更新或採取緩解措施。",
@@ -59,11 +101,41 @@
     "model": "gemini-3-flash-preview",
     "summary": "Oracle Fusion Middleware 的 Oracle Business Process Management Suite（Human Workflow 元件）存在嚴重漏洞，影響版本為 12.2.1.4.0 與 14.1.2.0.0。低權限攻擊者可透過 SOAP 網路存取進行攻擊，CVSS 評分達 9.6。"
   },
+  "4e2838965d2b4386c40cbee9fc5534a9fcd1fea6bd8e7136d30144972bc6b905": {
+    "action": "請依照原廠說明採取緩解措施並評估資產的網路暴露風險，若無法取得緩解方案則應停止使用該產品。",
+    "generated_at": "2026-12-17 01:25:35 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Danfoss AK-SM 800A 系列存在輸入驗證不當漏洞（CWE-20），已被列入 CISA 已知遭利用漏洞清單。遠端攻擊者可利用此漏洞在受影響系統上執行任意指令。"
+  },
   "4f30ba1d036f46b2bc664eb1d21a5431ceb03eb4da3212857d29b8fc28efc1f8": {
     "action": "建議 IT 部門依照廠商公告進行系統更新或採取緩解措施，以修補此 CVSS 評分為 9.9 的嚴重漏洞。",
     "generated_at": "2026-12-17 01:14:55 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Oracle Database Server 的 Oracle Text 元件存在安全漏洞，受影響版本包含 19.3-19.33、21.3-21.24 及 23.4.0-23.26.4。具備 Create Session 權限與網路存取能力的低權限攻擊者，可透過 Oracle Net 輕易利用此漏洞。"
+  },
+  "506e4145ee2bb522e887d9a62846e7c294ce6baafb3fe14200d72e976fcc1ef2": {
+    "action": "評估此更新是否影響現有的 AI 開發架構、授權或成本，必要時請排入變更或採購評估流程。",
+    "generated_at": "2026-12-17 01:27:00 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Google Cloud 的 Agents CLI 更新，支援 LangGraph、Claude Agent SDK 及自定義 Hook，並提供 Python、Go 等多種語言範本。此更新旨在協助開發團隊在不統一框架的情況下，更彈性地建構與運行 AI Agent。"
+  },
+  "51b88c33f56c2214f3f6da382b392848c5db8020310f0311d8b20c724a26ab3b": {
+    "action": "請依照廠商說明實施緩解措施並評估資產的網路暴露風險，且須於 2026 年 12 月 12 日前完成處置。",
+    "generated_at": "2026-12-17 01:23:45 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Microsoft .NET Framework 的 ASP.NET 動態編譯管線存在程式碼注入漏洞，且已知遭利用於勒索軟體攻擊。未經身分驗證的攻擊者可透過特製的 HTTP 請求路徑執行任意程式碼。"
+  },
+  "57dc63b0794513b4f26f268967326039a276386668bb24133c129808d89b4ce1": {
+    "action": "評估此更新是否影響現有架構、授權或成本，並視需求排入變更或採購評估流程。",
+    "generated_at": "2026-12-17 01:26:41 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "本情報為 SAP 產品更新，介紹風能企業 Enercon 如何透過企業服務管理（ESM）優化其人力資源（HR）服務交付流程。該案例展示了 HR 功能在支援大型設備安裝中的角色。"
+  },
+  "58ef40122aebff99233b01339ae6c82f9485ba5139c4dc53e7915b8e1a259482": {
+    "action": "評估此更新是否影響現有架構、授權或成本，並於必要時排入變更或採購評估。",
+    "generated_at": "2026-12-17 01:26:23 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Google Cloud 推出新功能，讓 Gemini 代理程式能透過 ADK、MCP 與 A2UI 連接至 Oracle Autonomous AI Database、Exadata 等多種 Oracle 資料庫服務。此更新旨在協助企業整合分散於不同 Oracle 系統的資料。"
   },
   "59d4de93922284d9e47fcec553604414a688d433b626ec557af9edaf4cead1e7": {
     "action": "請 IT 主管依據廠商公告進行系統更新或執行緩解措施，若 NVD 未提供具體步驟，應以廠商發布的處置建議為準。",
@@ -83,11 +155,35 @@
     "model": "gemini-3-flash-preview",
     "summary": "WordPress 的 WP Steam Auth 外掛程式存在身分驗證繞過漏洞（CVE-2026-133427），影響 0.6.4（含）以前的所有版本。此漏洞源於 OpenID 登入回呼機制錯誤信任請求參數，導致攻擊者可繞過身分驗證，CVSS 評分為 9.8 嚴重等級。"
   },
+  "62e251043d6066cac585e06f98cd01c15da4a22457b7cc71790767eb8d69df1d": {
+    "action": "請依照原廠說明實施緩解措施，並遵循 CISA BOD 26-04 指引於 2026 年 12 月 7 日前完成修補或評估資產暴露風險；若無可用緩解措施，應停止使用該產品。",
+    "generated_at": "2026-12-17 01:24:21 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Ping Identity 的 PingIDM 存在關鍵資源權限分配錯誤漏洞（CVE-2026-80325），且已被列入 CISA 已知遭利用漏洞清單。已驗證的使用者可透過策略物件驗證在 IDM 伺服器執行任意腳本，進而取得應用程式的未授權控制權。"
+  },
+  "6902413c6a1cec8305ea84c623977e6de9369e88f693e9514411bdc2b7d1b19a": {
+    "action": "請依照原廠說明採取緩解措施，評估資產的網路暴露風險，並於 2026 年 12 月 10 日前完成修補或遵循相關安全指引。",
+    "generated_at": "2026-12-17 01:24:10 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Microsoft Exchange Server 存在跨網站指令碼（XSS）漏洞，且已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的攻擊者可透過特製郵件，在使用者查看網頁版 Outlook (OWA) 時執行惡意腳本並控制其工作階段。"
+  },
   "69abb14cb5e326f2d8a2c398f4ab861ddb96d32d7efde5d055cb69ef07714e96": {
     "action": "應依照來源連結中的廠商公告進行更新或採取緩解措施。",
     "generated_at": "2026-12-17 01:18:17 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Letta 0.16.8 以前版本在 compose.yaml 中存在不安全的預設配置，導致 PostgreSQL 超級用戶權限暴露於 5432 埠並使用預設憑據。遠端未經授權的攻擊者可藉此讀取或修改租戶資料，甚至執行作業系統指令。"
+  },
+  "6ae1a252b705fb04faecf180c7c2a927b129b66cf6f98ab3e7c39393e4cdd314": {
+    "action": "評估此更新是否影響現有架構、授權或成本，並於必要時排入變更或採購評估流程。",
+    "generated_at": "2026-12-17 01:26:48 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Google Cloud 發布關於在代理時代（agentic era）加速研究與科學發現的產品更新。該更新主要針對公共部門與高等教育機構，旨在解決研究人員面臨的時間資源挑戰並推動全球創新。"
+  },
+  "6b83f0318de13eb1432fb4ff6fb4d63295273e2357c09bd566a9b4dde868428a": {
+    "action": "評估此更新是否影響現有架構、授權或成本，必要時應排入變更或採購評估程序。",
+    "generated_at": "2026-12-17 01:26:05 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "此為 Google Cloud (GCP) 的產品更新，說明如何選擇 ADK 執行階段控制。內容指出 AI 代理程式在從實驗轉向生產環境時，重試機制或錯誤的工具調用可能導致非預期的推論費用與回應延遲。"
   },
   "6dce2569016b4d056187b270eb12ae6b97d069e51c6f2882b5770c957aea377b": {
     "action": "建議 IT 主管依據廠商公告進行系統更新或採取緩解措施。",
@@ -95,17 +191,41 @@
     "model": "gemini-3-flash-preview",
     "summary": "Tenda AC18 15.03.05.19 的 netctrl 組件中存在 OS 指令注入漏洞（CWE-77, CWE-78），遠端攻擊者可藉由操縱 tpi_set_user_policy 函式執行攻擊。此漏洞 CVSS 評分為 9.3 且攻擊程式碼已公開。"
   },
+  "780029d25d60e0493fa2fcb12b2f04c3d709eb53c26813d07ccf998eea3fddae": {
+    "action": "IT 部門應立即依照廠商指示採取緩解措施，評估資產的網路暴露風險，並於 2026 年 11 月 30 日前完成修補或遵循相關合規指引。",
+    "generated_at": "2026-12-17 01:25:07 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Drupal Core 存在異常條件檢查不當漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可利用暴露的安裝程式，在特定異常或未完成安裝的狀態下接管網站。"
+  },
+  "79e89397eb5014a762969622406b7b60422ef5769d636eef2758ab69e5522dc0": {
+    "action": "請依照廠商說明執行緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解方案，應評估停止使用該產品。",
+    "generated_at": "2026-12-17 01:24:34 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Acronis Backup 的 cPanel & WHM 插件與 Plesk 擴充功能存在授權錯誤漏洞 (CVE-2026-87887)，可能導致敏感資訊外洩。此漏洞已被確認遭利用並列入 CISA KEV 清單。"
+  },
   "7aa60a3327809f391edab9f1bcf0add8a5e12d2fbc549b88fcdf9cfa4871304a": {
     "action": "請 IT 部門立即參考廠商公告進行更新或採取緩解措施，具體處置步驟依廠商說明為準。",
     "generated_at": "2026-12-17 01:17:21 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Linksys WRT54GL 4.30.18 版本的 httpd 元件存在缺少身分驗證的嚴重漏洞（CVSS 9.3），攻擊者可遠端發動攻擊。目前該漏洞的攻擊程式碼已公開，可能導致未經授權的存取。"
   },
+  "8318b09ac9b642d90b4b8c26c42da3a19bd9ce0821344602fc612565edf0bd4c": {
+    "action": "應依照廠商指示進行修補或採取緩解措施，並於 2026 年 12 月 14 日前完成，若無緩解方案則應停止使用該產品。",
+    "generated_at": "2026-12-17 01:24:40 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "TYPO3 CMS 存在資訊洩漏漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可透過錯誤訊息獲取上傳路徑與檔案 URL，進而可能導致跨站腳本攻擊（XSS）。"
+  },
   "878121cb67a10af7a8705a6b4b2374d53653bb0f2b92a2d2c4df9f7d134d339a": {
     "action": "建議依據廠商公告進行系統更新或執行緩解措施；若 NVD 未提供具體步驟，應以廠商官方說明為準。",
     "generated_at": "2026-12-17 01:15:48 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "One-api 0.6.11-preview.7（含）以前版本存在預設憑證漏洞，系統會為 root 帳號設定固定密碼「123456」。未經身分驗證的遠端攻擊者可透過特定 API 登入並取得系統控制權。"
+  },
+  "87835987084914b56957ee3035e49169c67b849ab3605910e54fd724547925b4": {
+    "action": "確認本公司是否使用受影響服務或區域；若受影響，請通知使用者並追蹤官方狀態頁面直至恢復。",
+    "generated_at": "2026-12-17 01:25:53 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "此情報指出當 Microsoft 365 管理員無法透過管理中心存取服務健康狀態時，可經由此站點或官方 Twitter 獲取服務問題資訊。來源目前未說明對特定環境的具體影響，需依連結進一步評估。"
   },
   "87c6224848e9fb6a8fddb4ab566c7e3d8a5aa8c574a540714be9aaf8f9798d83": {
     "action": "建議 IT 主管應依據廠商公告進行系統更新或採取緩解措施，並留意該漏洞可被遠端利用的風險。",
@@ -125,6 +245,12 @@
     "model": "gemini-3-flash-preview",
     "summary": "Microsoft Teams SDK 存在加密簽章驗證不當的漏洞（CWE-347），CVSS 風險評分為 9.1。此漏洞允許未經授權的攻擊者透過網路進行身分偽冒（Spoofing）。"
   },
+  "8b76261ad38c6bad3336eb18787fda974740325cfb2a34462d0ff1cc0c1a1ec5": {
+    "action": "應依據廠商指示採取緩解措施，並遵循 CISA BOD 26-04 指引進行修補與鑑識評估；若無法執行緩解措施，應停止使用該產品。",
+    "generated_at": "2026-12-17 01:23:22 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Palo Alto Networks PAN-OS 的 SAML 驗證機制存在密碼簽章驗證不當漏洞（CVE-2026-0342），且已被列入已知遭利用漏洞清單。未經身分驗證的攻擊者可藉此導致阻斷服務（DoS），或使受影響的防火牆對內部服務發出未經授權的請求。"
+  },
   "8bbe0710acaf1d48460715bcd0cc5db87c698252cf0811e13bf726220f1b54bc": {
     "action": "建議 IT 主管依據廠商公告進行版本更新或採取緩解措施，若 NVD 未提供具體步驟，應以廠商官方說明為準。",
     "generated_at": "2026-12-17 01:15:42 UTC+08:00",
@@ -137,11 +263,35 @@
     "model": "gemini-3-flash-preview",
     "summary": "Netis NC63 3.0.0.3327 的 Ping Traceroute 診斷工具組件存在 OS 指令注入漏洞（CWE-77, CWE-78）。遠端攻擊者可透過操縱 /bin/netis.cgi 檔案中 tools_set 函式的 IpAddr 參數來執行攻擊。"
   },
+  "8e9b9bd7010c7f9b33d0416fbc11e324d6df7e4addef857ccf0cc0107b708d53": {
+    "action": "請依據廠商指示執行緩解措施並評估資產的網路暴露風險，若無可用緩解方案則應停止使用該產品。",
+    "generated_at": "2026-12-17 01:25:25 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Danfoss AK-SM 800A 系列存在身分驗證不當漏洞，已被列入 CISA 已知遭利用漏洞清單。攻擊者可利用此漏洞產生網頁報告，導致內部 IP 位址、使用者名稱及商店名稱等敏感資訊外洩。"
+  },
   "8f9772313c4aa1ece845703603770f83d17f8e9b6772c92056d4aa429a0050e9": {
     "action": "請 IT 部門參考來源連結中的廠商公告，進行必要的系統更新或執行緩解措施。",
     "generated_at": "2026-12-17 01:17:03 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Tenda W18E 16.01.0.23(5258) 的 httpd 元件存在 OS 指令注入漏洞（CWE-77、CWE-78）。遠端攻擊者可透過操縱 logoUrl 參數觸發漏洞，且目前該漏洞的利用程式已在公開管道流傳。"
+  },
+  "91f76c3483cb606b53793e2b462bcc62ee5e34fbdcadce7e92f2af3e5eb21ab3": {
+    "action": "應依照廠商指示採取緩解措施並評估資產的網路暴露情況，若無法取得緩解措施則應停止使用該產品。",
+    "generated_at": "2026-12-17 01:25:30 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Danfoss AK-SM 800A 系列存在路徑遍歷漏洞（CWE-22），已被列入 CISA 已知遭利用漏洞清單。攻擊者可透過 XML 介面存取並讀取底層伺服器系統檔案。"
+  },
+  "93ddd95df99d9df31959d16e166494e84d398251b2f1358fb936b9a3bebe2345": {
+    "action": "評估此更新是否影響現有架構、授權或成本，並於必要時排入變更或採購評估流程。",
+    "generated_at": "2026-12-17 01:25:59 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Google Cloud Dataflow 推出排程自動擴充（Schedule-Based Autoscaling）與延遲層級（Latency Tiers）功能。此更新旨在優化串流管線在流量高峰時的擴充效率，解決即時數據處理的延遲或資源過度配置問題。"
+  },
+  "9553623b9533328e02bc853f1d8c9508674e615bf04be589437b2a5677720d34": {
+    "action": "請立即依照原廠說明執行緩解措施，並確保符合 CISA BOD 26-04 規範；若無法取得緩解方案，應評估停止使用該產品。",
+    "generated_at": "2026-12-17 01:25:41 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Mitel MiCollab 的音訊、網頁及視訊會議 (AWV) 元件存在安全失效漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的攻擊者可藉此繞過驗證控制，進而執行未經授權的操作。"
   },
   "9672085839c797e6d57877f8752b79fd634d75c0503215fc91f8899d89b36085": {
     "action": "建議 IT 主管應參考廠商公告進行更新或緩解措施，具體處置步驟以廠商提供的資訊為準。",
@@ -155,6 +305,18 @@
     "model": "gemini-3-flash-preview",
     "summary": "Talentsoft Yazılım e-BAP 存在 SQL 注入漏洞（CWE-89），CVSS 風險評分為 9.8 嚴重等級。此漏洞影響版本 49555 之前的 e-BAP 系統。"
   },
+  "a101f21da9063d391fae5dc7b9013864c6e5729d43f9956d19864aa0531911f6": {
+    "action": "應依照廠商指示採取緩解措施並評估資產的網際網路暴露情況，於 2026 年 12 月 7 日截止日前完成修補或遵循相關合規指引。",
+    "generated_at": "2026-12-17 01:24:15 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Microsoft Azure API Management (APIM) 存在授權錯誤漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可對受影響的 APIM 傳統執行個體發送特製請求，執行包含金鑰管理在內的未經授權管理操作。"
+  },
+  "a10ef1aecbb868058bdc5564264e278168d2dbb580c43298ad62936a105ae89f": {
+    "action": "應依照廠商指示進行緩解，評估資產的網路暴露風險，並於 2026 年 12 月 13 日前完成修補或遵循相關安全指引。",
+    "generated_at": "2026-12-17 01:23:10 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "JetBrains TeamCity 存在授權繞過漏洞，已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可藉此冒充並接管授權的建置代理（build agent），進而攔截建置程序。"
+  },
   "a51993c4dfdae0a45e1d751f33d4a596e0edf7c337de3f369fdf36e2faf30874": {
     "action": "建議 IT 主管應依據廠商公告進行版本更新或執行緩解措施，目前來源未提供具體處置步驟。",
     "generated_at": "2026-12-17 01:15:07 UTC+08:00",
@@ -167,11 +329,41 @@
     "model": "gemini-3-flash-preview",
     "summary": "Vite 存在輸出編碼或轉義不當漏洞（CWE-116），已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可透過構造模組識別碼注入並執行任意程式碼。"
   },
+  "a8ada06566d05dbd96be1cbfc8c61cb415bdfb44433575d2b66a051649a83611": {
+    "action": "應依原廠說明採取緩解措施並評估資產的網際網路暴露風險，若無法取得緩解方案則應停止使用該產品。",
+    "generated_at": "2026-12-17 01:23:57 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "F5 AI Guardrails 與 Red Team 存在伺服器端請求偽造 (SSRF) 漏洞，且已被列入 CISA 已知遭利用漏洞清單。當啟用特定非預設設定時，具備高權限的管理員可導致系統發送 HTTP 請求。"
+  },
+  "a9836f8d3cb489d49458568b8cdae20afb3512cd3b0c14a5e2becfd8db08835a": {
+    "action": "評估是否影響現有架構、授權或成本；必要時排入變更或採購評估。",
+    "generated_at": "2026-12-17 01:26:29 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Google Cloud 推出在 Google Antigravity 中以團隊形式運行 Swarm 與 Orchestrator 的功能，支援測試多代理工作流與 Gemini 4 Neon 等新模型。此更新旨在協助開發者將新模型與工作流應用於實際工作中。"
+  },
+  "adb186c80384b18e91fe8ce2e789f63c9f3e34bfef2bd6b2947cf1403239e231": {
+    "action": "請依據廠商說明執行緩解措施，並遵循 CISA BOD 26-04 指引進行修補；若無可用緩解方案，應考慮停止使用該產品並評估資產的網路暴露風險。",
+    "generated_at": "2026-12-17 01:23:28 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Microsoft Windows IIS 存在路徑等價解析不當漏洞（CVE-2026-105519），已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的攻擊者可透過網路執行程式碼，但攻擊成功前提是應用程式需使用 ASP.NET 表單驗證及特定配置。"
+  },
   "af3ee1af18dc8e50e0d7fe1d948b083dded3d6aa534c7d579ec64543d5e02c0a": {
     "action": "請 IT 部門參考來源連結中的廠商公告，進行軟體更新或執行相關緩解措施。",
     "generated_at": "2026-12-17 01:16:19 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "aprsc 2.0.20 至 3.0.2 之前的版本存在堆積溢位寫入漏洞（CWE-787），CVSS 評分為 9.3 嚴重等級。未經身分驗證的攻擊者可透過向 14580 埠傳送特定過濾器指令來損壞記憶體。"
+  },
+  "b72d530abdba54fc81886178f8bb3e6674f84907bfd5e686680bfdc03e01a4af": {
+    "action": "請依照廠商指示執行緩解措施並遵循 CISA BOD 26-04 指引；若無法取得緩解方案，應考慮停止使用該產品。",
+    "generated_at": "2026-12-17 01:25:47 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Mitel MiCollab 的音訊、網頁及視訊會議 (AWV) 元件存在危險檔案類型上傳漏洞（CWE-434）。由於檔案類型驗證不足，未經授權的攻擊者可上傳任意檔案，且此漏洞已被列入已知遭利用清單。"
+  },
+  "b94db5b3f4f962a214484cb303d2d88554dcee44bf08015c5792818734b08823": {
+    "action": "請依照原廠說明立即實施緩解措施，並評估資產的網路暴露風險。若無法取得緩解方案，應考慮停止使用該產品，並於 2026 年 11 月 28 日前完成處置。",
+    "generated_at": "2026-12-17 01:25:13 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "此漏洞影響 HPE 與 Juniper 的 Session Smart Conductor 及 Session Smart Router，屬於 OS 指令注入漏洞（CWE-78）。遠端攻擊者可透過特製的 salt minion ID 以 root 權限執行任意指令，且該漏洞已被確認遭利用。"
   },
   "bdffab0f5de4641682eca15af47fd86e211c7fb2a377ca042eff6c56def21e92": {
     "action": "請 IT 部門依據廠商公告進行系統更新或執行緩解措施，具體處置步驟應以官方公告內容為準。",
@@ -191,17 +383,53 @@
     "model": "gemini-3-flash-preview",
     "summary": "Oracle Internet Directory (OID Replication Server) 存在高風險漏洞，影響版本為 12.2.1.4.0 與 14.1.2.1.0。具備網路存取權限的高權限攻擊者可透過 LDAP 協議入侵系統，CVSS 評分達 9.1。"
   },
+  "c69d986e669726dc1173a9b6c0d4cf163b843476946d91a99c43c6646e819615": {
+    "action": "評估此更新是否影響現有架構、授權或成本，並視需求排入變更或採購評估。",
+    "generated_at": "2026-12-17 01:27:06 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "此為 Google Cloud 的產品更新，探討如何優化網站內容以因應 AI 爬蟲與 LLM 驅動的搜尋引擎。內容指出傳統 SEO 模式正在改變，網站需調整以利 AI 助理讀取資訊。"
+  },
   "cb3e134764617e5cc2907605c0fde05350799e2116d1d63ab7fc18c38809c711": {
     "action": "應依照廠商指示執行修補或緩解措施，並於 2026 年 12 月 18 日前完成；若無可用緩解方案，應停止使用該產品。",
     "generated_at": "2026-12-17 01:17:52 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Broadcom VMware vCenter Server 的 VMware Directory Service (vmdir) 存在身分驗證不當漏洞，已被列入 CISA KEV 名單。具備網路存取權限的遠端攻擊者可繞過驗證，進而執行具特權的目錄操作。"
   },
+  "cc5192485c708f1b8f52ee3a6dc20d877c6499a89ab46bc46f0ac71fa9b54b51": {
+    "action": "請立即依照廠商指示採取緩解措施，並確保符合 CISA BOD 26-04 規範；若為雲端服務且無法取得緩解措施，應停止使用該產品。",
+    "generated_at": "2026-12-17 01:24:27 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Ping Identity 的 PingIDM 存在權限保留不當漏洞（CVE-2026-80326），已被列入 CISA 已知遭利用漏洞清單。低權限使用者可藉由管理物件複製功能繞過欄位級存取控制，進而取得提升的權限或對應用程式的未授權控制。"
+  },
+  "d30359a9f648462fecb7ad798f9585d9a15030a4074a54b758c641f54af3505d": {
+    "action": "請依照廠商指示立即執行修補或緩解措施，並於 2026 年 11 月 30 日前完成；若無法執行緩解，應停止使用該產品。",
+    "generated_at": "2026-12-17 01:24:56 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "OSGeo GeoServer 存在 XML 注入漏洞，且已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可藉此讀取伺服器本地檔案，或透過偽造的請求存取特定的 HTTP/HTTPS URL。"
+  },
+  "d4062249dc0579d38b340e8f9dd3809be1ee49dd916b606945bab32f39e84be8": {
+    "action": "請依照廠商說明立即執行修補或緩解措施，並於 2026 年 11 月 28 日前完成；若無法取得修補程式，應考慮停止使用該產品。",
+    "generated_at": "2026-12-17 01:25:19 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Vates Xen Orchestra 存在輸入驗證不當漏洞（CVE-2026-133469），已被列入 CISA 已知遭利用漏洞清單。未經授權的攻擊者可透過特製的空 JSON 物件權杖繞過身分驗證，進而取得管理員權限執行操作。"
+  },
   "d6473b92d1189cb68e91f076d2102950287818a39bc835af226d84c372b843fd": {
     "action": "請依據廠商公告將 mcp-atlassian 更新至 0.24.1 或更高版本，或參考廠商提供的緩解措施進行處置。",
     "generated_at": "2026-12-17 01:15:53 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "mcp-atlassian 0.24.1 之前的版本存在路徑注入與 SSRF 漏洞。攻擊者可透過未經驗證的 attachment_id 發送身分驗證請求，並利用路徑遍歷讀取任意 Confluence REST 路徑。"
+  },
+  "dba02330f1737a2760f55e93550641fc21e4f52ed0fc519da4ab08b0b63017d9": {
+    "action": "應依照原廠說明採取緩解措施並評估資產的網路暴露風險；若無法取得緩解方案，應考慮停止使用該產品。",
+    "generated_at": "2026-12-17 01:23:16 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Fortinet FortiAnalyzer 與 FortiManager 存在身分驗證不當漏洞（CWE-287），且已知遭到利用。未經身分驗證的攻擊者可透過特製的 HTTP 或 HTTPS 請求，在受影響設備上執行管理指令。"
+  },
+  "de15e525fde48e965502abb3042c99453a5faed692dd8af1fa40187726593788": {
+    "action": "建議 IT 主管評估此更新是否影響現有架構、授權或成本，並視需求排入變更或採購評估流程。",
+    "generated_at": "2026-12-17 01:26:36 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "本情報為 VMware Cloud Foundation (VCF) 的產品更新，介紹 AI 基礎架構快速啟動（AI infrastructure quickstart）系列及其 vCenter 外掛程式的部署方式。其目的在於協助企業將 GPU 伺服器、網路與儲存設備整合為 AI 專案所需的基礎設施。"
   },
   "de7294a3745f04484d912e3681d847ea7a15f381c7d398da1f0790888a457274": {
     "action": "請依據廠商公告進行系統更新或採取緩解措施，具體處置步驟應以官方公告為準。",
@@ -238,5 +466,17 @@
     "generated_at": "2026-12-17 01:15:59 UTC+08:00",
     "model": "gemini-3-flash-preview",
     "summary": "Tenda AC6 路由器（版本 15.03.05.16）的 httpd 元件存在 OS 指令注入漏洞。攻擊者可透過操控 /goform/fast_setting_internet_set 檔案中的 mac/staticIp 參數進行攻擊，CVSS 評分達 9.3 嚴重等級。"
+  },
+  "f6402f637d5ef9641b5d48884037357ad01946d9c7d4793f931e79236d2dc831": {
+    "action": "請依照廠商指示執行緩解措施並評估資產的網際網路暴露風險，確保於 2026 年 11 月 30 日前完成修補，或在無法緩解時停止使用該產品。",
+    "generated_at": "2026-12-17 01:25:01 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "OSGeo GeoServer 存在授權錯誤漏洞（CWE-863），已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可透過帶有前綴的服務參數繞過角色檢查，進而執行受保護的操作。"
+  },
+  "fbe0da1732f5475b911dd34b5de3e8744f875e45d14ec7d21ac82df99ba8d965": {
+    "action": "請依照廠商指示執行緩解措施並遵循 CISA BOD 26-04 指引，若無法取得緩解方案則應評估停止使用該產品。",
+    "generated_at": "2026-12-17 01:24:04 UTC+08:00",
+    "model": "gemini-3-flash-preview",
+    "summary": "Cisco Secure Email Gateway 的 Anti-Spam 引擎存在動態評估程式碼指令中和不當漏洞（CWE-95），已被列入 CISA 已知遭利用清單。未經授權的遠端攻擊者可透過發送特製郵件標頭，在受影響系統中執行任意程式碼。"
   }
 }
