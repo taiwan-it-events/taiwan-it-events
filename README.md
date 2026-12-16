@@ -66,6 +66,27 @@ GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整�
 - 漏洞篩選門檻：`config/sources.json` → `vuln_sources` 的 `params`
   （`lookback_days`、`min_cvss`、`kev_recent`、`max_items`）。
 
+## 關注產品篩選與維護（watched products）
+
+漏洞與供應商情報量大，兩頁上方都有「只看關注產品」勾選篩選：主開關開啟後，
+只顯示命中已勾選關注產品的項目；每項產品旁顯示目前符合筆數，卡片上以
+「關注：產品名」標籤標示命中的產品。預設主開關關閉（全部顯示），勾選狀態
+存在瀏覽器 localStorage，下次開啟沿用。
+
+- 清單設定：`config/watched-products.json`，每項 `{id, name, keywords[]}`。
+  初始清單：SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、
+  Fortinet FortiGate、Palo Alto Networks。
+- 對應（mapping）規則：關鍵字不分大小寫、子字串包含即命中。漏洞頁比對
+  受影響產品（`affected`）與白話說明（`ai_summary`）；供應商頁比對產品欄位
+  （`product`）。例如 VMware 以 `vmware`/`vcenter`/`esxi`/`vsphere` 命中，
+  Fortinet FortiGate 以 `fortigate`/`fortios`/`fortinet` 命中。關鍵字太短
+  （如 `sap`、`aws`）可能誤命中其他文字，調整時請留意。
+- 維護方式：開 `manage.html`（關注產品維護）可新增/刪除產品、編輯名稱與
+  關鍵字，草稿存在瀏覽器 localStorage。靜態站無法直接儲存：按「產生 JSON」
+  後複製或下載，把內容 commit 到 repo 的 `config/watched-products.json`
+  （維護頁附 GitHub 編輯連結），或交給 Muse 代為更新；commit 後 Pages
+  重新部署即生效，兩頁篩選共用同一份清單。
+
 ## 資料處理規則
 
 - 去重：活動以（名稱小寫＋日期）、漏洞以 CVE ID（KEV 與 NVD 同 ID 合併，CVSS 由 NVD 補）、

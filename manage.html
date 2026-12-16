@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="zh-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>關注產品維護｜台灣科技情報</title>
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><h1>關注產品維護</h1>
+<p class="meta">關注產品清單同時用於「CVE／KEV 漏洞情報」與「供應商／產品情報」的篩選對應（mapping）：每項產品以關鍵字比對漏洞的受影響產品／白話說明與供應商的產品欄位，不分大小寫、子字串包含即算命中。</p></header>
+<nav><a href="index.html">首頁</a><a href="events.html">台灣研討會與工作坊</a><a href="vulns.html">CVE／KEV 漏洞情報</a><a href="vendors.html">供應商／產品情報</a><a href="manage.html" aria-current="page">關注產品維護</a></nav>
+<main>
+<p class="meta" id="manage-note">載入中…</p>
+<div id="product-list"></div>
+<p><button type="button" id="add-product">＋ 新增關注產品</button>
+<button type="button" id="discard-draft" hidden>捨棄本機草稿，重新載入線上設定</button></p>
+<h2>產生設定檔</h2>
+<p class="meta">本站為靜態頁面，無法直接儲存。編輯完成後按「產生 JSON」，再把內容 commit 到 GitHub repo 的
+<a href="https://github.com/taiwan-it-events/taiwan-it-events/edit/main/config/watched-products.json" target="_blank" rel="noopener">config/watched-products.json</a>
+（覆蓋原內容），或把 JSON 交給 Muse 代為更新。commit 後 GitHub Pages 重新部署即生效。編輯中的草稿會存在此瀏覽器（localStorage），重新整理不會遺失。</p>
+<p><button type="button" id="generate">產生 JSON</button>
+<button type="button" id="copy-json">複製 JSON</button>
+<button type="button" id="download-json">下載 watched-products.json</button>
+<span class="meta" id="manage-status"></span></p>
+<textarea id="json-output" rows="18" readonly placeholder="按「產生 JSON」後顯示於此"></textarea>
+</main>
+<footer>關注產品清單以 repo 內 config/watched-products.json 版本控管；比對規則與維護方式見 README.md。</footer>
+<script src="assets/manage.js"></script>
+</body></html>
