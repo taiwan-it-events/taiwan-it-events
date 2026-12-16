@@ -1,7 +1,7 @@
-// 共用渲染與關注產品篩選。
+// 共用渲染與關注項目篩選。
 function esc(s){return String(s??"未提供").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function link(url,text){return url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text||url)}</a>`:esc(text||"未提供")}
-// 回傳文字命中的關注產品名稱陣列（依設定順序）；text 為比對用字串。
+// 回傳文字命中的關注項目名稱陣列（依設定順序）；text 為比對用字串。
 function matchWatched(text,products){
   const t=String(text||"").toLowerCase();
   if(!t)return [];
@@ -15,7 +15,7 @@ async function loadWatched(){
     return Array.isArray(d.products)?d.products.filter(p=>p&&p.id&&p.name):[];
   }catch(e){return null;}
 }
-// opts.watched: {storageKey, matchText(item)->string} 啟用關注產品篩選列（#filter）。
+// opts.watched: {storageKey, matchText(item)->string} 啟用關注項目篩選列（#filter）。
 async function loadSection(jsonPath,renderItem,opts){
   opts=opts||{};
   const meta=document.getElementById("meta"),status=document.getElementById("status"),
@@ -48,15 +48,17 @@ async function loadSection(jsonPath,renderItem,opts){
     const counts={};watched.forEach(p=>counts[p.id]=0);
     items.forEach(i=>watched.forEach(p=>{if(i._watched.includes(p.name))counts[p.id]++;}));
     filterEl.innerHTML=
-      `<label class="filter-master"><input type="checkbox" id="watched-only"${state.only?" checked":""}> 只看關注產品</label>`+
+      `<label class="filter-master"><input type="checkbox" id="watched-only"${state.only?" checked":""}> 只看關注項目</label>`+
       watched.map(p=>`<label class="filter-item"><input type="checkbox" class="watched-product" value="${esc(p.id)}"${state.selected.includes(p.id)?" checked":""}> ${esc(p.name)}（${counts[p.id]}）</label>`).join("")+
-      `<span class="meta" id="filter-count"></span>`+
-
+      `<button type="button" id="filter-clear">清除篩選</button>`+
+      `<span class="meta" id="filter-count"></span>`;
     filterEl.querySelector("#watched-only").addEventListener("change",e=>{
       state.only=e.target.checked;save();draw(currentQuery());});
     filterEl.querySelectorAll(".watched-product").forEach(cb=>cb.addEventListener("change",()=>{
       state.selected=[...filterEl.querySelectorAll(".watched-product:checked")].map(x=>x.value);
       save();draw(currentQuery());}));
+    filterEl.querySelector("#filter-clear").addEventListener("click",()=>{
+      state={only:false,selected:watched.map(p=>p.id)};save();buildFilter();draw(currentQuery());});
   }
   function save(){try{localStorage.setItem(opts.watched.storageKey,JSON.stringify(state));}catch(e){}}
   function currentQuery(){const b=document.getElementById("search");
@@ -71,7 +73,7 @@ async function loadSection(jsonPath,renderItem,opts){
     grid.innerHTML=shown.length?shown.map(i=>renderItem(i,i._watched||[])).join("")
       :"<p>沒有符合的資料。</p>";
     const fc=document.getElementById("filter-count");
-    if(fc)fc.textContent=`顯示 ${shown.length}／共 ${items.length} 筆（關注產品符合 ${watchedTotal} 筆）`;
+    if(fc)fc.textContent=`顯示 ${shown.length}／共 ${items.length} 筆（關注項目符合 ${watchedTotal} 筆）`;
   };
   draw("");
   const box=document.getElementById("search");
@@ -95,4 +97,4 @@ function aiBlock(i){
     (act?`<p><span class="label">具體處置：</span>${esc(act)}</p>`:"")+
     "</div>";
 }
-if(typeof module!=="undefined"&&module.exports)module.exports={matchWatched,concreteAction,esc};
+if(typeof module!=="undefined"&&module.exports)module.exports={matchWatched,concreteAction,esc,loadSection,loadWatched};
