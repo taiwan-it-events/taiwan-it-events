@@ -1,7 +1,4 @@
-"""漏洞情報：CISA KEV（已知遭利用）+ NIST NVD 近期高 CVSS CVE，合併去重。
-KVE 查證（2026-12-17）：KVE = Korea Vulnerabilities and Exposures，韓國 KISA/KrCERT 管理，
-入口 knvd.krcert.or.kr；條目多未公開、無公開機器可讀 feed，故本站不自動蒐集 KVE，
-僅在頁面說明並連結官方入口，不捏造 KVE 資料。KEV 與 KVE 為不同系統，不混用名稱。"""
+"""漏洞情報：CISA KEV（已知遭利用）+ NIST NVD 近期高 CVSS CVE，合併去重。"""
 import sys
 import urllib.parse
 from datetime import timedelta, timezone
@@ -12,7 +9,21 @@ from common import (MISSING, clean_text, dedupe, fetch_json, field, fmt_date,
                     load_json, now_taipei, parse_date, write_data)
 
 KEV_PAGE = "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-KVE_PORTAL = "https://knvd.krcert.or.kr"
+
+
+def severity_label(score):
+    """CVSS 分數 → 白話嚴重程度；無分數回傳 None（不顯示，不臆測）。"""
+    if score is None:
+        return None
+    if score >= 9.0:
+        return "重大"
+    if score >= 7.0:
+        return "高"
+    if score >= 4.0:
+        return "中"
+    if score > 0:
+        return "低"
+    return "無"
 
 
 def kev_items(catalog, recent=30):
@@ -81,6 +92,7 @@ def nvd_items(payload, min_cvss=9.0):
             "published_label": "CVE 公開日期",
             "cvss": f"{score}（CVSS v{ver}，{sev}）",
             "cvss_score": score,
+            "severity": severity_label(score),
             "affected": nvd_affected(cve),
             "cause": field(", ".join(cwes)),
             "impact": clean_text(desc),
@@ -103,6 +115,8 @@ def merge(kev, nvd):
             k["kind"] = "CISA KEV（已知遭利用）＋ CVE（NVD）"
             if k["cvss"] == MISSING:
                 k["cvss"] = n["cvss"]
+                k["cvss_score"] = n.get("cvss_score")
+                k["severity"] = n.get("severity")
             if n.get("affected") != MISSING:
                 k["affected"] = k["affected"] + "；NVD CPE：" + n["affected"]
             k.setdefault("references", n.get("references", []))
@@ -143,8 +157,7 @@ def main():
             status.append({"id": src["id"], "name": src["name"], "status": "failed",
                            "detail": f"{type(e).__name__}: {e}"})
     items = merge(kev, nvd)[: params.get("max_items", 50) + params.get("kev_recent", 30)]
-    extra = {"kve_note": "KVE（Korea Vulnerabilities and Exposures，韓國 KISA/KrCERT）條目多未公開且無公開機器可讀 feed，本站不自動蒐集、不捏造；官方入口：" + KVE_PORTAL,
-             "filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示。"}
+    extra = {"filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示；標「已知遭利用」者為 CISA 確認已被實際攻擊利用，請優先處理。"}
     data = write_data("data/vulns.json", items, status, extra)
     print(f"vulns: {data['count']} items, stale={data['stale']}, "
           f"sources ok={sum(s['status']=='ok' for s in status)}/{len(status)}")
