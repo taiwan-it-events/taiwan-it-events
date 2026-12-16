@@ -1,5 +1,5 @@
 {
-  "description": "關注產品清單：漏洞（CVE／KEV）與供應商情報頁面用關鍵字對應（mapping）篩選。比對方式為不分大小寫的子字串包含；維護方式見 manage.html 或 README。",
+  "description": "關注產品清單：漏洞（CVE／KEV）與供應商情報頁面以關鍵字對應篩選，比對方式為不分大小寫的子字串包含。由 Muse 維護。",
   "products": [
     {
       "id": "sap",
@@ -79,6 +79,49 @@
         "globalprotect"
       ],
       "name": "Palo Alto Networks"
+    },
+    {
+      "id": "microsoft",
+      "name": "微軟",
+      "keywords": [
+        "microsoft",
+        "微軟"
+      ]
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "keywords": [
+        "windows"
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "keywords": [
+        "linux"
+      ]
+    },
+    {
+      "id": "cisco",
+      "name": "CISCO",
+      "keywords": [
+        "cisco",
+        "ios xe",
+        "ios-xe",
+        "nx-os",
+        "asa",
+        "firepower"
+      ]
+    },
+    {
+      "id": "radware",
+      "name": "Radware",
+      "keywords": [
+        "radware",
+        "alteon",
+        "defensepro"
+      ]
     }
   ]
 }
