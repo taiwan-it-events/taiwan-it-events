@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 00:40:44 UTC+08:00",
+  "generated_at": "2026-12-17 01:14:31 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -38,7 +38,11 @@
         "https://access.redhat.com/security/cve/CVE-2026-152697",
         "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
         "https://bugzilla.redhat.com/show_bug.cgi?id=2598125"
-      ]
+      ],
+      "ai_summary": "Compliance Operator 存在權限提升漏洞（CVE-2026-152697），CVSS 評分為 9.9 極高風險。具備特定權限的使用者可透過修改自定義資源，使該 Operator 利用其特權服務帳戶執行叢集層級的操作。",
+      "ai_action": "建議 IT 主管應參考廠商公告進行更新或緩解措施，具體處置步驟以廠商提供的資訊為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:14:35 UTC+08:00"
     },
     {
       "id": "CVE-2026-127430",
@@ -58,7 +62,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Fusion Middleware 的 Service Delivery Platform（Messaging Enabler 元件）存在高風險漏洞，受影響版本包含 12.2.1.4.0 與 14.1.2.0.0。低權限攻擊者可透過 T3 或 IIOP 協定進行網路存取並入侵系統，CVSS 評分達 9.9 臨界等級。",
+      "ai_action": "請 IT 主管依據廠商公告進行系統更新或執行緩解措施，若 NVD 未提供具體步驟，應以廠商發布的處置建議為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:14:42 UTC+08:00"
     },
     {
       "id": "CVE-2026-127470",
@@ -78,7 +86,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Fusion Middleware 的 Oracle Forms 產品（版本 12.2.1.19.0 與 14.1.2.0.0）存在高風險漏洞（CVSS 9.9）。低權限攻擊者可透過 HTTP 網路存取輕易入侵系統，影響組件包含 Forms Services、C/S 與 Charmode。",
+      "ai_action": "請依據廠商公告進行系統更新或採取緩解措施，具體處置步驟應以官方公告為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:14:48 UTC+08:00"
     },
     {
       "id": "CVE-2026-127506",
@@ -98,7 +110,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Database Server 的 Oracle Text 元件存在安全漏洞，受影響版本包含 19.3-19.33、21.3-21.24 及 23.4.0-23.26.4。具備 Create Session 權限與網路存取能力的低權限攻擊者，可透過 Oracle Net 輕易利用此漏洞。",
+      "ai_action": "建議 IT 部門依照廠商公告進行系統更新或採取緩解措施，以修補此 CVSS 評分為 9.9 的嚴重漏洞。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:14:55 UTC+08:00"
     },
     {
       "id": "CVE-2026-127583",
@@ -118,7 +134,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Hyperion Calculation Manager 的 Rules 組件存在安全漏洞（CVE-2026-127583），受影響版本為 11.2.26。低權限攻擊者可透過 HTTP 網路存取入侵系統，CVSS 評分達 9.9 嚴重等級。",
+      "ai_action": "請 IT 部門依據廠商公告之說明進行系統更新或執行緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:01 UTC+08:00"
     },
     {
       "id": "CVE-2026-125284",
@@ -140,7 +160,11 @@
         "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/libraries/adapter/filesystem/file.php#L66",
         "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/site/controllers/order.php#L652",
         "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/site/helpers/lib.vikappointments.php#L1287"
-      ]
+      ],
+      "ai_summary": "WordPress 的 VikAppointments Services Booking Calendar 外掛程式（1.2.23 及以前版本）存在任意檔案上傳漏洞。此漏洞因上傳功能缺乏執行檔副檔名驗證，導致可繞過 WordPress 檔案上傳 API，CVSS 風險評分為 9.8 分。",
+      "ai_action": "建議 IT 主管應依據廠商公告進行版本更新或執行緩解措施，目前來源未提供具體處置步驟。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:07 UTC+08:00"
     },
     {
       "id": "CVE-2026-133427",
@@ -162,7 +186,11 @@
         "https://plugins.trac.wordpress.org/browser/wp-steam-auth/tags/0.6.4/library/openid.php#L911",
         "https://plugins.trac.wordpress.org/browser/wp-steam-auth/tags/0.6.4/wp-steam-auth.php#L106",
         "https://plugins.trac.wordpress.org/browser/wp-steam-auth/tags/0.6.4/wp-steam-auth.php#L91"
-      ]
+      ],
+      "ai_summary": "WordPress 的 WP Steam Auth 外掛程式存在身分驗證繞過漏洞（CVE-2026-133427），影響 0.6.4（含）以前的所有版本。此漏洞源於 OpenID 登入回呼機制錯誤信任請求參數，導致攻擊者可繞過身分驗證，CVSS 評分為 9.8 嚴重等級。",
+      "ai_action": "請 IT 部門依據廠商公告進行系統更新或執行緩解措施；若 NVD 未提供具體步驟，應以官方公告之處置方式為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:14 UTC+08:00"
     },
     {
       "id": "CVE-2026-127434",
@@ -182,7 +210,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Fusion Middleware 的 Oracle Business Process Management Suite（Human Workflow 元件）存在嚴重漏洞，影響版本為 12.2.1.4.0 與 14.1.2.0.0。低權限攻擊者可透過 SOAP 網路存取進行攻擊，CVSS 評分達 9.6。",
+      "ai_action": "請 IT 部門依照廠商公告之說明進行系統更新或採取緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:19 UTC+08:00"
     },
     {
       "id": "CVE-2026-152163",
@@ -204,7 +236,11 @@
         "https://gist.github.com/H3rmesk1t/0e01f9c3ceb7e12c4af67a344d284ae2",
         "https://vuldb.com/cve/CVE-2026-152163",
         "https://vuldb.com/submit/1127899"
-      ]
+      ],
+      "ai_summary": "D-Link DIR-629 1.03.B01 版本的 UPnP SSDP 服務存在 OS 指令注入漏洞（CWE-77, CWE-78），遠端攻擊者可透過操縱 ST 參數進行攻擊。此漏洞 CVSS 評分為 9.3 嚴重等級，且相關攻擊程式碼已公開。",
+      "ai_action": "請 IT 部門依據廠商公告進行更新或採取緩解措施；若 NVD 未提供具體處置步驟，應以廠商官方說明為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:25 UTC+08:00"
     },
     {
       "id": "CVE-2026-152164",
@@ -226,7 +262,11 @@
         "https://gist.github.com/ReKon64/58eb0043351183cb3c6fc5ca37a5725b",
         "https://vuldb.com/cve/CVE-2026-152164",
         "https://vuldb.com/submit/1127000"
-      ]
+      ],
+      "ai_summary": "D-Link AQUILA PRO AI M60 路由器（版本 1.20.B02/1.87.01）的 httpd 元件存在安全性漏洞。遠端攻擊者可透過操控 filename 參數執行 OS 指令注入，CVSS 評分達 9.3 嚴重等級。",
+      "ai_action": "請 IT 部門參考廠商公告之更新或緩解措施進行處置，以防範遠端指令注入風險。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:31 UTC+08:00"
     },
     {
       "id": "CVE-2026-112349",
@@ -247,7 +287,11 @@
       "references": [
         "https://teaching.doc.ic.ac.uk/wacc_compiler/",
         "https://www.vulncheck.com/advisories/imperial-college-london-wacc-reference-compiler-unsandboxed-emulation-rce-via-compile-plain"
-      ]
+      ],
+      "ai_summary": "Imperial College London WACC Reference Compiler 存在嚴重漏洞（CVSS 9.3），其 /compile/plain HTTP API 的模擬輸出模式未將使用者提交的程式與主機隔離。這允許遠端未經授權的攻擊者在主機上執行程式碼。",
+      "ai_action": "建議 IT 部門依據來源連結中的廠商公告，進行必要的系統更新或採取緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:36 UTC+08:00"
     },
     {
       "id": "CVE-2026-143980",
@@ -269,7 +313,11 @@
         "https://mistserver.org/download",
         "https://releases.mistserver.org/changelog",
         "https://www.vulncheck.com/advisories/mistserver-before-3.13.1-ssrf-via-rtmp-play-audio-parameter"
-      ]
+      ],
+      "ai_summary": "MistServer 3.13.1 之前的版本在 RTMP 輸出處理程式中存在伺服器端請求偽造（SSRF）漏洞。未經身分驗證的檢視者可透過播放串流名稱中的音訊參數，誘導伺服器向攻擊者指定的 URL 發送 HEAD 或 GET 請求。",
+      "ai_action": "建議 IT 主管依據廠商公告進行版本更新或採取緩解措施，若 NVD 未提供具體步驟，應以廠商官方說明為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:42 UTC+08:00"
     },
     {
       "id": "CVE-2023-54427",
@@ -291,7 +339,11 @@
         "https://github.com/songquanpeng/one-api/blob/v0.6.11-preview.7/model/main.go#L25-L47",
         "https://github.com/songquanpeng/one-api/blob/v0.6.11-preview.7/web/default/src/components/LoginForm.js#L86-L87",
         "https://github.com/songquanpeng/one-api/issues/1502"
-      ]
+      ],
+      "ai_summary": "One-api 0.6.11-preview.7（含）以前版本存在預設憑證漏洞，系統會為 root 帳號設定固定密碼「123456」。未經身分驗證的遠端攻擊者可透過特定 API 登入並取得系統控制權。",
+      "ai_action": "建議依據廠商公告進行系統更新或執行緩解措施；若 NVD 未提供具體步驟，應以廠商官方說明為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:48 UTC+08:00"
     },
     {
       "id": "CVE-2026-152952",
@@ -312,7 +364,11 @@
       "references": [
         "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-cf68-pxw7-c8fr",
         "https://www.vulncheck.com/advisories/mcp-atlassian-before-0.24.1-ssrf-via-confluence-download-attachment-attachment-id"
-      ]
+      ],
+      "ai_summary": "mcp-atlassian 0.24.1 之前的版本存在路徑注入與 SSRF 漏洞。攻擊者可透過未經驗證的 attachment_id 發送身分驗證請求，並利用路徑遍歷讀取任意 Confluence REST 路徑。",
+      "ai_action": "請依據廠商公告將 mcp-atlassian 更新至 0.24.1 或更高版本，或參考廠商提供的緩解措施進行處置。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:53 UTC+08:00"
     },
     {
       "id": "CVE-2026-153349",
@@ -334,7 +390,11 @@
         "https://github.com/qwq-nm/CVE/tree/main/CVE11",
         "https://vuldb.com/cve/CVE-2026-153349",
         "https://vuldb.com/submit/1129626"
-      ]
+      ],
+      "ai_summary": "Tenda AC6 路由器（版本 15.03.05.16）的 httpd 元件存在 OS 指令注入漏洞。攻擊者可透過操控 /goform/fast_setting_internet_set 檔案中的 mac/staticIp 參數進行攻擊，CVSS 評分達 9.3 嚴重等級。",
+      "ai_action": "請 IT 部門依據廠商公告進行系統更新或緩解處置；若 NVD 未提供具體步驟，應以廠商官方說明為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:15:59 UTC+08:00"
     },
     {
       "id": "CVE-2026-121878",
@@ -354,7 +414,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://cert-portal.siemens.com/productcert/html/ssa-376555.html"
-      ]
+      ],
+      "ai_summary": "SICAM FSI Manager（V1.5.0 以前版本）存在寫死憑證導致的身份驗證繞過漏洞。此漏洞（CVSS 9.3）可允許未經授權的遠端攻擊者執行任意程式碼。",
+      "ai_action": "應依據廠商公告進行更新或緩解措施；若 NVD 未提供具體步驟，請以廠商發布的處置建議為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:06 UTC+08:00"
     },
     {
       "id": "CVE-2026-153405",
@@ -376,7 +440,11 @@
         "https://github.com/qwq-nm/CVE/tree/main/CVE15",
         "https://vuldb.com/cve/CVE-2026-153405",
         "https://vuldb.com/submit/1129630"
-      ]
+      ],
+      "ai_summary": "Tenda AC18 15.03.05.19 的 netctrl 組件中存在 OS 指令注入漏洞（CWE-77, CWE-78），遠端攻擊者可藉由操縱 tpi_set_user_policy 函式執行攻擊。此漏洞 CVSS 評分為 9.3 且攻擊程式碼已公開。",
+      "ai_action": "建議 IT 主管依據廠商公告進行系統更新或採取緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:13 UTC+08:00"
     },
     {
       "id": "CVE-2026-154162",
@@ -398,7 +466,11 @@
         "http://he.fi/aprsc/down/",
         "https://github.com/hessu/aprsc/blob/f06ea9eb6d27903433d47ea5e97684713adb3e2b/src/filter.c#L1005-L1024",
         "https://github.com/hessu/aprsc/blob/f06ea9eb6d27903433d47ea5e97684713adb3e2b/src/login.c#L459-L470"
-      ]
+      ],
+      "ai_summary": "aprsc 2.0.20 至 3.0.2 之前的版本存在堆積溢位寫入漏洞（CWE-787），CVSS 評分為 9.3 嚴重等級。未經身分驗證的攻擊者可透過向 14580 埠傳送特定過濾器指令來損壞記憶體。",
+      "ai_action": "請 IT 部門參考來源連結中的廠商公告，進行軟體更新或執行相關緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:19 UTC+08:00"
     },
     {
       "id": "CVE-2026-153406",
@@ -420,7 +492,11 @@
         "https://github.com/qwq-nm/CVE/tree/main/CVE16",
         "https://vuldb.com/cve/CVE-2026-153406",
         "https://vuldb.com/submit/1129641"
-      ]
+      ],
+      "ai_summary": "TOTOLINK EX200 5.2.3c.7200_B20190524 版本的 Page Authentication 組件存在存取控制不當漏洞（CWE-266, CWE-284）。攻擊者可透過操縱 admpass/oldadmpass 參數影響 setPasswordCfg 函式，CVSS 評分達 9.3 嚴重等級。",
+      "ai_action": "請 IT 部門依據廠商公告進行系統更新或執行緩解措施，具體處置步驟應以官方公告內容為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:24 UTC+08:00"
     },
     {
       "id": "CVE-2026-73689",
@@ -442,7 +518,11 @@
         "https://www.ictbroadcast.com/",
         "https://www.vulncheck.com/advisories/ictbroadcast-before-7.3.01-unauthenticated-sql-injection-via-response-php",
         "https://www.vulncheck.com/blog/ictbroadcast-response-php-unauthenticated-sql-injection"
-      ]
+      ],
+      "ai_summary": "ICTBroadcast 7.3.01 之前的版本存在 SQL 注入漏洞（CWE-89），遠端攻擊者可透過未經授權的 Webhook 讀取或修改應用程式資料庫。此漏洞 CVSS 評分達 9.3，屬於嚴重（CRITICAL）等級。",
+      "ai_action": "建議 IT 主管應依據廠商公告進行系統更新或採取緩解措施，將 ICTBroadcast 升級至安全版本。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:30 UTC+08:00"
     },
     {
       "id": "CVE-2026-127457",
@@ -462,7 +542,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Internet Directory (OID Replication Server) 存在高風險漏洞，影響版本為 12.2.1.4.0 與 14.1.2.1.0。具備網路存取權限的高權限攻擊者可透過 LDAP 協議入侵系統，CVSS 評分達 9.1。",
+      "ai_action": "請依據廠商公告之說明進行系統更新或採取緩解措施，具體處置步驟應以廠商官方公告為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:36 UTC+08:00"
     },
     {
       "id": "CVE-2026-127505",
@@ -482,7 +566,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Autonomous Database Serverless 的 ADBS Docker Image 組件存在嚴重漏洞（CVE-2026-127505），受影響版本為 26.9.4.1-26ai 與 26.9.4.2。具備網路存取權限的高權限攻擊者可利用此漏洞，CVSS 風險評分達 9.1。",
+      "ai_action": "建議 IT 部門應依據廠商公告之指示，針對受影響版本進行更新或採取緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:43 UTC+08:00"
     },
     {
       "id": "CVE-2026-127436",
@@ -502,7 +590,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Fusion Middleware 的 Business Process Management Suite（BPM Composer 組件）存在嚴重漏洞，受影響版本包含 12.2.1.4.0 與 14.1.2.0.0。此漏洞允許未經身分驗證的攻擊者存取基礎設施，CVSS 評分達 9.0。",
+      "ai_action": "請 IT 部門依據廠商公告進行系統更新或執行緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:50 UTC+08:00"
     },
     {
       "id": "CVE-2026-127581",
@@ -522,7 +614,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://www.oracle.com/security-alerts/cspudec2026.html"
-      ]
+      ],
+      "ai_summary": "Oracle Hospitality OPERA 5 Property Services 的 Opera Servlet 組件存在嚴重漏洞（CVSS 9.0），影響版本為 5.6.27.0-5.6.27.9 及 5.6.28.0-5.6.28.3。低權限攻擊者可透過網路存取輕易利用此漏洞，其成因為缺少關鍵功能的身份驗證（CWE-306）。",
+      "ai_action": "請 IT 部門確認受影響軟體版本，並依據廠商公告之說明進行更新或採取緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:16:56 UTC+08:00"
     },
     {
       "id": "CVE-2026-151302",
@@ -544,7 +640,11 @@
         "https://github.com/wangjunchao187-beep/vulnerability-report/blob/main/Tenda_W18E_V2.0_V16.01.0.23(5258)_Command_Injection_Report_EN.docx",
         "https://vuldb.com/cve/CVE-2026-151302",
         "https://vuldb.com/submit/1122987"
-      ]
+      ],
+      "ai_summary": "Tenda W18E 16.01.0.23(5258) 的 httpd 元件存在 OS 指令注入漏洞（CWE-77、CWE-78）。遠端攻擊者可透過操縱 logoUrl 參數觸發漏洞，且目前該漏洞的利用程式已在公開管道流傳。",
+      "ai_action": "請 IT 部門參考來源連結中的廠商公告，進行必要的系統更新或執行緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:03 UTC+08:00"
     },
     {
       "id": "CVE-2026-151571",
@@ -566,7 +666,11 @@
         "https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_mp_mode.ccp_Unauthenticated_Factory_Reset.md",
         "https://vuldb.com/cve/CVE-2026-151571",
         "https://vuldb.com/submit/1124764"
-      ]
+      ],
+      "ai_summary": "D-Link DIR-651 1.10NA B02 版本的 /mp_mode.ccp 檔案存在授權缺失漏洞（CWE-862, CWE-863），遠端攻擊者可透過操縱 resetLed 參數進行攻擊。此漏洞 CVSS 評分為 9.3 且利用程式碼已公開，具有高度風險。",
+      "ai_action": "建議 IT 主管依據廠商公告進行更新或採取緩解措施，並留意漏洞利用程式碼已公開之風險。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:10 UTC+08:00"
     },
     {
       "id": "CVE-2026-151621",
@@ -588,7 +692,11 @@
         "https://github.com/limou89/vul/blob/main/Belkin_F7D4301_v1_nvramdl.cgi_nvramul.cgi_Unauthenticated_Configuration_Backup_Restore.md",
         "https://vuldb.com/cve/CVE-2026-151621",
         "https://vuldb.com/submit/1126294"
-      ]
+      ],
+      "ai_summary": "Belkin F7D4301 1.00.30 版本的 HTTP 網頁管理伺服器存在身分驗證缺失漏洞（CWE-287、CWE-306）。此漏洞可遭遠端攻擊，且相關攻擊程式碼已公開，風險評分為 9.3 嚴重等級。",
+      "ai_action": "建議 IT 主管應依據廠商公告進行更新或採取緩解措施，因 NVD 來源未提供具體處置步驟。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:15 UTC+08:00"
     },
     {
       "id": "CVE-2026-151622",
@@ -610,7 +718,11 @@
         "https://github.com/limou89/vul/blob/main/Linksys_WRT54GL_apply.cgi_session.cgi_Gozila.cgi_Authentication_Bypass.md",
         "https://vuldb.com/cve/CVE-2026-151622",
         "https://vuldb.com/submit/1126345"
-      ]
+      ],
+      "ai_summary": "Linksys WRT54GL 4.30.18 版本的 httpd 元件存在缺少身分驗證的嚴重漏洞（CVSS 9.3），攻擊者可遠端發動攻擊。目前該漏洞的攻擊程式碼已公開，可能導致未經授權的存取。",
+      "ai_action": "請 IT 部門立即參考廠商公告進行更新或採取緩解措施，具體處置步驟依廠商說明為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:21 UTC+08:00"
     },
     {
       "id": "CVE-2026-151623",
@@ -632,7 +744,11 @@
         "https://github.com/limou89/vul/blob/main/Linksys_E2500_tmUnblock.cgi_Authentication_Bypass.md",
         "https://vuldb.com/cve/CVE-2026-151623",
         "https://vuldb.com/submit/1126346"
-      ]
+      ],
+      "ai_summary": "Linksys E2500 2.0.00.001 的 httpd 元件存在身分驗證缺失漏洞（CWE-287, CWE-306），遠端攻擊者可藉由操縱 http_passwd 參數進行攻擊。此漏洞 CVSS 評分達 9.3 且攻擊程式碼已公開，具備高度遠端攻擊風險。",
+      "ai_action": "請 IT 部門依據廠商公告進行系統更新或採取緩解措施，若 NVD 未提供具體步驟，應以廠商最新公告為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:28 UTC+08:00"
     },
     {
       "id": "CVE-2026-152160",
@@ -654,7 +770,11 @@
         "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/04-wakeup-wps-command-injection",
         "https://vuldb.com/cve/CVE-2026-152160",
         "https://vuldb.com/submit/1097074"
-      ]
+      ],
+      "ai_summary": "Netis NC63 3.0.0.3327 版本的 Wake-on-LAN/WPS-PIN 元件存在 OS 指令注入漏洞（CWE-77, CWE-78）。遠端攻擊者可透過操縱 wakeup_mac 或 pin_host 參數進行攻擊，此漏洞 CVSS 評分為 9.3 嚴重等級且攻擊程式碼已公開。",
+      "ai_action": "建議 IT 主管應依據廠商公告進行系統更新或採取緩解措施，並留意該漏洞可被遠端利用的風險。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:34 UTC+08:00"
     },
     {
       "id": "CVE-2026-152161",
@@ -676,7 +796,11 @@
         "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/05-tools-ping-injection",
         "https://vuldb.com/cve/CVE-2026-152161",
         "https://vuldb.com/submit/1097075"
-      ]
+      ],
+      "ai_summary": "Netis NC63 3.0.0.3327 的 Ping Traceroute 診斷工具組件存在 OS 指令注入漏洞（CWE-77, CWE-78）。遠端攻擊者可透過操縱 /bin/netis.cgi 檔案中 tools_set 函式的 IpAddr 參數來執行攻擊。",
+      "ai_action": "建議 IT 主管依據廠商公告進行更新或採取緩解措施，並參考來源連結中的處置步驟。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:41 UTC+08:00"
     },
     {
       "id": "CVE-2026-142119",
@@ -692,7 +816,11 @@
       "due_date": "2026-12-18",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "ONLYOFFICE Workspace 在運行於 Mono 的 Linux 部署環境中存在數據真實性驗證不足漏洞，已被列入 CISA 已知遭利用清單。未經身分驗證的遠端攻擊者可藉由未經完整性驗證的 ViewState 數據執行任意指令。",
+      "ai_action": "請依照廠商說明採取緩解措施，並於 2026 年 12 月 18 日前完成修補；若無可用緩解措施，應評估資產暴露風險或停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-123903",
@@ -708,7 +836,11 @@
       "due_date": "2026-12-18",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Broadcom VMware vCenter Server 的 VMware Directory Service (vmdir) 存在身分驗證不當漏洞，已被列入 CISA KEV 名單。具備網路存取權限的遠端攻擊者可繞過驗證，進而執行具特權的目錄操作。",
+      "ai_action": "應依照廠商指示執行修補或緩解措施，並於 2026 年 12 月 18 日前完成；若無可用緩解方案，應停止使用該產品。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:52 UTC+08:00"
     },
     {
       "id": "CVE-2026-151104",
@@ -730,7 +862,11 @@
         "https://github.com/Zimo-666/cves/tree/main/fanvil-i16s/01-websocket-diagnostic-command-injection",
         "https://vuldb.com/cve/CVE-2026-151104",
         "https://vuldb.com/submit/1096302"
-      ]
+      ],
+      "ai_summary": "Fanvil i16S 設備（版本 2.12.19 及以下）的 Diagnostic Endpoint 組件存在 OS 指令注入漏洞（CWE-77, CWE-78）。此漏洞涉及 /customer/bin/I10V 檔案，攻擊者可遠端發動攻擊，且相關漏洞利用程式已公開。",
+      "ai_action": "請 IT 部門參考廠商公告進行系統更新或採取緩解措施，並依據官方建議執行後續處置。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:17:59 UTC+08:00"
     },
     {
       "id": "CVE-2026-151156",
@@ -752,7 +888,11 @@
         "https://github.com/graphworlok/reyee-firmware-analysis",
         "https://vuldb.com/cve/CVE-2026-151156",
         "https://vuldb.com/submit/1122319"
-      ]
+      ],
+      "ai_summary": "Ruijie ReyeeOS 2.248 的 Easydisc SON EasyDiscovery Discovery Daemon 組件存在安全漏洞。遠端攻擊者可透過操縱 networkId 參數執行 OS 指令注入攻擊，此漏洞 CVSS 評分為 9.3，屬於嚴重等級。",
+      "ai_action": "請 IT 主管依據廠商公告進行系統更新或緩解處置，具體步驟需參考來源連結之廠商說明。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:18:04 UTC+08:00"
     },
     {
       "id": "CVE-2026-130877",
@@ -774,7 +914,11 @@
         "https://access.redhat.com/security/cve/CVE-2026-130877",
         "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
         "https://bugzilla.redhat.com/show_bug.cgi?id=2582108"
-      ]
+      ],
+      "ai_summary": "external-secrets-operator 存在權限提升漏洞（CVE-2026-130877），CVSS 評分為 9.9 嚴重等級。具備管理機密資源權限的已驗證使用者，可誘使控制器將內部服務帳戶權杖發送至攻擊者控制的地點。",
+      "ai_action": "請 IT 團隊依據來源連結之廠商公告進行更新或採取緩解措施，具體處置步驟應以廠商提供的資訊為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:18:10 UTC+08:00"
     },
     {
       "id": "CVE-2026-150649",
@@ -796,7 +940,11 @@
         "https://github.com/letta-ai/letta/blob/1131535716e8a31c9a437f8695e25ac98f203a24/compose.yaml#L17",
         "https://www.lasso.security/vulnerability-database/cve-2026-77936",
         "https://www.vulncheck.com/advisories/letta-through-0.16.8-default-postgresql-superuser-credentials-exposed-via-compose-yaml"
-      ]
+      ],
+      "ai_summary": "Letta 0.16.8 以前版本在 compose.yaml 中存在不安全的預設配置，導致 PostgreSQL 超級用戶權限暴露於 5432 埠並使用預設憑據。遠端未經授權的攻擊者可藉此讀取或修改租戶資料，甚至執行作業系統指令。",
+      "ai_action": "應依照來源連結中的廠商公告進行更新或採取緩解措施。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:18:17 UTC+08:00"
     },
     {
       "id": "CVE-2026-139933",
@@ -816,7 +964,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933"
-      ]
+      ],
+      "ai_summary": "Microsoft Teams SDK 存在加密簽章驗證不當的漏洞（CWE-347），CVSS 風險評分為 9.1。此漏洞允許未經授權的攻擊者透過網路進行身分偽冒（Spoofing）。",
+      "ai_action": "請依據廠商公告進行更新或緩解處置；若 NVD 未提供具體步驟，應以廠商提供的處置建議為準。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:18:22 UTC+08:00"
     },
     {
       "id": "CVE-2026-140097",
@@ -832,7 +984,11 @@
       "due_date": "2026-12-14",
       "ransomware": "Unknown",
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog"
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Vite 存在輸出編碼或轉義不當漏洞（CWE-116），已被列入 CISA 已知遭利用漏洞清單。未經身分驗證的遠端攻擊者可透過構造模組識別碼注入並執行任意程式碼。",
+      "ai_action": "請依照廠商指示採取緩解措施，並於 2026 年 12 月 14 日前完成修補，同時評估相關資產的網際網路暴露風險。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:18:28 UTC+08:00"
     },
     {
       "id": "CVE-2026-80468",
@@ -852,7 +1008,11 @@
       "source_name": "NIST NVD",
       "references": [
         "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1735"
-      ]
+      ],
+      "ai_summary": "Talentsoft Yazılım e-BAP 存在 SQL 注入漏洞（CWE-89），CVSS 風險評分為 9.8 嚴重等級。此漏洞影響版本 49555 之前的 e-BAP 系統。",
+      "ai_action": "請 IT 部門依據廠商公告進行系統更新或採取緩解措施，以修復受影響的 e-BAP 系統。",
+      "ai_model": "gemini-3-flash-preview",
+      "ai_generated_at": "2026-12-17 01:18:33 UTC+08:00"
     },
     {
       "id": "CVE-2026-136858",
@@ -1290,12 +1450,14 @@
   "kve_note": "KVE（Korea Vulnerabilities and Exposures，韓國 KISA/KrCERT）條目多未公開且無公開機器可讀 feed，本站不自動蒐集、不捏造；官方入口：https://knvd.krcert.or.kr",
   "filter_note": "收錄範圍：CISA KEV 最近收錄 + NVD 近 7 天 CVSS≥9.0 之 CVE。CVSS 僅在來源提供時顯示。",
   "analysis_status": {
-    "status": "skipped_no_key",
+    "status": "partial",
     "model": "gemini-3-flash-preview",
-    "checked_at": "2026-12-17 00:58:10 UTC+08:00",
+    "checked_at": "2026-12-17 01:18:35 UTC+08:00",
     "cached": 0,
-    "called": 0,
+    "called": 40,
     "failed": 0,
-    "errors": []
+    "errors": [
+      "已達每輪呼叫上限，餘下項目下輪再分析"
+    ]
   }
 }
