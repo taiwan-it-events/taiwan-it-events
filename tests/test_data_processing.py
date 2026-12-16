@@ -136,5 +136,6 @@ class TestNoBoilerplateOrEnglishDesc(unittest.TestCase):
                                               "影響範圍", "建議處置", "Gemini"]:
                 self.assertNotIn(phrase, text, f"{rel} 含套話/舊標籤：{phrase}")
         app = (self.ROOT / "assets/app.js").read_text(encoding="utf-8")
-        self.assertIn("白話說明（僅依來源文字）", app)
+        self.assertNotIn("僅依來源文字", app)
+        self.assertNotIn("manage.html", app)
         self.assertNotIn("Gemini", app)

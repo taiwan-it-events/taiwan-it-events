@@ -8,7 +8,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "watched-products.json"
 
 EXPECTED_NAMES = ["SAP", "Microsoft 365", "Azure", "GCP", "AWS", "VMware",
-                  "Omnissa", "Fortinet FortiGate", "Palo Alto Networks"]
+                  "Omnissa", "Fortinet FortiGate", "Palo Alto Networks",
+                  "微軟", "Windows", "Linux", "CISCO", "Radware"]
 
 
 def load_products():
@@ -58,11 +59,19 @@ console.log(JSON.stringify(cases.map(t=>matchWatched(t,products))));
             "SAP",
             "Microsoft 365",
             "AWS",
+            "Microsoft Windows Server",
+            "Linux kernel",
+            "Cisco IOS XE",
+            "Radware DefensePro",
+            "微軟 Exchange Server",
         ])
         self.assertEqual(results, [["VMware"], ["Fortinet FortiGate"],
-                                   ["Azure"], ["GCP"], ["VMware"],
+                                   ["Azure", "微軟"], ["GCP"], ["VMware"],
                                    ["Palo Alto Networks"], ["SAP"],
-                                   ["Microsoft 365"], ["AWS"]])
+                                   ["Microsoft 365", "微軟"], ["AWS"],
+                                   ["微軟", "Windows"], ["Linux"],
+                                   ["CISCO"], ["Radware"],
+                                   ["Microsoft 365", "微軟"]])
 
     def test_alias_keywords(self):
         results = self.match([
@@ -78,17 +87,17 @@ console.log(JSON.stringify(cases.map(t=>matchWatched(t,products))));
 
 
 class TestPagesWiring(unittest.TestCase):
-    def test_filter_and_manage_links(self):
+    def test_filter_and_no_manage_page(self):
         for page in ["index.html", "events.html", "vulns.html", "vendors.html"]:
             html = (ROOT / page).read_text(encoding="utf-8")
-            self.assertIn('href="manage.html"', html, page)
+            self.assertNotIn("manage.html", html, page)
+            self.assertNotIn("關注產品維護", html, page)
+        self.assertFalse((ROOT / "manage.html").exists())
+        self.assertFalse((ROOT / "assets" / "manage.js").exists())
         for page in ["vulns.html", "vendors.html"]:
             html = (ROOT / page).read_text(encoding="utf-8")
             self.assertIn('id="filter"', html, page)
             self.assertIn("watchedBadges(w)", html, page)
-        manage = (ROOT / "manage.html").read_text(encoding="utf-8")
-        self.assertIn("assets/manage.js", manage)
-        self.assertIn("edit/main/config/watched-products.json", manage)
 
 
 if __name__ == "__main__":
