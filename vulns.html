@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="zh-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>CVE／KEV／KVE 漏洞情報｜台灣科技情報</title>
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><h1>CVE／KEV／KVE 漏洞情報</h1><p class="meta" id="meta">載入中…</p></header>
+<nav><a href="index.html">首頁</a><a href="events.html">台灣研討會與工作坊</a><a href="vulns.html">CVE／KEV／KVE 漏洞情報</a><a href="vendors.html">供應商／產品情報</a></nav>
+<main><p class="meta" id="note"></p><div class="status" id="status"></div>
+<input type="search" id="search" placeholder="關鍵字搜尋…"><div class="grid" id="grid"></div></main>
+<footer>資料來自官方或可核實公開來源，每筆附來源連結；來源未提供的欄位標示「未提供」。抓取失敗會如實標示，不呈現為成功更新。</footer>
+<script src="assets/app.js"></script>
+<script>loadSection("data/vulns.json",i=>`<article class="card">
+<span class="badge ${i.kind.includes("KEV")?"kev":""}">${esc(i.kind)}</span><h3>${esc(i.id)}</h3>
+${row("名稱／摘要",esc(i.title))}${row(i.published_label||"公開日期",esc(i.published))}
+${row("CVSS",esc(i.cvss))}${row("受影響產品／版本",esc(i.affected))}
+${row("漏洞原因（CWE）",esc(i.cause))}${row("影響範圍",esc(i.impact))}
+${row("建議處置",esc(i.action))}${row("KEV 處置期限",esc(i.due_date))}
+${row("已知勒索軟體利用",esc(i.ransomware))}
+${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>

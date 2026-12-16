@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="zh-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>供應商／產品情報｜台灣科技情報</title>
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><h1>供應商／產品情報</h1><p class="meta" id="meta">載入中…</p></header>
+<nav><a href="index.html">首頁</a><a href="events.html">台灣研討會與工作坊</a><a href="vulns.html">CVE／KEV／KVE 漏洞情報</a><a href="vendors.html">供應商／產品情報</a></nav>
+<main><p class="meta" id="note"></p><div class="status" id="status"></div>
+<input type="search" id="search" placeholder="關鍵字搜尋…"><div class="grid" id="grid"></div></main>
+<footer>資料來自官方或可核實公開來源，每筆附來源連結；來源未提供的欄位標示「未提供」。抓取失敗會如實標示，不呈現為成功更新。</footer>
+<script src="assets/app.js"></script>
+<script>loadSection("data/vendors.json",i=>`<article class="card">
+<span class="badge">${esc(i.product)}</span><span class="badge">${esc(i.category)}</span>
+<h3>${esc(i.title)}</h3>
+${row("日期",esc(i.date))}${row("事件／變更摘要",esc(i.summary))}
+${row("可能影響",esc(i.impact))}${row("IT 主管應關注／行動",esc(i.action))}
+${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>
