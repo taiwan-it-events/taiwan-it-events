@@ -66,10 +66,10 @@ GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整�
 - 漏洞篩選門檻：`config/sources.json` → `vuln_sources` 的 `params`
   （`lookback_days`、`min_cvss`、`kev_recent`、`max_items`）。
 
-## 關注產品篩選與維護（watched products）
+## 關注項目篩選與維護（watched products）
 
-漏洞與供應商情報量大，兩頁上方都有「只看關注產品」勾選篩選：主開關開啟後，
-只顯示命中已勾選關注產品的項目；每項產品旁顯示目前符合筆數，卡片上以
+漏洞與供應商情報量大，兩頁上方都有「只看關注項目」勾選篩選：主開關開啟後，
+只顯示命中已勾選關注項目的項目；每項產品旁顯示目前符合筆數，卡片上以
 「關注：產品名」標籤標示命中的產品。預設主開關關閉（全部顯示），勾選狀態
 存在瀏覽器 localStorage，下次開啟沿用。
 
@@ -82,7 +82,7 @@ GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整�
   （`product`）。例如 VMware 以 `vmware`/`vcenter`/`esxi`/`vsphere` 命中，
   Fortinet FortiGate 以 `fortigate`/`fortios`/`fortinet` 命中。關鍵字太短
   （如 `sap`、`aws`）可能誤命中其他文字，調整時請留意。
-- 維護方式：關注產品清單由 Muse 維護（公開網站不提供維護頁）。需要新增/
+- 維護方式：關注項目清單由 Muse 維護（公開網站不提供維護頁）。需要新增/
   移除產品或調整關鍵字時告知 Muse，更新 `config/watched-products.json`
   並上傳後，兩頁篩選共用同一份清單。
 
