@@ -18,4 +18,9 @@ async function loadSection(jsonPath,renderItem){
   const box=document.getElementById("search");
   if(box)box.addEventListener("input",()=>draw(box.value.trim().toLowerCase()));
 }
-function row(label,value){return `<p><span class="label">${esc(label)}：</span>${value}</p>`}
+function row(label,value){return `<p><span class="label">${esc(label)}：</span>${value}</p>`}function aiBlock(i){
+  if(!i.ai_summary)return "";
+  return `<div class="ai"><p><span class="label">AI 摘要（Gemini，僅依來源文字）：</span>${esc(i.ai_summary)}</p>`+
+    (i.ai_action?`<p><span class="label">AI 建議行動：</span>${esc(i.ai_action)}</p>`:"")+
+    `<p class="meta">AI 分析產生時間：${esc(i.ai_generated_at||"未提供")}｜模型：${esc(i.ai_model||"未提供")}｜請以來源連結原文為準</p></div>`;
+}
