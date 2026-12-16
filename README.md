@@ -73,6 +73,31 @@ GitHub Pages 靜態網站，由 GitHub Actions 定時更新（不依賴個人電
   全部失敗時保留舊資料、標記 stale，workflow 仍可 commit 狀態變化但不會把空資料當成功。
 - 影響/行動欄位：僅依來源內容與分類給通用建議；來源未說明影響時明確寫「來源未說明…需依連結評估」。
 
+## Gemini AI 分析步驟
+
+兩個 workflow 在抓取後執行 `scripts/analyze.py`，為漏洞與供應商情報每筆加上
+AI 摘要與建議行動（`ai_summary`/`ai_action`/`ai_model`/`ai_generated_at`）。
+
+- 模型：`gemini-3-flash-preview`（可用環境變數 `GEMINI_MODEL` 覆寫），
+  以 `x-goog-api-key` header 呼叫 generateContent，要求 JSON 輸出。
+- 標示政策：頁面明確標示「AI 摘要（Gemini，僅依來源文字）」與產生時間/模型，
+  原始來源連結保留；prompt 嚴格限制僅根據來源欄位整理，資訊不足時
+  建議行動寫「來源未說明，無法判斷」。AI 摘要僅供快速閱讀，以原文為準。
+- 快取：`data/ai-cache.json`，以「項目 id＋來源文字欄位雜湊」為鍵；
+  來源文字未變不重複呼叫（fetch 每輪重建 items，AI 欄位靠快取還原）。
+- 額度控制：每輪最多 40 次呼叫（`GEMINI_MAX_CALLS`）、間隔 2 秒
+  （`GEMINI_PACE_SECONDS`）；達上限餘下項目下輪再分析。
+- 失敗行為：無金鑰時跳過（`analysis_status.status = skipped_no_key`）；
+  API 失敗/限流（429 立即停止本輪）保留既有分析，狀態標 `partial`/`failed`
+  與錯誤訊息寫入 data 檔，不呈現為成功；分析步驟永遠不讓 workflow 失敗。
+
+### 設定 GEMINI_API_KEY（repo 管理員操作）
+
+GitHub repo → Settings → Secrets and variables → Actions →
+New repository secret：Name 填 `GEMINI_API_KEY`，Value 填 Gemini API 金鑰。
+金鑰只存 GitHub Secrets，不得寫入 repo 任何檔案。未設定時網站照常更新，
+只是沒有 AI 摘要。
+
 ## 本機執行與測試
 
 ```sh
@@ -80,6 +105,7 @@ python -m unittest discover -s tests -v   # 資料整理測試（去重/日期/�
 python scripts/fetch_events.py            # 產生 data/events.json
 python scripts/fetch_vulns.py             # 產生 data/vulns.json
 python scripts/fetch_vendors.py           # 產生 data/vendors.json
+python scripts/analyze.py                 # Gemini AI 分析（需 GEMINI_API_KEY，無金鑰自動跳過）
 python -m http.server 8000                # 本機預覽
 ```
 

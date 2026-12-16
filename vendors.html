@@ -12,4 +12,4 @@
 <h3>${esc(i.title)}</h3>
 ${row("日期",esc(i.date))}${row("事件／變更摘要",esc(i.summary))}
 ${row("可能影響",esc(i.impact))}${row("IT 主管應關注／行動",esc(i.action))}
-${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>
+${aiBlock(i)}${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>

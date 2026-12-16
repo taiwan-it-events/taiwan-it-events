@@ -14,4 +14,4 @@ ${row("CVSS",esc(i.cvss))}${row("受影響產品／版本",esc(i.affected))}
 ${row("漏洞原因（CWE）",esc(i.cause))}${row("影響範圍",esc(i.impact))}
 ${row("建議處置",esc(i.action))}${row("KEV 處置期限",esc(i.due_date))}
 ${row("已知勒索軟體利用",esc(i.ransomware))}
-${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>
+${aiBlock(i)}${row("來源",link(i.source_url,i.source_name))}</article>`)</script></body></html>
