@@ -103,3 +103,38 @@ class TestVendors(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestNoBoilerplateOrEnglishDesc(unittest.TestCase):
+    """2026-12-17：頁面不呈現英文敘述與通用套話（影響/行動模板句）。"""
+    BOILERPLATE = ["確認本公司是否使用受影響服務", "評估是否影響現有架構",
+                   "依來源連結之廠商公告", "來源未說明對本公司環境的影響",
+                   "盤點是否使用受影響產品"]
+    ROOT = Path(__file__).resolve().parent.parent
+
+    def test_fetch_output_has_no_boilerplate_fields(self):
+        kev = kev_items(TestVulns.KEV)[0]
+        nvd = nvd_items(TestVulns.NVD, min_cvss=9.0)[0]
+        for item in (kev, nvd):
+            for k in ("title", "impact", "action"):
+                self.assertNotIn(k, item)
+        self.assertEqual(kev["ransomware"], "未提供")  # Unknown 不顯示英文
+
+    def test_data_and_rendering_have_no_boilerplate(self):
+        import json
+        for rel in ("data/vulns.json", "data/vendors.json"):
+            text = (self.ROOT / rel).read_text(encoding="utf-8")
+            data = json.loads(text)
+            for phrase in self.BOILERPLATE:
+                self.assertNotIn(phrase, text, f"{rel} 含套話：{phrase}")
+            for item in data["items"]:
+                for k in ("impact", "summary"):
+                    self.assertNotIn(k, item, f"{rel} 仍有英文敘述欄位 {k}")
+        for rel in ("vulns.html", "vendors.html"):
+            text = (self.ROOT / rel).read_text(encoding="utf-8")
+            for phrase in self.BOILERPLATE + ["IT 主管應關注", "可能影響",
+                                              "影響範圍", "建議處置", "Gemini"]:
+                self.assertNotIn(phrase, text, f"{rel} 含套話/舊標籤：{phrase}")
+        app = (self.ROOT / "assets/app.js").read_text(encoding="utf-8")
+        self.assertIn("白話說明（僅依來源文字）", app)
+        self.assertNotIn("Gemini", app)
