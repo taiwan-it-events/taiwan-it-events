@@ -16,3 +16,14 @@ main{max-width:1100px;margin:auto;padding:8px 20px 40px}
 a{color:var(--accent)}input[type=search]{width:100%;padding:10px 14px;border-radius:8px;border:1px solid #334155;background:#020617;color:var(--text);margin:12px 0}
 footer{max-width:1100px;margin:auto;padding:0 20px 32px;color:var(--muted);font-size:.85rem}.ai{border-left:3px solid var(--accent);background:#0b2536;border-radius:0 8px 8px 0;padding:8px 12px;margin:8px 0}
 .affected{font-weight:700;font-size:.98rem}.sev{font-weight:700}.sev-重大{color:var(--bad)}.sev-高{color:var(--warn)}
+.filter{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;border:1px solid #334155;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:.92rem}
+.filter label{cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.filter-master{font-weight:700;color:var(--accent)}
+.filter input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent);cursor:pointer}
+.badge.watched{background:#14532d;color:#bbf7d0}
+.manage-card{margin:12px 0;display:grid;gap:10px}
+.manage-card label{display:grid;gap:4px;font-size:.92rem;color:var(--muted)}
+.manage-card input[type=text],textarea{width:100%;padding:10px 14px;border-radius:8px;border:1px solid #334155;background:#020617;color:var(--text);font:inherit}
+button{padding:8px 16px;border-radius:999px;border:1px solid #334155;background:var(--card);color:var(--accent);cursor:pointer;font:inherit}
+button:hover{border-color:var(--accent)}
+h2{font-size:1.15rem;margin:24px 0 8px}
