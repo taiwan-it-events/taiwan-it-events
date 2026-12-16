@@ -9,7 +9,7 @@ async function loadSection(jsonPath,renderItem){
   catch(e){meta.innerHTML=`<span class="stale">資料載入失敗：${esc(e.message)}</span>`;return;}
   meta.innerHTML=`資料更新時間：${esc(data.generated_at)}（Asia/Taipei）｜共 ${data.count} 筆`+
     (data.stale?`｜<span class="stale">⚠ 本次抓取全部失敗，以下為上次成功資料（stale）</span>`:"");
-  if(note&&(data.filter_note||data.kve_note))note.textContent=[data.filter_note,data.kve_note].filter(Boolean).join(" ");
+  if(note&&data.filter_note)note.textContent=data.filter_note;
   status.innerHTML="<strong>來源狀態</strong><br>"+(data.source_status||[]).map(s=>
     `<span class="${s.status==="ok"?"ok":"failed"}">${s.status==="ok"?"✓":"✗ 抓取失敗"}</span> ${esc(s.name)}：${esc(s.detail)}`).join("<br>");
   const draw=q=>{const items=(data.items||[]).filter(i=>!q||JSON.stringify(i).toLowerCase().includes(q));
@@ -18,9 +18,9 @@ async function loadSection(jsonPath,renderItem){
   const box=document.getElementById("search");
   if(box)box.addEventListener("input",()=>draw(box.value.trim().toLowerCase()));
 }
-function row(label,value){return `<p><span class="label">${esc(label)}：</span>${value}</p>`}function aiBlock(i){
+function row(label,value){return `<p><span class="label">${esc(label)}：</span>${value}</p>`}function aiBlock(i,label){
   if(!i.ai_summary)return "";
-  return `<div class="ai"><p><span class="label">AI 摘要（Gemini，僅依來源文字）：</span>${esc(i.ai_summary)}</p>`+
+  return `<div class="ai"><p><span class="label">${esc(label||"AI 摘要")}（Gemini，僅依來源文字）：</span>${esc(i.ai_summary)}</p>`+
     (i.ai_action?`<p><span class="label">AI 建議行動：</span>${esc(i.ai_action)}</p>`:"")+
     `<p class="meta">AI 分析產生時間：${esc(i.ai_generated_at||"未提供")}｜模型：${esc(i.ai_model||"未提供")}｜請以來源連結原文為準</p></div>`;
 }

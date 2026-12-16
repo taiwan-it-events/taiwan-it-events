@@ -15,3 +15,4 @@ main{max-width:1100px;margin:auto;padding:8px 20px 40px}
 .badge.kev{background:#7f1d1d;color:#fecaca}.label{color:var(--muted)}
 a{color:var(--accent)}input[type=search]{width:100%;padding:10px 14px;border-radius:8px;border:1px solid #334155;background:#020617;color:var(--text);margin:12px 0}
 footer{max-width:1100px;margin:auto;padding:0 20px 32px;color:var(--muted);font-size:.85rem}.ai{border-left:3px solid var(--accent);background:#0b2536;border-radius:0 8px 8px 0;padding:8px 12px;margin:8px 0}
+.affected{font-weight:700;font-size:.98rem}.sev{font-weight:700}.sev-重大{color:var(--bad)}.sev-高{color:var(--warn)}
