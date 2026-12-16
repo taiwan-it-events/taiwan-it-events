@@ -1,0 +1,84 @@
+{
+  "description": "關注產品清單：漏洞（CVE／KEV）與供應商情報頁面用關鍵字對應（mapping）篩選。比對方式為不分大小寫的子字串包含；維護方式見 manage.html 或 README。",
+  "products": [
+    {
+      "id": "sap",
+      "keywords": [
+        "sap"
+      ],
+      "name": "SAP"
+    },
+    {
+      "id": "microsoft-365",
+      "keywords": [
+        "microsoft 365",
+        "office",
+        "exchange",
+        "sharepoint",
+        "teams",
+        "outlook"
+      ],
+      "name": "Microsoft 365"
+    },
+    {
+      "id": "azure",
+      "keywords": [
+        "azure"
+      ],
+      "name": "Azure"
+    },
+    {
+      "id": "gcp",
+      "keywords": [
+        "google cloud",
+        "gcp"
+      ],
+      "name": "GCP"
+    },
+    {
+      "id": "aws",
+      "keywords": [
+        "amazon web services",
+        "aws"
+      ],
+      "name": "AWS"
+    },
+    {
+      "id": "vmware",
+      "keywords": [
+        "vmware",
+        "vcenter",
+        "esxi",
+        "vsphere"
+      ],
+      "name": "VMware"
+    },
+    {
+      "id": "omnissa",
+      "keywords": [
+        "omnissa",
+        "horizon",
+        "workspace one"
+      ],
+      "name": "Omnissa"
+    },
+    {
+      "id": "fortinet-fortigate",
+      "keywords": [
+        "fortigate",
+        "fortios",
+        "fortinet"
+      ],
+      "name": "Fortinet FortiGate"
+    },
+    {
+      "id": "palo-alto-networks",
+      "keywords": [
+        "palo alto",
+        "pan-os",
+        "globalprotect"
+      ],
+      "name": "Palo Alto Networks"
+    }
+  ]
+}
