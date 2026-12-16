@@ -18,11 +18,15 @@ jobs:
           python-version: "3.12"
       - name: 更新 CVE／KEV 漏洞情報
         run: python scripts/fetch_vulns.py
+      - name: Gemini AI 分析（摘要與建議行動）
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/analyze.py
       - name: 有變更才 commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/vulns.json
+          git add data/
           if git diff --cached --quiet; then
             echo "資料無變更，不 commit"
           else
