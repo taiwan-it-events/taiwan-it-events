@@ -12,7 +12,7 @@ GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整�
 |---|---|---|
 | `events.html` 台灣研討會與工作坊 | 台灣舉辦/與台灣相關活動：基礎架構與雲端（AWS、GCP、Azure）、資安、AI、數位轉型 | 每日 08:30 Asia/Taipei（Muse 排程） |
 | `vulns.html` CVE／KEV 漏洞情報 | NVD 近 7 天 CVSS≥9.0 CVE + CISA KEV 最近收錄 30 筆，合併去重 | 每日 08:00／12:00／21:00 Asia/Taipei（Muse 排程） |
-| `vendors.html` 供應商／產品情報 | SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、Fortinet FortiGate、Palo Alto Networks：服務健康、產品更新、安全公告 | 每日 08:30 Asia/Taipei（Muse 排程） |
+| `vendors.html` 供應商／產品情報 | 頂部「服務狀態」（Azure／Microsoft 365 事件）＋ SAP、Microsoft 365、Azure、GCP、AWS、VMware、Omnissa、Fortinet FortiGate、Palo Alto Networks：服務健康、產品更新、安全公告 | 供應商每日 08:30；服務狀態由監控排程更新（見下） |
 
 ## 工作流程（誰爬、誰整理、誰上傳）
 
@@ -26,6 +26,23 @@ GitHub Pages 靜態網站，僅負責呈現。資料由 Muse 排程爬取、整�
   不再執行、不需要 `GEMINI_API_KEY`；勿重新啟用（會產生 Gemini API 費用）。
 - 頁面呈現原則：不顯示英文敘述，不顯示通用套話（影響/行動模板句）；
   沒有具體處置資訊就不顯示處置欄。
+
+## 服務狀態（Azure／Microsoft 365 事件）
+
+供應商頁頂部「服務狀態」區塊呈現 `data/incidents.json`：Azure 與
+Microsoft 365 影響台灣（或全球性）的服務事件，每筆含事件 ID、產品、
+中文標題、狀態（進行中／監控中／已恢復）、開始與更新時間、台灣影響
+標示、白話中文說明與官方來源連結。無進行中事件時顯示「目前無進行中
+事件」，並列近期已恢復事件。
+
+- 維護：由 Muse 的 Azure／M365 監控排程維護（每 2 小時檢查微軟官方
+  狀態頁 status.cloud.microsoft 與 azure.status.microsoft）；有影響台灣
+  或全球性事件新增、狀態變更或恢復時，更新 `data/incidents.json`
+  （含 `generated_at`）並上傳，頁面即呈現最新狀態。僅限其他區域、
+  不影響台灣的事件不列入。
+- 欄位：`{generated_at, items:[{id, product, title_zh, status, started_at,
+  updated_at, taiwan_impact, taiwan_note, summary_zh, source_url}]}`。
+  說明僅依官方公告文字，不推測未公布的範圍或時間。
 
 ## 漏洞情報範圍
 
