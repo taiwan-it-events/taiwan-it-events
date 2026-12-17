@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 00:40:42 UTC+08:00",
+  "generated_at": "2026-12-17 08:33:15 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,11 +7,35 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 8 筆，移除 0 筆（過期/無法核實）"
+      "detail": "收錄 12 筆，移除 0 筆（過期/無法核實）"
     }
   ],
-  "count": 8,
+  "count": 12,
   "items": [
+    {
+      "name": "AI 技術小聚．中彰場｜邊緣 AI（Edge AI / Hardware Acceleration）",
+      "theme": "邊緣 AI 與硬體加速：RISC-V 處理器、FPGA 架構與智慧農業、智慧環保、無人載具落地",
+      "date": "2026-12-17 09:00–12:00",
+      "date_iso": "2026-12-17",
+      "location": "實體：師大校區工學院 7 樓 E702 研討室（公告未載明校名全稱）；同步 YouTube 線上直播（皆須預先報名）",
+      "category": "AI",
+      "fee": "免費",
+      "link": "https://ievents.iii.org.tw/EventS.aspx?t=0&id=3625",
+      "source_url": "https://eng.stust.edu.tw/tc/news/82-35125",
+      "source_name": "南臺科技大學工學院公告（資策會數位轉型研究院辦理）"
+    },
+    {
+      "name": "115 年 AI 產業深化暨多元人才共育計畫－成果推廣活動（台北場）",
+      "theme": "AI 計畫成果、業者 AI 實戰分享（行銷獲客、AI Agent、製造業導入）與現場洽談",
+      "date": "2026-12-17 13:00–16:30",
+      "date_iso": "2026-12-17",
+      "location": "實體：digiBlock C 數位創新基地（臺北市大同區承德路三段 287 號 C 棟 1 樓）",
+      "category": "AI／數位轉型",
+      "fee": "免費（限額 40 名）",
+      "link": "https://ievents.iii.org.tw/EventS.aspx?t=0&id=3270",
+      "source_url": "https://www.regulus.com.tw/ai/",
+      "source_name": "銳力科技活動頁（資策會主辦）"
+    },
     {
       "name": "CKmates AWS re:Invent 2026 重點整理線上研討會",
       "theme": "AWS re:Invent 2026 新發布重點整理（AI 代理、基礎架構、資安治理）",
@@ -49,6 +73,30 @@
       "source_name": "數位發展部數位產業署"
     },
     {
+      "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
+      "theme": "AI 基本法施行後，法律、公共政策與資訊科技跨領域合作對企業經營與技術創新的影響",
+      "date": "2026-12-29 12:00–14:00",
+      "date_iso": "2026-12-29",
+      "location": "線上（報名完成後另行通知）",
+      "category": "AI 治理",
+      "fee": "未提供",
+      "link": "https://forms.gle/t2MgpBp66WtdPvcD6",
+      "source_url": "https://news.stust.edu.tw/id/96838",
+      "source_name": "南臺科技大學轉知國立臺北大學講座公告"
+    },
+    {
+      "name": "資安鑑識課程－系列Ⅰ初級課程：網路威脅解密與智慧情資蒐集實戰：從社交工程到人工智慧（台灣 E 化資安分析管理協會）",
+      "theme": "資安鑑識入門：網路威脅解密、智慧情資蒐集、社交工程與 AI",
+      "date": "2026-12-30",
+      "date_iso": "2026-12-30",
+      "location": "線上課程",
+      "category": "資訊安全",
+      "fee": "會員 NT$800／非會員 NT$1,000（12/23 前報名）",
+      "link": "https://forms.gle/98ECdhumwLQXfhij8",
+      "source_url": "https://lis.stust.edu.tw/tc/news/1-96974-n",
+      "source_name": "南臺科技大學圖書暨資訊處轉知公告"
+    },
+    {
       "name": "「AI 落地・應用啟航」AI 算力應用展示會",
       "theme": "AI 算力應用展示",
       "date": "2027-01-06",
@@ -61,28 +109,28 @@
       "source_name": "2026-12-16 人工彙整（來源連結待補）"
     },
     {
-      "name": "2026 AIAA 台灣人工智慧應用發展協會年度論壇",
-      "theme": "AI 應用發展年度論壇",
-      "date": "2027-01-09",
+      "name": "2026 AIAA 台灣人工智慧應用發展協會年度論壇「信任 AI：從原則到落地」",
+      "theme": "AI Agent 安全落地、AI 決策與資料溯源驗證、企業級 AI 安全架構",
+      "date": "2027-01-09 13:30–17:00",
       "date_iso": "2027-01-09",
-      "location": "未提供",
+      "location": "實體：t.Hub 內科創新育成基地 1F 101 i-Stage（近捷運港墘站）",
       "category": "AI",
-      "fee": "未提供",
+      "fee": "免費（非會員亦可）",
       "link": null,
-      "source_url": null,
-      "source_name": "2026-12-16 人工彙整（來源連結待補）"
+      "source_url": "https://www.youtube.com/shorts/3Htk1nTTNL0",
+      "source_name": "AIAA 活動宣傳影片"
     },
     {
       "name": "打 AI、防 AI、用 AI：AI 安全的五面向 線上研討會",
-      "theme": "AI 安全五面向",
+      "theme": "AI 安全五面向：AI Security、AI Safety、AI Augmented、AI Governance、Autonomous AI；Prompt Injection 與 AI Agent 防禦",
       "date": "2027-01-14",
       "date_iso": "2027-01-14",
       "location": "線上",
       "category": "資訊安全／AI",
       "fee": "未提供",
-      "link": null,
-      "source_url": null,
-      "source_name": "2026-12-16 人工彙整（來源連結待補）"
+      "link": "https://www.uuu.com.tw/Public/content/edm/20270114_AISecurityseminar_ithome.htm",
+      "source_url": "https://www.ithome.com.tw/pr/181124",
+      "source_name": "iThome 活動訊息（恆逸）"
     },
     {
       "name": "使用 Microsoft Defender XDR 防禦網路威脅 線上研討會（恆逸）",
