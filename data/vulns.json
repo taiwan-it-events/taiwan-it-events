@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 07:58:49 UTC+08:00",
+  "generated_at": "2026-12-17 11:59:47 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -39,7 +39,7 @@
       ],
       "ai_summary": "Red Hat 3scale Operator 憑證洩漏：租戶可控的資源參照能讓 operator 讀取其他 namespace 的憑證，並送到租戶指定的端點（含 Tenant master 憑證設定）；另涉及具 Secret 與 Pod-exec 權限的還原 ServiceAccount、備份參照與工作負載映像。實際後果取決於被參照的憑證與 operator 的實際權限。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-154160",
@@ -62,7 +62,7 @@
       ],
       "ai_summary": "D-Link DIR-615 5.11RU 的 httpd HTTP 請求處理緩衝區溢位：遠端攻擊者操弄 SOAPAction 參數即可觸發；公開 exploit 已釋出。來源未說明溢位後可達成的進一步後果。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-28706",
@@ -84,7 +84,7 @@
       ],
       "ai_summary": "Econolite Cobalt 03.02.20 的 Linux root 使用不安全的預設密碼，且各設備共用：攻擊者若取得 /etc/shadow，可破解其弱雜湊還原 root 密碼，再以預設憑證登入取得最高權限。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127430",
@@ -105,7 +105,7 @@
       ],
       "ai_summary": "Oracle Fusion Middleware 的 Service Delivery Platform（Messaging Enabler 元件，12.2.1.4.0 與 14.1.2.0.0）漏洞：低權限攻擊者經 T3／IIOP 網路存取即可接管該平台，並可能波及相連的其他產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127470",
@@ -126,7 +126,7 @@
       ],
       "ai_summary": "Oracle Fusion Middleware 的 Oracle Forms（Forms Services 等元件，12.2.1.19.0 與 14.1.2.0.0）漏洞：低權限攻擊者經 HTTP 即可接管 Oracle Forms，並可能波及相連的其他產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127506",
@@ -147,7 +147,7 @@
       ],
       "ai_summary": "Oracle Database Server 的 Oracle Text 元件（19.3–19.33、21.3–21.24、23.4.0–23.26.4）漏洞：具 Create Session 權限的低權限攻擊者經 Oracle Net 即可接管 Oracle Text，並可能波及相連的其他產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127583",
@@ -168,7 +168,7 @@
       ],
       "ai_summary": "Oracle Hyperion Calculation Manager（Rules 元件，11.2.26）漏洞：低權限攻擊者經 HTTP 即可接管該產品，並可能波及相連的其他產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-133427",
@@ -191,7 +191,7 @@
       ],
       "ai_summary": "WordPress 外掛 WP Steam Auth 0.6.4（含）以前身分驗證繞過：登入回呼信任請求指定的 OpenID 提供者，攻擊者無需登入就能以「第一個綁定 Steam 帳號的使用者」身分登入；若管理員綁過 Steam，就等於取得管理員帳號。攻擊者不能挑選接管哪個帳號，且至少要有一名使用者綁定 Steam 才能利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127434",
@@ -212,7 +212,7 @@
       ],
       "ai_summary": "Oracle Fusion Middleware 的 Business Process Management Suite（Human Workflow 元件，12.2.1.4.0 與 14.1.2.0.0）漏洞：低權限攻擊者經 SOAP 可未授權建立、刪除、修改或讀取該系統能存取的關鍵資料，甚至全部資料，並可能波及相連產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-152163",
@@ -235,7 +235,7 @@
       ],
       "ai_summary": "D-Link DIR-629 1.03.B01 的 UPnP SSDP 服務命令注入：遠端攻擊者操弄 ST 參數即可在路由器上執行作業系統命令；公開 exploit 已釋出。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-152164",
@@ -258,7 +258,7 @@
       ],
       "ai_summary": "D-Link AQUILA PRO AI M60（1.20.B02／1.87.01）上傳處理命令注入：遠端攻擊者操弄 filename 參數即可執行作業系統命令；公開 exploit 已釋出。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-112349",
@@ -280,7 +280,7 @@
       ],
       "ai_summary": "Imperial College London WACC Reference Compiler 在 2026 年 12 月沙箱化之前，未隔離就執行使用者提交的程式：未登入的遠端攻擊者可提交特製 WACC 程式，取得主機任意讀寫並劫持控制流，以服務權限在伺服器上執行命令。",
       "ai_action": "維護者已改為在無網路、唯讀檔案系統、具資源限制與系統呼叫過濾的非特權 bubblewrap 沙箱中執行模擬程式。",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2023-54427",
@@ -303,7 +303,7 @@
       ],
       "ai_summary": "One-api 0.6.11-preview.7（含）以前使用固定預設 root 密碼：未登入的遠端攻擊者可直接以 root 登入未更改預設值的實例，掌控使用者、權杖、配額與通道，包括其中儲存的上游供應商 API 金鑰。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-152952",
@@ -325,7 +325,7 @@
       ],
       "ai_summary": "mcp-atlassian 0.24.1 以前路徑注入與 SSRF：工具呼叫者可用未驗證的 attachment_id 以 ../ 讀取任意 Confluence REST 路徑、繞過唯讀模式，並可讓附帶的 Bearer 憑證被轉送到外部主機。",
       "ai_action": "升級至 mcp-atlassian 0.24.1 或更新版本。",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-153349",
@@ -348,7 +348,7 @@
       ],
       "ai_summary": "Tenda AC6 15.03.05.16 命令注入：遠端攻擊者操弄 mac／staticIp 參數即可在路由器上執行作業系統命令；公開 exploit 已揭露。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-153405",
@@ -371,7 +371,7 @@
       ],
       "ai_summary": "Tenda AC18 15.03.05.19 命令注入：遠端攻擊者操弄 tpi_set_user_policy 相關參數即可執行作業系統命令；公開 exploit 已揭露。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-154162",
@@ -394,7 +394,7 @@
       ],
       "ai_summary": "aprsc 2.0.20 至 3.0.2 以前堆積緩衝區越界寫入：未登入攻擊者送出一行帶有特製 callsign-set 過濾器的登入資料到 14580 連接埠，即可損毀記憶體、讓伺服器當機並破壞過濾器清單指標。",
       "ai_action": "升級至 aprsc 3.0.2 或更新版本。",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-153406",
@@ -417,7 +417,7 @@
       ],
       "ai_summary": "TOTOLINK EX200 5.2.3c.7200_B20190524 存取控制不當：遠端攻擊者操弄 admpass／oldadmpass 參數可繞過頁面身分驗證的權限檢查；公開 exploit 已釋出。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-73689",
@@ -440,7 +440,7 @@
       ],
       "ai_summary": "ICTBroadcast 7.3.01 以前未驗證 SQL 注入：無需登入即可經 response.php webhook 讀寫應用程式資料庫，竊取操作員與管理員憑證、閘道與 SIP 密鑰、通話紀錄與聯絡人清單。",
       "ai_action": "升級至 ICTBroadcast 7.3.01 或更新版本。",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127457",
@@ -461,7 +461,7 @@
       ],
       "ai_summary": "Oracle Fusion Middleware 的 Oracle Internet Directory（OID Replication Server，12.2.1.4.0 與 14.1.2.1.0）漏洞：高權限攻擊者經 LDAP 即可接管該產品，並可能波及相連的其他產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127505",
@@ -482,7 +482,7 @@
       ],
       "ai_summary": "Oracle Autonomous Database Serverless（ADBS Docker Image，26.9.4.1-26ai 與 26.9.4.2）漏洞：高權限攻擊者經 Oracle Net 即可接管該服務，並可能波及相連的其他產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127436",
@@ -503,7 +503,7 @@
       ],
       "ai_summary": "Oracle Fusion Middleware 的 Business Process Management Suite（BPM Composer，12.2.1.4.0 與 14.1.2.0.0）漏洞：能在其執行基礎設施登入的未驗證攻擊者，可未授權建立、刪除、修改或讀取關鍵資料甚至全部可存取資料，並可能波及相連產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-127581",
@@ -524,7 +524,7 @@
       ],
       "ai_summary": "Oracle Hospitality OPERA 5 Property Services（Opera Servlet，5.6.27.0–5.6.27.9 與 5.6.28.0–5.6.28.3）漏洞：低權限攻擊者經 HTTP 並誘使他人互動後，可接管該產品，並可能波及相連的其他產品。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2022-32793",
@@ -540,7 +540,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Apple iOS、iPadOS、macOS、tvOS 與 watchOS 的 GPU 驅動越界寫入：應用程式可藉此洩漏核心（kernel）記憶體內容。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2022-26771",
@@ -556,7 +556,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Apple iOS、iPadOS、watchOS 與 tvOS 的 IOSurfaceAccelerator 記憶體損毀：惡意應用程式可以核心權限執行任意程式碼，等於完全接管裝置。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2024-3157",
@@ -572,7 +572,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Google Chromium Compositing 元件越界寫入：已攻陷 GPU 程序的遠端攻擊者可透過特定 UI 手勢逃出沙箱；影響使用 Chromium 的瀏覽器，包括 Chrome、Edge 與 Opera。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-120017",
@@ -588,7 +588,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "SAP NetWeaver AS ABAP 與 ABAP Platform 密碼簽章驗證不當：特定設定下，未登入攻擊者可繞過驗證冒充使用者（含特權帳號），成功可完全接管系統，並可能波及相連系統。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2025-29927",
@@ -604,7 +604,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Vercel Next.js 授權不當：若應用程式靠 Next.js middleware 做授權檢查，攻擊者可繞過檢查，未授權存取受保護的應用程式資源。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-86934",
@@ -620,7 +620,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Claris FileMaker Server 授權繞過：帶有 extended privilege 表頭的請求，可繞過已停用的 Custom Web Publishing with XML 設定，存取 XML Web Publishing 介面。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-58072",
@@ -636,7 +636,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Veeam Service Provider Console 路徑穿越：攻擊者可在管理伺服器寫入任意檔案，可能進而遠端執行程式碼。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-58073",
@@ -652,7 +652,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Veeam Service Provider Console 替代路徑驗證繞過：未登入攻擊者可冒充受管 agent，並取得該 agent 的憑證。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-41225",
@@ -668,7 +668,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "F5 BIG-IP iControl REST 特權 API 使用不當：具 Manager 以上角色的已登入高權限攻擊者，可建立能執行任意命令的設定物件。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2025-54249",
@@ -684,7 +684,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Adobe Experience Manager SSRF：低權限攻擊者可操弄伺服器端請求、繞過安全控制，未授權讀取資料。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2025-4576",
@@ -700,7 +700,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Liferay Portal 與 DXP 部落格元件反射型跨站腳本（XSS）：未登入的遠端攻擊者可在部落格文章封面圖說明注入 JavaScript，在使用者瀏覽器執行。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2025-4123",
@@ -716,7 +716,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Grafana 跨站腳本（XSS）與開放重導向：攻擊者可把使用者導向託管惡意前端外掛的網站，在其瀏覽器任意執行 JavaScript；若裝有 Grafana Image Renderer 外掛，開放重導向還可造成 SSRF 與未授權讀取資源。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2025-4388",
@@ -732,7 +732,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Liferay Portal 與 DXP 的 Marketplace App Manager 反射型跨站腳本（XSS）：未登入的遠端攻擊者可注入 JavaScript，在使用者瀏覽器執行。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2025-46337",
@@ -748,7 +748,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "ADOdb SQL 注入：當應用程式連接 PostgreSQL 且把使用者輸入傳給 pg_insert_id() 方法時，攻擊者可執行任意 SQL 陳述式。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2024-38474",
@@ -764,7 +764,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Apache HTTP Server mod_rewrite 輸出編碼／跳脫不當：攻擊者可執行伺服器設定允許、但 URL 無法直接到達的目錄中的腳本，或洩漏預定以 CGI 執行的腳本原始碼；能否利用取決於 rewrite 規則與設定。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2024-25608",
@@ -780,7 +780,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Liferay Portal 與 DXP 開放重導向：遠端攻擊者可繞過重導向驗證，把使用者送到任意外部網址。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2024-37152",
@@ -796,7 +796,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Argo CD 驗證不當：未登入攻擊者可經 /api/v1/settings 端點存取設定；回應隱藏其他敏感設定，但洩漏 passwordPattern 設定。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2023-45648",
@@ -812,7 +812,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Apache Tomcat HTTP trailer 表頭解析輸入驗證不當：未登入的遠端攻擊者送出特製的無效 trailer 表頭，可讓 Tomcat 把單一請求當成多個請求；Tomcat 在反向代理後方時，可能造成 HTTP 請求走私。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2022-0342",
@@ -828,7 +828,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Zyxel USG/ZyWALL、USG FLEX、ATP、VPN 與 NSG 系列防火牆 CGI 驗證不當：未登入的遠端攻擊者可繞過網頁驗證，取得設備管理員權限。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-142383",
@@ -844,7 +844,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Fortinet FortiWeb GUI 路徑穿越：未登入的遠端攻擊者可繞過驗證，以管理員身分執行請求。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-131524",
@@ -860,7 +860,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Cisco Secure Firewall ASA 與 FTD 軟體堆積緩衝區溢位（VPN 網頁伺服器處理內部緩衝區不當）：未登入的遠端攻擊者送出特製 HTTP 請求，可讓設備當機（阻斷服務），或執行任意程式碼、完全接管防火牆。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-145705",
@@ -876,7 +876,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Microsoft Windows HTTP.sys 越界讀取：未登入的遠端攻擊者送出特製 HTTP 請求，可洩漏敏感記憶體內容。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-151302",
@@ -899,7 +899,7 @@
       ],
       "ai_summary": "Tenda W18E 16.01.0.23(5258) 命令注入：遠端攻擊者操弄 logoUrl 參數即可執行作業系統命令；公開 exploit 已釋出。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-151621",
@@ -922,7 +922,7 @@
       ],
       "ai_summary": "Belkin F7D4301 1.00.30 網頁管理伺服器身分驗證缺失：遠端攻擊者可未登入存取設定備份／還原等管理功能；公開 exploit 已釋出。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-151623",
@@ -945,7 +945,7 @@
       ],
       "ai_summary": "Linksys E2500 2.0.00.001 身分驗證缺失：遠端攻擊者操弄 http_passwd 參數可繞過 httpd 的登入檢查；公開 exploit 已公開。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-152160",
@@ -968,7 +968,7 @@
       ],
       "ai_summary": "Netis NC63 3.0.0.3327 命令注入：遠端攻擊者操弄 Wake-on-LAN／WPS 的 wakeup_mac／pin_host 參數即可執行作業系統命令；公開 exploit 已揭露，廠商未回應揭露通知。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-142119",
@@ -984,7 +984,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "ONLYOFFICE Workspace（Linux 上以 Mono 執行）資料真實性驗證不足：登入頁未驗證 ViewState 完整性，未登入的遠端攻擊者能以 ONLYOFFICE 服務帳號權限執行任意命令。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-123903",
@@ -1000,7 +1000,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Broadcom VMware vCenter Server 的 VMware Directory Service（vmdir）身分驗證不當：未登入的遠端攻擊者可繞過驗證執行未授權的特權目錄操作，可能建立管理員帳號並取得 vCenter SSO 敏感資訊。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-151104",
@@ -1023,7 +1023,7 @@
       ],
       "ai_summary": "Fanvil i16S 2.12.19（含）以前命令注入：遠端攻擊者可經診斷端點執行作業系統命令；公開 exploit 已揭露，廠商未回應揭露通知。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-140097",
@@ -1039,7 +1039,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Vite 輸出編碼／跳脫不當：未登入的遠端攻擊者可透過特製模組識別碼注入程式碼，成功時可任意執行程式碼。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-80468",
@@ -1060,7 +1060,7 @@
       ],
       "ai_summary": "Talentsoft Yazılım e-BAP 49555 以前 SQL 注入：攻擊者可對資料庫執行注入的 SQL 命令。來源敘述未說明是否需登入及可取得的資料範圍。",
       "ai_action": "升級至 e-BAP 49555 或更新版本。",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-136858",
@@ -1076,7 +1076,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "JetBrains TeamCity On-Premises 授權繞過：未登入的遠端攻擊者可在 build agent 註冊環節冒充並接管已授權的 build agent，進而攔截建置、取得建置密鑰、竄改建置結果與產出物。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-147577",
@@ -1092,7 +1092,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Fortinet FortiAnalyzer 與 FortiManager 身分驗證不當：未登入攻擊者送出特製 HTTP／HTTPS 請求，即可在設備上執行管理員命令。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-0342",
@@ -1108,7 +1108,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Palo Alto Networks PAN-OS 的 SAML 身分驗證簽章驗證不當：未登入攻擊者可造成阻斷服務，或讓防火牆向內部服務發出未授權請求。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-105519",
@@ -1124,7 +1124,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Microsoft Windows IIS 路徑等價解析不當：未登入攻擊者可經網路執行程式碼；前提是受影響應用程式使用 ASP.NET Forms 驗證，且以設定檔限制受保護端點的存取。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     },
     {
       "id": "CVE-2026-23871",
@@ -1140,7 +1140,7 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Meta Platforms WhatsApp 輸入驗證不當：攻擊者經特製的 Click to WhatsApp 廣告回覆訊息，在訊息串顯示時讓目標裝置洩漏其 IP 資訊給攻擊者。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 07:58:49 UTC+08:00"
+      "ai_generated_at": "2026-12-17 11:59:47 UTC+08:00"
     }
   ],
   "filter_note": "收錄 CISA KEV 最近收錄與 NVD 近 7 天 CVSS≥9.0 之 CVE；標示「已知遭利用」者經 CISA 確認已被實際攻擊利用。"
