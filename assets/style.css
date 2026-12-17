@@ -27,3 +27,8 @@ footer{max-width:1100px;margin:auto;padding:0 20px 32px;color:var(--muted);font-
 button{padding:8px 16px;border-radius:999px;border:1px solid #334155;background:var(--card);color:var(--accent);cursor:pointer;font:inherit}
 button:hover{border-color:var(--accent)}
 h2{font-size:1.15rem;margin:24px 0 8px}
+.badge.incident-active{background:#7f1d1d;color:#fecaca}
+.badge.incident-monitoring{background:#713f12;color:#fde68a}
+.badge.incident-resolved{background:#14532d;color:#bbf7d0}
+.badge.taiwan{background:#7c2d12;color:#fed7aa}
+.incident-subhead{font-size:1rem;margin:16px 0 8px;color:var(--muted)}

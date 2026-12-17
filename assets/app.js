@@ -97,4 +97,43 @@ function aiBlock(i){
     (act?`<p><span class="label">具體處置：</span>${esc(act)}</p>`:"")+
     "</div>";
 }
-if(typeof module!=="undefined"&&module.exports)module.exports={matchWatched,concreteAction,esc,loadSection,loadWatched};
+// Azure／Microsoft 365 服務狀態事件（data/incidents.json，Muse 監控維護）。
+const INCIDENT_STATUS_CLASS={"進行中":"incident-active","監控中":"incident-monitoring","已恢復":"incident-resolved"};
+function incidentCard(i){
+  const cls=INCIDENT_STATUS_CLASS[i.status]||"";
+  return `<article class="card incident">`+
+    `<span class="badge">${esc(i.product)}</span>`+
+    `<span class="badge ${cls}">${esc(i.status)}</span>`+
+    (i.taiwan_impact?`<span class="badge taiwan">影響台灣</span>`:"")+
+    `<h3>${esc(i.id)}｜${esc(i.title_zh)}</h3>`+
+    (i.taiwan_impact&&i.taiwan_note?row("台灣影響",esc(i.taiwan_note)):"")+
+    row("開始",esc(i.started_at))+row("更新",esc(i.updated_at))+
+    (i.summary_zh?`<div class="ai"><p><span class="label">說明：</span>${esc(i.summary_zh)}</p></div>`:"")+
+    row("來源",link(i.source_url,"官方狀態頁"))+`</article>`;
+}
+function renderIncidents(data){
+  const items=(data&&data.items)||[];
+  const active=items.filter(i=>i.status!=="已恢復");
+  const resolved=items.filter(i=>i.status==="已恢復");
+  let html="";
+  if(active.length){
+    html+=`<div class="grid">${active.map(incidentCard).join("")}</div>`;
+  }else{
+    html+=`<p class="meta">目前無進行中事件。</p>`;
+  }
+  if(resolved.length){
+    html+=`<h3 class="incident-subhead">近期已恢復</h3><div class="grid">${resolved.map(incidentCard).join("")}</div>`;
+  }
+  if(data&&data.generated_at)
+    html+=`<p class="meta">服務狀態更新時間：${esc(data.generated_at)}（Asia/Taipei）</p>`;
+  return html;
+}
+async function loadIncidents(){
+  const body=document.getElementById("incidents-body");
+  if(!body)return;
+  try{const r=await fetch("data/incidents.json",{cache:"no-store"});
+    if(!r.ok)throw new Error("HTTP "+r.status);
+    body.innerHTML=renderIncidents(await r.json());
+  }catch(e){body.innerHTML=`<p class="meta">服務狀態暫時無法載入，請稍後再試。</p>`;}
+}
+if(typeof module!=="undefined"&&module.exports)module.exports={matchWatched,concreteAction,esc,loadSection,loadWatched,renderIncidents,loadIncidents};
