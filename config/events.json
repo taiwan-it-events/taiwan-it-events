@@ -1,1 +1,137 @@
-{"events":[{"category":"雲端","date":"2026-12-17 15:00–16:00","fee":"免費","link":"https://lnkd.in/grPXgSX4","location":"線上","name":"CKmates AWS re:Invent 2026 重點整理線上研討會","source_name":"主辦單位公告（LinkedIn）","source_url":"https://lnkd.in/grPXgSX4","theme":"AWS re:Invent 2026 新發布重點整理（AI 代理、基礎架構、資安治理）"},{"category":"資料治理","date":"2026-12-18 13:50–15:10","fee":null,"link":"https://www.kensystem.com.tw/web/2026/11/25/quest-erwin-%e4%bc%81%e6%a5%ad%e6%95%b8%e6%93%9a%e6%b2%bb%e7%90%86%e7%b3%bb%e5%88%97%e7%a0%94%e8%a8%8e%e6%9c%83/","location":"參與方式未載明（線上報名）","name":"從架構失控到穩健治理：erwin Data Modeler 企業資料戰略實務全景（QUEST ERWIN 企業數據治理系列研討會，肯美資訊主辦）","source_name":"肯美資訊活動頁","source_url":"https://www.kensystem.com.tw/web/2026/11/25/quest-erwin-%e4%bc%81%e6%a5%ad%e6%95%b8%e6%93%9a%e6%b2%bb%e7%90%86%e7%b3%bb%e5%88%97%e7%a0%94%e8%a8%8e%e6%9c%83/","theme":"企業數據治理、資料建模、雲端遷移與法規審查的數據風險"},{"category":"AI／數位轉型","date":"2026-12-22 14:00–17:00","fee":"免費","link":"https://s.moda.gov.tw/vrTDNTMDUfgB","location":"實體：張榮發基金會國際會議中心 1006 會議室（台北市中正區中山南路 11 號）","name":"開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）","source_name":"數位發展部數位產業署","source_url":"https://moda.gov.tw/ADI/news/events/21732","theme":"企業開源 AI 策略、Agentic AI、國際開源生態"},{"category":"AI","date":"2027-01-06","fee":null,"link":null,"location":null,"name":"「AI 落地・應用啟航」AI 算力應用展示會","source_name":"2026-12-16 人工彙整（來源連結待補）","source_url":null,"theme":"AI 算力應用展示"},{"category":"AI","date":"2027-01-09","fee":null,"link":null,"location":null,"name":"2026 AIAA 台灣人工智慧應用發展協會年度論壇","source_name":"2026-12-16 人工彙整（來源連結待補）","source_url":null,"theme":"AI 應用發展年度論壇"},{"category":"資訊安全／AI","date":"2027-01-14","fee":null,"link":null,"location":"線上","name":"打 AI、防 AI、用 AI：AI 安全的五面向 線上研討會","source_name":"2026-12-16 人工彙整（來源連結待補）","source_url":null,"theme":"AI 安全五面向"},{"category":"資訊安全","date":"2027-01-15 14:00–17:00","fee":"免費","link":"https://reurl.cc/xe5VN5","location":"線上","name":"使用 Microsoft Defender XDR 防禦網路威脅 線上研討會（恆逸）","source_name":"iThome 活動訊息（恆逸）","source_url":"https://www.ithome.com.tw/pr/181123","theme":"Defender XDR 偵測、分析與回應網路威脅；1/8 前報名送微軟教材"},{"category":"雲端／AI","date":"2027-01-20 全天","fee":"免費（需申請席位）","link":"https://msft.it/6044xzMqM","location":"實體：台北南港展覽館二館 7F","name":"Microsoft Frontier Tour Taipei 2027","source_name":"Microsoft 官方新聞","source_url":"https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant","theme":"AI 規模化應用與企業轉型，慶祝 Azure Taiwan North 區域正式啟用"}],"note":"人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"}
+{
+  "events": [
+    {
+      "category": "AI",
+      "date": "2026-12-17 09:00–12:00",
+      "fee": "免費",
+      "link": "https://ievents.iii.org.tw/EventS.aspx?t=0&id=3625",
+      "location": "實體：師大校區工學院 7 樓 E702 研討室（公告未載明校名全稱）；同步 YouTube 線上直播（皆須預先報名）",
+      "name": "AI 技術小聚．中彰場｜邊緣 AI（Edge AI / Hardware Acceleration）",
+      "source_name": "南臺科技大學工學院公告（資策會數位轉型研究院辦理）",
+      "source_url": "https://eng.stust.edu.tw/tc/news/82-35125",
+      "theme": "邊緣 AI 與硬體加速：RISC-V 處理器、FPGA 架構與智慧農業、智慧環保、無人載具落地"
+    },
+    {
+      "category": "AI／數位轉型",
+      "date": "2026-12-17 13:00–16:30",
+      "fee": "免費（限額 40 名）",
+      "link": "https://ievents.iii.org.tw/EventS.aspx?t=0&id=3270",
+      "location": "實體：digiBlock C 數位創新基地（臺北市大同區承德路三段 287 號 C 棟 1 樓）",
+      "name": "115 年 AI 產業深化暨多元人才共育計畫－成果推廣活動（台北場）",
+      "source_name": "銳力科技活動頁（資策會主辦）",
+      "source_url": "https://www.regulus.com.tw/ai/",
+      "theme": "AI 計畫成果、業者 AI 實戰分享（行銷獲客、AI Agent、製造業導入）與現場洽談"
+    },
+    {
+      "category": "雲端",
+      "date": "2026-12-17 15:00–16:00",
+      "fee": "免費",
+      "link": "https://lnkd.in/grPXgSX4",
+      "location": "線上",
+      "name": "CKmates AWS re:Invent 2026 重點整理線上研討會",
+      "source_name": "主辦單位公告（LinkedIn）",
+      "source_url": "https://lnkd.in/grPXgSX4",
+      "theme": "AWS re:Invent 2026 新發布重點整理（AI 代理、基礎架構、資安治理）"
+    },
+    {
+      "category": "資料治理",
+      "date": "2026-12-18 13:50–15:10",
+      "fee": null,
+      "link": "https://www.kensystem.com.tw/web/2026/11/25/quest-erwin-%e4%bc%81%e6%a5%ad%e6%95%b8%e6%93%9a%e6%b2%bb%e7%90%86%e7%b3%bb%e5%88%97%e7%a0%94%e8%a8%8e%e6%9c%83/",
+      "location": "參與方式未載明（線上報名）",
+      "name": "從架構失控到穩健治理：erwin Data Modeler 企業資料戰略實務全景（QUEST ERWIN 企業數據治理系列研討會，肯美資訊主辦）",
+      "source_name": "肯美資訊活動頁",
+      "source_url": "https://www.kensystem.com.tw/web/2026/11/25/quest-erwin-%e4%bc%81%e6%a5%ad%e6%95%b8%e6%93%9a%e6%b2%bb%e7%90%86%e7%b3%bb%e5%88%97%e7%a0%94%e8%a8%8e%e6%9c%83/",
+      "theme": "企業數據治理、資料建模、雲端遷移與法規審查的數據風險"
+    },
+    {
+      "category": "AI／數位轉型",
+      "date": "2026-12-22 14:00–17:00",
+      "fee": "免費",
+      "link": "https://s.moda.gov.tw/vrTDNTMDUfgB",
+      "location": "實體：張榮發基金會國際會議中心 1006 會議室（台北市中正區中山南路 11 號）",
+      "name": "開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）",
+      "source_name": "數位發展部數位產業署",
+      "source_url": "https://moda.gov.tw/ADI/news/events/21732",
+      "theme": "企業開源 AI 策略、Agentic AI、國際開源生態"
+    },
+    {
+      "category": "AI 治理",
+      "date": "2026-12-29 12:00–14:00",
+      "fee": null,
+      "link": "https://forms.gle/t2MgpBp66WtdPvcD6",
+      "location": "線上（報名完成後另行通知）",
+      "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
+      "source_name": "南臺科技大學轉知國立臺北大學講座公告",
+      "source_url": "https://news.stust.edu.tw/id/96838",
+      "theme": "AI 基本法施行後，法律、公共政策與資訊科技跨領域合作對企業經營與技術創新的影響"
+    },
+    {
+      "category": "資訊安全",
+      "date": "2026-12-30",
+      "fee": "會員 NT$800／非會員 NT$1,000（12/23 前報名）",
+      "link": "https://forms.gle/98ECdhumwLQXfhij8",
+      "location": "線上課程",
+      "name": "資安鑑識課程－系列Ⅰ初級課程：網路威脅解密與智慧情資蒐集實戰：從社交工程到人工智慧（台灣 E 化資安分析管理協會）",
+      "source_name": "南臺科技大學圖書暨資訊處轉知公告",
+      "source_url": "https://lis.stust.edu.tw/tc/news/1-96974-n",
+      "theme": "資安鑑識入門：網路威脅解密、智慧情資蒐集、社交工程與 AI"
+    },
+    {
+      "category": "AI",
+      "date": "2027-01-06",
+      "fee": null,
+      "link": null,
+      "location": null,
+      "name": "「AI 落地・應用啟航」AI 算力應用展示會",
+      "source_name": "2026-12-16 人工彙整（來源連結待補）",
+      "source_url": null,
+      "theme": "AI 算力應用展示"
+    },
+    {
+      "category": "AI",
+      "date": "2027-01-09 13:30–17:00",
+      "fee": "免費（非會員亦可）",
+      "link": null,
+      "location": "實體：t.Hub 內科創新育成基地 1F 101 i-Stage（近捷運港墘站）",
+      "name": "2026 AIAA 台灣人工智慧應用發展協會年度論壇「信任 AI：從原則到落地」",
+      "source_name": "AIAA 活動宣傳影片",
+      "source_url": "https://www.youtube.com/shorts/3Htk1nTTNL0",
+      "theme": "AI Agent 安全落地、AI 決策與資料溯源驗證、企業級 AI 安全架構"
+    },
+    {
+      "category": "資訊安全／AI",
+      "date": "2027-01-14",
+      "fee": null,
+      "link": "https://www.uuu.com.tw/Public/content/edm/20270114_AISecurityseminar_ithome.htm",
+      "location": "線上",
+      "name": "打 AI、防 AI、用 AI：AI 安全的五面向 線上研討會",
+      "source_name": "iThome 活動訊息（恆逸）",
+      "source_url": "https://www.ithome.com.tw/pr/181124",
+      "theme": "AI 安全五面向：AI Security、AI Safety、AI Augmented、AI Governance、Autonomous AI；Prompt Injection 與 AI Agent 防禦"
+    },
+    {
+      "category": "資訊安全",
+      "date": "2027-01-15 14:00–17:00",
+      "fee": "免費",
+      "link": "https://reurl.cc/xe5VN5",
+      "location": "線上",
+      "name": "使用 Microsoft Defender XDR 防禦網路威脅 線上研討會（恆逸）",
+      "source_name": "iThome 活動訊息（恆逸）",
+      "source_url": "https://www.ithome.com.tw/pr/181123",
+      "theme": "Defender XDR 偵測、分析與回應網路威脅；1/8 前報名送微軟教材"
+    },
+    {
+      "category": "雲端／AI",
+      "date": "2027-01-20 全天",
+      "fee": "免費（需申請席位）",
+      "link": "https://msft.it/6044xzMqM",
+      "location": "實體：台北南港展覽館二館 7F",
+      "name": "Microsoft Frontier Tour Taipei 2027",
+      "source_name": "Microsoft 官方新聞",
+      "source_url": "https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant",
+      "theme": "AI 規模化應用與企業轉型，慶祝 Azure Taiwan North 區域正式啟用"
+    }
+  ],
+  "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
+}
