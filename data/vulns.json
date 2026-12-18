@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 21:00:22 UTC+08:00",
+  "generated_at": "2026-12-18 08:07:20 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,17 +7,103 @@
       "id": "cisa-kev",
       "name": "CISA KEV 已知遭利用漏洞目錄 JSON（官方）",
       "status": "ok",
-      "detail": "目錄版本 2026.12.16，共 1850 筆，取最近 30 筆"
+      "detail": "目錄版本 2026.12.17，共 1853 筆，取最近 30 筆"
     },
     {
       "id": "nvd",
       "name": "NIST NVD API 2.0（官方，無金鑰）",
       "status": "ok",
-      "detail": "近 7 天 CVSS≥9.0，29 筆"
+      "detail": "近 7 天 CVSS≥9.0，32 筆"
     }
   ],
-  "count": 59,
+  "count": 61,
   "items": [
+    {
+      "id": "CVE-2026-125148",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.8（CVSS v3.1，CRITICAL）",
+      "cvss_score": 9.8,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-290",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148"
+      ],
+      "ai_summary": "Microsoft Purview 驗證繞過（偽冒）：未經授權的攻擊者可經網路冒充身分繞過驗證，取得更高權限。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2022-51036",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v4.0，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-306, CWE-94",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://github.com/projectdiscovery/nuclei-templates/blob/be847910f632b6231774b2c010950cf5e15cdde6/http/vulnerabilities/landray/landray-oa-treexml-rce.yaml",
+        "https://github.com/tangxiaofeng7/Landray-OA-Treexml-Rce",
+        "https://www.landray.com.cn/"
+      ],
+      "ai_summary": "藍凌 Landray OA 公式驗證引擎未授權遠端程式碼執行：未登入攻擊者向 /data/sys-common/treexml.tmpl 送出特製 POST 請求，可執行任意 Java 程式碼與作業系統命令（以應用程式伺服器權限）；來源指出 2026-06-26 已觀察到利用跡象。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-122186",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v3.1，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-89",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186"
+      ],
+      "ai_summary": "Microsoft Dataverse SQL 注入：未經授權的攻擊者可經網路注入 SQL，取得更高權限。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-137380",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.1（CVSS v3.1，CRITICAL）",
+      "cvss_score": 9.1,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-200",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299469"
+      ],
+      "ai_summary": "IBM WebSphere Extreme Scale 8.6.1.0–8.6.2.2 敏感資訊洩漏：已登入的遠端攻擊者可取得本不應看到的敏感資訊。",
+      "ai_action": "套用 PH74173 iFix；舊版先升級至 fixpack 8.6.2.2 再套用 PH74173，8.6.2.2 直接套用 PH74173。",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
     {
       "id": "CVE-2026-154632",
       "kind": "CVE（NVD）",
@@ -42,7 +128,7 @@
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
     },
     {
-      "id": "CVE-2026-154160",
+      "id": "CVE-2026-154719",
       "kind": "CVE（NVD）",
       "published": "2026-12-17",
       "published_label": "CVE 公開日期",
@@ -50,19 +136,111 @@
       "cvss_score": 9.3,
       "severity": "重大",
       "affected": "未提供",
-      "cause": "CWE-119, CWE-120",
+      "cause": "CWE-89",
       "due_date": "未提供",
       "ransomware": "未提供",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154160",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719",
       "source_name": "NIST NVD",
       "references": [
-        "https://github.com/i-QvQ-i/first-OvO/issues/20",
-        "https://vuldb.com/cve/CVE-2026-154160",
-        "https://vuldb.com/submit/1130872"
+        "https://github.com/remix-run/remix/blob/data-table%401.0.0/packages/data-table/src/lib/sql.ts#L26-L68",
+        "https://github.com/remix-run/remix/commit/594392f9d39632b43aef74c4a850606dc2b730aa",
+        "https://github.com/remix-run/remix/releases/tag/data-table%401.1.0"
       ],
-      "ai_summary": "D-Link DIR-615 5.11RU 的 httpd HTTP 請求處理緩衝區溢位：遠端攻擊者操弄 SOAPAction 參數即可觸發；公開 exploit 已釋出。來源未說明溢位後可達成的進一步後果。",
+      "ai_summary": "@remix-run/data-table 1.1.0 以前 SQL 注入：sql 標籤範本把帶有 text 與 values 欄位的物件當成可信 SQL 片段，未登入攻擊者送出特製 JSON 請求主體（若應用程式將其插入 sql 或 db.exec()），即可注入 SQL 讀取、修改或刪除資料庫資料。",
+      "ai_action": "升級 @remix-run/data-table 至 1.1.0 以上（或 remix 3.3.0 以上）。",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-154822",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-17",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v4.0，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-640",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://github.com/minthcm/minthcm/blob/4.3.5/api/app/Controllers/AuthController.php#L425-L462",
+        "https://github.com/minthcm/minthcm/blob/4.3.5/api/app/Routes/routes/auth.php#L164-L171",
+        "https://github.com/minthcm/minthcm/commit/dfd253304f40c8fb038f8fad47b3fffbb1f04585"
+      ],
+      "ai_summary": "MintHCM 4.3.6 以前忘記密碼重設機制缺陷：重設權杖未綁定帳號，未登入攻擊者用自己帳號申請的合法權杖，搭配 username=admin 即可重設任意帳號（含管理員）密碼，接管帳號。",
+      "ai_action": "升級 MintHCM 至 4.3.6 以上。",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-154827",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-17",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v4.0，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-89",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Pages/Charts/Charts.hs#L184-L197",
+        "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Pages/Charts/Charts.hs#L568-L577",
+        "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Web/Routes.hs#L487"
+      ],
+      "ai_summary": "Monoscope 0.6.32 以前 SQL 注入：未登入的 GET /chart_data_shot 端點把 query_sql 參數直接當 SQL 執行且無專案範圍限制，遠端攻擊者可執行任意 SQL，讀取所有租戶的紀錄、追蹤與指標等資料。",
+      "ai_action": "升級 Monoscope 至 0.6.32 以上（該版移除此端點）。",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-154860",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-17",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v4.0，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-320, CWE-321",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://gist.github.com/king1998hw/0c2b3d92bd7ee889190b920ea0a69a38",
+        "https://vuldb.com/cve/CVE-2026-154860",
+        "https://vuldb.com/submit/1097239"
+      ],
+      "ai_summary": "BiJetSoft BIOS Report 6.1 B20240815／7.0 B20260212「記住我」登入 Cookie 使用寫死的加密金鑰：遠端攻擊者可利用公開的利用程式偽造登入 Cookie、繞過驗證；來源未提供修復版本。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-151754",
+      "kind": "CISA KEV（已知遭利用）＋ CVE（NVD）",
+      "published": "2026-12-17",
+      "published_label": "KEV 收錄日期",
+      "cvss": "9.2（CVSS v4.0，CRITICAL）",
+      "affected": "Barracuda Networks / Email Security Gateway (ESG)；NVD CPE：barracuda email security gateway 300 -; barracuda email security gateway 300 firmware *; barracuda email security gateway 400 -; barracuda email security gateway 400 firmware *; barracuda email security gateway 600 -; barracuda email security gateway 600 firmware *",
+      "cause": "CWE-78, CWE-306",
+      "due_date": "2026-12-20",
+      "ransomware": "未提供",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source_name": "CISA KEV Catalog",
+      "cvss_score": 9.2,
+      "severity": "重大",
+      "references": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0059.md",
+        "https://trust.barracuda.com/security/cve-2026-151754",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754"
+      ],
+      "ai_summary": "Barracuda Email Security Gateway（ESG）作業系統命令注入且缺少驗證：能存取網頁介面的未登入遠端攻擊者可執行任意作業系統命令，接管設備。CISA 已確認此漏洞已被實際攻擊利用。",
+      "ai_action": "套用修補 BNSF-40690；9.1.x 以前版本升級至韌體 9.4.0.033。",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
     },
     {
       "id": "CVE-2026-28706",
@@ -85,6 +263,38 @@
       "ai_summary": "Econolite Cobalt 03.02.20 的 Linux root 使用不安全的預設密碼，且各設備共用：攻擊者若取得 /etc/shadow，可破解其弱雜湊還原 root 密碼，再以預設憑證登入取得最高權限。",
       "ai_action": "",
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-154269",
+      "kind": "CISA KEV（已知遭利用）",
+      "published": "2026-12-17",
+      "published_label": "KEV 收錄日期",
+      "cvss": "未提供",
+      "affected": "Drupal / Core",
+      "cause": "CWE-862",
+      "due_date": "2026-12-20",
+      "ransomware": "未提供",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Drupal Core 的 JSON:API 模組缺少授權檢查：未經授權者可存取本應受限的資料與欄位值，造成資料外洩。CISA 已確認此漏洞已被實際攻擊利用。",
+      "ai_action": "升級 Drupal Core 至 12.0.1／11.5.1／11.4.15／10.6.24，或暫時解除安裝 JSON:API 模組。",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-133146",
+      "kind": "CISA KEV（已知遭利用）",
+      "published": "2026-12-17",
+      "published_label": "KEV 收錄日期",
+      "cvss": "未提供",
+      "affected": "Ping Identity / PingAM",
+      "cause": "CWE-184",
+      "due_date": "2026-12-20",
+      "ransomware": "未提供",
+      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source_name": "CISA KEV Catalog",
+      "ai_summary": "Ping Identity PingAM 禁用輸入清單不完整：攻擊者可註冊與保留身分相同的使用者名稱，取得暫時、非預期的高權限存取（影響開放頂層 realm 自助註冊的未強化自架部署）。CISA 已確認此漏洞已被實際攻擊利用。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
     },
     {
       "id": "CVE-2026-127430",
@@ -261,28 +471,6 @@
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
     },
     {
-      "id": "CVE-2026-112349",
-      "kind": "CVE（NVD）",
-      "published": "2026-12-16",
-      "published_label": "CVE 公開日期",
-      "cvss": "9.3（CVSS v4.0，CRITICAL）",
-      "cvss_score": 9.3,
-      "severity": "重大",
-      "affected": "未提供",
-      "cause": "CWE-653",
-      "due_date": "未提供",
-      "ransomware": "未提供",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112349",
-      "source_name": "NIST NVD",
-      "references": [
-        "https://teaching.doc.ic.ac.uk/wacc_compiler/",
-        "https://www.vulncheck.com/advisories/imperial-college-london-wacc-reference-compiler-unsandboxed-emulation-rce-via-compile-plain"
-      ],
-      "ai_summary": "Imperial College London WACC Reference Compiler 在 2026 年 12 月沙箱化之前，未隔離就執行使用者提交的程式：未登入的遠端攻擊者可提交特製 WACC 程式，取得主機任意讀寫並劫持控制流，以服務權限在伺服器上執行命令。",
-      "ai_action": "維護者已改為在無網路、唯讀檔案系統、具資源限制與系統呼叫過濾的非特權 bubblewrap 沙箱中執行模擬程式。",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
       "id": "CVE-2023-54427",
       "kind": "CVE（NVD）",
       "published": "2026-12-16",
@@ -303,28 +491,6 @@
       ],
       "ai_summary": "One-api 0.6.11-preview.7（含）以前使用固定預設 root 密碼：未登入的遠端攻擊者可直接以 root 登入未更改預設值的實例，掌控使用者、權杖、配額與通道，包括其中儲存的上游供應商 API 金鑰。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
-      "id": "CVE-2026-152952",
-      "kind": "CVE（NVD）",
-      "published": "2026-12-16",
-      "published_label": "CVE 公開日期",
-      "cvss": "9.3（CVSS v4.0，CRITICAL）",
-      "cvss_score": 9.3,
-      "severity": "重大",
-      "affected": "未提供",
-      "cause": "CWE-74",
-      "due_date": "未提供",
-      "ransomware": "未提供",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
-      "source_name": "NIST NVD",
-      "references": [
-        "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-cf68-pxw7-c8fr",
-        "https://www.vulncheck.com/advisories/mcp-atlassian-before-0.24.1-ssrf-via-confluence-download-attachment-attachment-id"
-      ],
-      "ai_summary": "mcp-atlassian 0.24.1 以前路徑注入與 SSRF：工具呼叫者可用未驗證的 attachment_id 以 ../ 讀取任意 Confluence REST 路徑、繞過唯讀模式，並可讓附帶的 Bearer 憑證被轉送到外部主機。",
-      "ai_action": "升級至 mcp-atlassian 0.24.1 或更新版本。",
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
     },
     {
@@ -394,29 +560,6 @@
       ],
       "ai_summary": "aprsc 2.0.20 至 3.0.2 以前堆積緩衝區越界寫入：未登入攻擊者送出一行帶有特製 callsign-set 過濾器的登入資料到 14580 連接埠，即可損毀記憶體、讓伺服器當機並破壞過濾器清單指標。",
       "ai_action": "升級至 aprsc 3.0.2 或更新版本。",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
-      "id": "CVE-2026-153406",
-      "kind": "CVE（NVD）",
-      "published": "2026-12-16",
-      "published_label": "CVE 公開日期",
-      "cvss": "9.3（CVSS v4.0，CRITICAL）",
-      "cvss_score": 9.3,
-      "severity": "重大",
-      "affected": "未提供",
-      "cause": "CWE-266, CWE-284",
-      "due_date": "未提供",
-      "ransomware": "未提供",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153406",
-      "source_name": "NIST NVD",
-      "references": [
-        "https://github.com/qwq-nm/CVE/tree/main/CVE16",
-        "https://vuldb.com/cve/CVE-2026-153406",
-        "https://vuldb.com/submit/1129641"
-      ],
-      "ai_summary": "TOTOLINK EX200 5.2.3c.7200_B20190524 存取控制不當：遠端攻擊者操弄 admpass／oldadmpass 參數可繞過頁面身分驗證的權限檢查；公開 exploit 已釋出。",
-      "ai_action": "",
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
     },
     {
@@ -1003,29 +1146,6 @@
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
     },
     {
-      "id": "CVE-2026-151104",
-      "kind": "CVE（NVD）",
-      "published": "2026-12-14",
-      "published_label": "CVE 公開日期",
-      "cvss": "9.3（CVSS v4.0，CRITICAL）",
-      "cvss_score": 9.3,
-      "severity": "重大",
-      "affected": "未提供",
-      "cause": "CWE-77, CWE-78",
-      "due_date": "未提供",
-      "ransomware": "未提供",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104",
-      "source_name": "NIST NVD",
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/fanvil-i16s/01-websocket-diagnostic-command-injection",
-        "https://vuldb.com/cve/CVE-2026-151104",
-        "https://vuldb.com/submit/1096302"
-      ],
-      "ai_summary": "Fanvil i16S 2.12.19（含）以前命令注入：遠端攻擊者可經診斷端點執行作業系統命令；公開 exploit 已揭露，廠商未回應揭露通知。",
-      "ai_action": "",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
       "id": "CVE-2026-140097",
       "kind": "CISA KEV（已知遭利用）",
       "published": "2026-12-11",
@@ -1039,27 +1159,6 @@
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Vite 輸出編碼／跳脫不當：未登入的遠端攻擊者可透過特製模組識別碼注入程式碼，成功時可任意執行程式碼。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
-      "id": "CVE-2026-80468",
-      "kind": "CVE（NVD）",
-      "published": "2026-12-10",
-      "published_label": "CVE 公開日期",
-      "cvss": "9.8（CVSS v3.1，CRITICAL）",
-      "cvss_score": 9.8,
-      "severity": "重大",
-      "affected": "未提供",
-      "cause": "CWE-89",
-      "due_date": "未提供",
-      "ransomware": "未提供",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
-      "source_name": "NIST NVD",
-      "references": [
-        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1735"
-      ],
-      "ai_summary": "Talentsoft Yazılım e-BAP 49555 以前 SQL 注入：攻擊者可對資料庫執行注入的 SQL 命令。來源敘述未說明是否需登入及可取得的資料範圍。",
-      "ai_action": "升級至 e-BAP 49555 或更新版本。",
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
     },
     {
@@ -1091,54 +1190,6 @@
       "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "source_name": "CISA KEV Catalog",
       "ai_summary": "Fortinet FortiAnalyzer 與 FortiManager 身分驗證不當：未登入攻擊者送出特製 HTTP／HTTPS 請求，即可在設備上執行管理員命令。CISA 已確認此漏洞已被實際攻擊利用。",
-      "ai_action": "",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
-      "id": "CVE-2026-0342",
-      "kind": "CISA KEV（已知遭利用）",
-      "published": "2026-12-10",
-      "published_label": "KEV 收錄日期",
-      "cvss": "未提供",
-      "affected": "Palo Alto Networks / PAN-OS",
-      "cause": "CWE-347",
-      "due_date": "2026-12-24",
-      "ransomware": "未提供",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog",
-      "ai_summary": "Palo Alto Networks PAN-OS 的 SAML 身分驗證簽章驗證不當：未登入攻擊者可造成阻斷服務，或讓防火牆向內部服務發出未授權請求。CISA 已確認此漏洞已被實際攻擊利用。",
-      "ai_action": "",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
-      "id": "CVE-2026-105519",
-      "kind": "CISA KEV（已知遭利用）",
-      "published": "2026-12-10",
-      "published_label": "KEV 收錄日期",
-      "cvss": "未提供",
-      "affected": "Microsoft / Windows",
-      "cause": "CWE-41",
-      "due_date": "2026-12-13",
-      "ransomware": "未提供",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog",
-      "ai_summary": "Microsoft Windows IIS 路徑等價解析不當：未登入攻擊者可經網路執行程式碼；前提是受影響應用程式使用 ASP.NET Forms 驗證，且以設定檔限制受保護端點的存取。CISA 已確認此漏洞已被實際攻擊利用。",
-      "ai_action": "",
-      "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-    },
-    {
-      "id": "CVE-2026-23871",
-      "kind": "CISA KEV（已知遭利用）",
-      "published": "2026-12-09",
-      "published_label": "KEV 收錄日期",
-      "cvss": "未提供",
-      "affected": "Meta Platforms / WhatsApp",
-      "cause": "CWE-20",
-      "due_date": "2026-12-23",
-      "ransomware": "未提供",
-      "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "source_name": "CISA KEV Catalog",
-      "ai_summary": "Meta Platforms WhatsApp 輸入驗證不當：攻擊者經特製的 Click to WhatsApp 廣告回覆訊息，在訊息串顯示時讓目標裝置洩漏其 IP 資訊給攻擊者。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
       "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
     }
