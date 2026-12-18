@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18 12:05:40 UTC+08:00",
+  "generated_at": "2026-12-18 21:13:31 UTC+08:00",
   "timezone": "Asia/Taipei",
-  "stale": true,
+  "stale": false,
   "source_status": [
     {
       "id": "cisa-kev",
@@ -12,12 +12,35 @@
     {
       "id": "nvd",
       "name": "NIST NVD API 2.0（官方，無金鑰）",
-      "status": "failed",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable（連試 3 次）；保留上一輪（2026-12-18 08:07）NVD 資料"
+      "status": "ok",
+      "detail": "近 7 天 CVSS≥9.0，39 筆"
     }
   ],
-  "count": 61,
+  "count": 68,
   "items": [
+    {
+      "id": "CVE-2026-154903",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.9（CVSS v3.1，CRITICAL）",
+      "cvss_score": 9.9,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-269",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154903",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-154903",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+      ],
+      "ai_summary": "Red Hat eBPF Manager Operator（bpfman）權限提升：經 Operator Lifecycle Manager v0 安裝且叢集啟用角色彙總時，只有單一 namespace 編輯／管理權限的使用者可建立 BpfApplication，借 operator 的高權限服務帳號把自備 eBPF 程式載入任一節點（含控制平面）核心、跨 namespace 讀取 Secret，或把 eBPF 程式掛到所有 namespace 的 pod，造成節點被接管、跨租戶憑證外洩或叢集全面中斷。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
+    },
     {
       "id": "CVE-2026-125148",
       "kind": "CVE（NVD）",
@@ -38,6 +61,27 @@
       "ai_summary": "Microsoft Purview 驗證繞過（偽冒）：未經授權的攻擊者可經網路冒充身分繞過驗證，取得更高權限。",
       "ai_action": "",
       "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-138673",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.8（CVSS v3.1，CRITICAL）",
+      "cvss_score": 9.8,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-306",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138673",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1782"
+      ],
+      "ai_summary": "EticSoft SanalPosPRO PrestaShop 付款模組 10.1.0 至 10.1.1 以前關鍵功能缺少驗證：未登入的遠端攻擊者可繞過驗證。",
+      "ai_action": "升級 SanalPosPRO PrestaShop 付款模組至 10.1.1 以上。",
+      "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
     },
     {
       "id": "CVE-2022-51036",
@@ -84,6 +128,75 @@
       "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
     },
     {
+      "id": "CVE-2026-155217",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v4.0，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-77, CWE-78",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155217",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md",
+        "https://vuldb.com/cve/CVE-2026-155217",
+        "https://vuldb.com/submit/1135693"
+      ],
+      "ai_summary": "Tenda HG10／HG9 V3.3.0-250113 未驗證命令執行：區網內未登入攻擊者先以未驗證請求啟動 ATE 工廠服務，再用寫死的加密金鑰向 UDP 7329 送出命令，即可以 root 權限執行任意命令、變更或重啟設備。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-155294",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v4.0，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-287, CWE-288",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155294",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-155294",
+        "https://vuldb.com/submit/1138247",
+        "https://vuldb.com/vuln/460949"
+      ],
+      "ai_summary": "TOTOLINK X6000R 9.4.0cu.1640_B20260528 驗證繞過：遠端攻擊者操弄 shttpd 的 /cgi-bin/cstecgi.cgi?t=app 中 p 參數，可經另一通道繞過驗證；利用程式已公開。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-155295",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-18",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.3（CVSS v4.0，CRITICAL）",
+      "cvss_score": 9.3,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-287, CWE-306",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-155295",
+        "https://vuldb.com/submit/1138248",
+        "https://vuldb.com/vuln/460950"
+      ],
+      "ai_summary": "TOTOLINK X6000R 9.4.0cu.1640_B20260528 缺少驗證：shttpd 的 VPN 帳號設定功能（讀取／設定／刪除）未做驗證，遠端攻擊者可未登入操作 VPN 帳號設定；利用程式已公開。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
+    },
+    {
       "id": "CVE-2026-137380",
       "kind": "CVE（NVD）",
       "published": "2026-12-18",
@@ -103,6 +216,29 @@
       "ai_summary": "IBM WebSphere Extreme Scale 8.6.1.0–8.6.2.2 敏感資訊洩漏：已登入的遠端攻擊者可取得本不應看到的敏感資訊。",
       "ai_action": "套用 PH74173 iFix；舊版先升級至 fixpack 8.6.2.2 再套用 PH74173，8.6.2.2 直接套用 PH74173。",
       "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-154329",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-17",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.9（CVSS v3.1，CRITICAL）",
+      "cvss_score": 9.9,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-269",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-154329",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+      ],
+      "ai_summary": "Red Hat OpenShift Logging Operator 權限提升：租戶 namespace 內建立只宣告接收端輸入的 ClusterLogForwarder 時，operator 未查建立者權限就以叢集高權限把可讀全叢集 pod／namespace／node 的角色綁給指定服務帳號、給予 hostPath 等特權並在每個節點部署收集器；啟用 OLMv0 角色彙總時，單一 namespace 編輯／管理權限即可觸發，造成全叢集資訊外洩（含 pod 環境變數值）與節點層級程式執行，甚至取得叢集管理員權限。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
     },
     {
       "id": "CVE-2026-154632",
@@ -295,6 +431,29 @@
       "ai_summary": "Ping Identity PingAM 禁用輸入清單不完整：攻擊者可註冊與保留身分相同的使用者名稱，取得暫時、非預期的高權限存取（影響開放頂層 realm 自助註冊的未強化自架部署）。CISA 已確認此漏洞已被實際攻擊利用。",
       "ai_action": "",
       "ai_generated_at": "2026-12-18 08:07:20 UTC+08:00"
+    },
+    {
+      "id": "CVE-2026-152749",
+      "kind": "CVE（NVD）",
+      "published": "2026-12-16",
+      "published_label": "CVE 公開日期",
+      "cvss": "9.9（CVSS v3.1，CRITICAL）",
+      "cvss_score": 9.9,
+      "severity": "重大",
+      "affected": "未提供",
+      "cause": "CWE-269",
+      "due_date": "未提供",
+      "ransomware": "未提供",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152749",
+      "source_name": "NIST NVD",
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-152749",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+      ],
+      "ai_summary": "Red Hat Security Profiles Operator 跨租戶安全政策操弄：租戶自寫的 RawSelinuxProfile 可繞過結構化 profile 的限制、進入節點特權政策安裝，AppArmorProfile 命名方式也可能讓不同 namespace 的 profile 影響同一節點政策；能建立相關資源的使用者可削弱隔離限制或干擾自己 namespace 以外的工作負載。",
+      "ai_action": "",
+      "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
     },
     {
       "id": "CVE-2026-127430",
