@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18 08:07:20 UTC+08:00",
+  "generated_at": "2026-12-18 12:05:40 UTC+08:00",
   "timezone": "Asia/Taipei",
-  "stale": false,
+  "stale": true,
   "source_status": [
     {
       "id": "cisa-kev",
@@ -12,8 +12,8 @@
     {
       "id": "nvd",
       "name": "NIST NVD API 2.0（官方，無金鑰）",
-      "status": "ok",
-      "detail": "近 7 天 CVSS≥9.0，32 筆"
+      "status": "failed",
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable（連試 3 次）；保留上一輪（2026-12-18 08:07）NVD 資料"
     }
   ],
   "count": 61,
