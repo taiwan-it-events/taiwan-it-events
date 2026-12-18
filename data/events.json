@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 08:33:15 UTC+08:00",
+  "generated_at": "2026-12-18 08:32:35 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,47 +7,11 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 12 筆，移除 0 筆（過期/無法核實）"
+      "detail": "收錄 10 筆，移除 3 筆（過期/無法核實）"
     }
   ],
-  "count": 12,
+  "count": 10,
   "items": [
-    {
-      "name": "AI 技術小聚．中彰場｜邊緣 AI（Edge AI / Hardware Acceleration）",
-      "theme": "邊緣 AI 與硬體加速：RISC-V 處理器、FPGA 架構與智慧農業、智慧環保、無人載具落地",
-      "date": "2026-12-17 09:00–12:00",
-      "date_iso": "2026-12-17",
-      "location": "實體：師大校區工學院 7 樓 E702 研討室（公告未載明校名全稱）；同步 YouTube 線上直播（皆須預先報名）",
-      "category": "AI",
-      "fee": "免費",
-      "link": "https://ievents.iii.org.tw/EventS.aspx?t=0&id=3625",
-      "source_url": "https://eng.stust.edu.tw/tc/news/82-35125",
-      "source_name": "南臺科技大學工學院公告（資策會數位轉型研究院辦理）"
-    },
-    {
-      "name": "115 年 AI 產業深化暨多元人才共育計畫－成果推廣活動（台北場）",
-      "theme": "AI 計畫成果、業者 AI 實戰分享（行銷獲客、AI Agent、製造業導入）與現場洽談",
-      "date": "2026-12-17 13:00–16:30",
-      "date_iso": "2026-12-17",
-      "location": "實體：digiBlock C 數位創新基地（臺北市大同區承德路三段 287 號 C 棟 1 樓）",
-      "category": "AI／數位轉型",
-      "fee": "免費（限額 40 名）",
-      "link": "https://ievents.iii.org.tw/EventS.aspx?t=0&id=3270",
-      "source_url": "https://www.regulus.com.tw/ai/",
-      "source_name": "銳力科技活動頁（資策會主辦）"
-    },
-    {
-      "name": "CKmates AWS re:Invent 2026 重點整理線上研討會",
-      "theme": "AWS re:Invent 2026 新發布重點整理（AI 代理、基礎架構、資安治理）",
-      "date": "2026-12-17 15:00–16:00",
-      "date_iso": "2026-12-17",
-      "location": "線上",
-      "category": "雲端",
-      "fee": "免費",
-      "link": "https://lnkd.in/grPXgSX4",
-      "source_url": "https://lnkd.in/grPXgSX4",
-      "source_name": "主辦單位公告（LinkedIn）"
-    },
     {
       "name": "從架構失控到穩健治理：erwin Data Modeler 企業資料戰略實務全景（QUEST ERWIN 企業數據治理系列研討會，肯美資訊主辦）",
       "theme": "企業數據治理、資料建模、雲端遷移與法規審查的數據風險",
@@ -71,6 +35,18 @@
       "link": "https://s.moda.gov.tw/vrTDNTMDUfgB",
       "source_url": "https://moda.gov.tw/ADI/news/events/21732",
       "source_name": "數位發展部數位產業署"
+    },
+    {
+      "name": "Grok Bot Meetup Taipei",
+      "theme": "AI 助理／Agent 實戰：Grok Bot 在 Gmail、Slack、Notion 等工具中依任務與排程執行工作，團隊成員與使用者分享經驗",
+      "date": "2026-12-23 18:30–21:30",
+      "date_iso": "2026-12-23",
+      "location": "實體：台北市（PicCollage 提供場地，確切地址於報名審核通過後公布）",
+      "category": "AI",
+      "fee": "免費（報名需主辦審核，名額有限）",
+      "link": "https://luma.com/grok-bot-taipei-1223",
+      "source_url": "https://luma.com/grok-bot-taipei-1223",
+      "source_name": "Luma 活動頁"
     },
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
@@ -157,5 +133,18 @@
       "source_name": "Microsoft 官方新聞"
     }
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "name": "AI 技術小聚．中彰場｜邊緣 AI（Edge AI / Hardware Acceleration）",
+      "reason": "已過期"
+    },
+    {
+      "name": "115 年 AI 產業深化暨多元人才共育計畫－成果推廣活動（台北場）",
+      "reason": "已過期"
+    },
+    {
+      "name": "CKmates AWS re:Invent 2026 重點整理線上研討會",
+      "reason": "已過期"
+    }
+  ]
 }
