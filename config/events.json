@@ -45,6 +45,17 @@
       "theme": "企業數據治理、資料建模、雲端遷移與法規審查的數據風險"
     },
     {
+      "category": "金融科技／AI",
+      "date": "2026-12-19 10:00–17:00（12/18–12/19 兩日，今日第二天）",
+      "fee": "免費（線上席次額滿，可現場報名入場）",
+      "link": "https://www.accupass.com/event/2608181740321380211573",
+      "location": "實體：台北世貿一館 1 樓 A+D 區（臺北市信義區信義路五段 5 號）",
+      "name": "FinTech Taipei 2026 台北金融科技展",
+      "source_name": "ACCUPASS 活動頁",
+      "source_url": "https://www.accupass.com/event/2608181740321380211573",
+      "theme": "金融科技博覽、國際金融科技論壇、金融轉型研討會與新創成果發表，主軸 AI Everywhere, FinTech EveryDay"
+    },
+    {
       "category": "AI／數位轉型",
       "date": "2026-12-22 14:00–17:00",
       "fee": "免費",
@@ -90,14 +101,25 @@
     },
     {
       "category": "AI",
-      "date": "2027-01-06",
+      "date": "2027-01-06 13:30–16:30",
       "fee": null,
       "link": null,
-      "location": null,
+      "location": "實體：TICC 台北國際會議中心 3 樓宴會廳（臺北市信義區信義路五段 1 號）",
       "name": "「AI 落地・應用啟航」AI 算力應用展示會",
-      "source_name": "2026-12-16 人工彙整（來源連結待補）",
-      "source_url": null,
-      "theme": "AI 算力應用展示"
+      "source_name": "國立中山大學產發中心公告（數位發展部數位產業署主辦）",
+      "source_url": "https://stipc.nsysu.edu.tw/tw/actregister/142",
+      "theme": "政府算力支持的 AI 產品化成果展示（30 組業者、10 組亮點發表）與產業／投資媒合，涵蓋醫療、製造、金融、零售、教育、防救災"
+    },
+    {
+      "category": "AI 治理／數位轉型",
+      "date": "2027-01-06 09:00–17:00",
+      "fee": null,
+      "link": "https://reurl.cc/EYqRnm",
+      "location": "實體：臺灣師範大學和平校區 II（圖書館校區）教育大樓 2 樓教 202 國際會議廳",
+      "name": "負責任人工智慧與永續創新生態系：蘇格蘭與臺灣中小企業轉型之合作途徑（臺灣師範大學管理學院、愛丁堡納皮爾大學）",
+      "source_name": "明新科技大學管理學院轉知公告",
+      "source_url": "https://acade.must.edu.tw/news/page.aspx?UnitID=45&id=32994",
+      "theme": "負責任 AI 與中小企業轉型、AI 治理、人機協作、綠色創新與永續供應鏈；請於 2026-12-20 前完成報名"
     },
     {
       "category": "AI",
