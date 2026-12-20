@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 08:27:25 UTC+08:00",
+  "generated_at": "2026-12-20 08:27:07 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -31,7 +31,7 @@
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 4 筆"
+      "detail": "近 14 天 5 筆"
     },
     {
       "id": "gcp-incidents",
@@ -88,7 +88,7 @@
       "detail": "近 14 天 7 筆"
     }
   ],
-  "count": 72,
+  "count": 73,
   "items": [
     {
       "date": "未提供",
@@ -111,13 +111,23 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
       "source_url": "https://status.cloud.microsoft/",
       "source_name": "Microsoft 365 服務健康狀態 RSS",
       "ai_summary": "微軟 365 服務健康狀態新增一筆與系統管理中心有關的公告，標題未載明影響範圍與狀態。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "Strengthening security through modernization",
+      "source_url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "source_name": "Azure Blog（官方）",
+      "ai_summary": "微軟說明透過現代化來強化資安，標題未載明具體產品或功能變更。",
       "ai_action": ""
     },
     {
@@ -284,6 +294,16 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
       "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
@@ -298,16 +318,6 @@
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
       "ai_action": ""
     },
     {
@@ -344,10 +354,10 @@
       "date": "2026-12-18",
       "product": "AWS",
       "category": "產品更新",
-      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
       "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon SES 新增用 Domain Connect 自動驗證網域，省去手動設定驗證紀錄。",
+      "ai_summary": "Amazon VPC IPAM 政策新增支援 Network Load Balancers，可把負載平衡器的 IP 位址納入 IPAM 政策管理。",
       "ai_action": ""
     },
     {
@@ -654,30 +664,30 @@
       "date": "2026-12-10",
       "product": "Palo Alto Networks",
       "category": "安全公告",
+      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira Secrets Manager 在 Windows 上有中間人程式碼執行漏洞，嚴重程度中級（CVE-2026-0333）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0335）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
       "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0334",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 在 PKI 實作上有授權不當漏洞，嚴重程度中級（CVE-2026-0334）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "source_url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 發布 Chromium 2026 年 12 月每月漏洞更新，嚴重程度高（PAN-SA-2026-0016）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0336",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 部署紀錄可能洩漏敏感資訊，嚴重程度中級（CVE-2026-0336）。",
       "ai_action": ""
     },
     {
