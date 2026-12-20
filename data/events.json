@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 08:29:48 UTC+08:00",
+  "generated_at": "2026-12-20 08:27:46 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,23 +7,11 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 11 筆，移除 4 筆（過期/無法核實）"
+      "detail": "收錄 10 筆，移除 5 筆（過期/無法核實）"
     }
   ],
-  "count": 11,
+  "count": 10,
   "items": [
-    {
-      "name": "FinTech Taipei 2026 台北金融科技展",
-      "theme": "金融科技博覽、國際金融科技論壇、金融轉型研討會與新創成果發表，主軸 AI Everywhere, FinTech EveryDay",
-      "date": "2026-12-19 10:00–17:00（12/18–12/19 兩日，今日第二天）",
-      "date_iso": "2026-12-19",
-      "location": "實體：台北世貿一館 1 樓 A+D 區（臺北市信義區信義路五段 5 號）",
-      "category": "金融科技／AI",
-      "fee": "免費（線上席次額滿，可現場報名入場）",
-      "link": "https://www.accupass.com/event/2608181740321380211573",
-      "source_url": "https://www.accupass.com/event/2608181740321380211573",
-      "source_name": "ACCUPASS 活動頁"
-    },
     {
       "name": "開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）",
       "theme": "企業開源 AI 策略、Agentic AI、國際開源生態",
@@ -160,6 +148,10 @@
     },
     {
       "name": "從架構失控到穩健治理：erwin Data Modeler 企業資料戰略實務全景（QUEST ERWIN 企業數據治理系列研討會，肯美資訊主辦）",
+      "reason": "已過期"
+    },
+    {
+      "name": "FinTech Taipei 2026 台北金融科技展",
       "reason": "已過期"
     }
   ]
