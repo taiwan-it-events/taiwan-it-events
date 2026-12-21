@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 12:00:23 UTC+08:00",
+ "generated_at": "2026-12-21 21:01:24 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,10 +13,10 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，45 筆"
+   "detail": "近 7 天 CVSS≥9.0，53 筆"
   }
  ],
- "count": 73,
+ "count": 80,
  "items": [
   {
    "id": "CVE-2026-156190",
@@ -399,6 +399,190 @@
    "ai_summary": "Xen Orchestra Appliance 更新服務 xoa-updater 0.53.0 以前缺少身分驗證漏洞：/api/updater WebSocket 端點未檢查登入工作階段，能連到該端點且握有一台設備可連到的 HTTP 伺服器的攻擊者，可指定更新來源，讓設備以 root 權限安裝任意 npm 套件，取得 root 遠端程式碼執行。",
    "ai_action": "升級 xoa-updater（Xen Orchestra Appliance）至 0.53.0 以上。",
    "ai_generated_at": "2026-12-21 07:59:58 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156196",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-287, CWE-306",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/vuln-1/vuln/blob/main/TOTOLINK/A720R_V4.1.5cu.532_B20210610/report-1.md",
+    "https://vuldb.com/cve/CVE-2026-156196",
+    "https://vuldb.com/submit/1135696"
+   ],
+   "ai_summary": "TOTOLINK A720R 路由器韌體 4.1.5cu.532_B20210610 缺少身分驗證漏洞：/cgi-bin/cstecgi.cgi 的 UploadCustomModule 功能未驗證身分，未登入的遠端攻擊者操縱 File 參數上傳自訂模組，可未經授權操作路由器。來源稱利用程式已公開，尚無廠商修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156211",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-287",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Rxlls/IOT_TOTOLINK/tree/main",
+    "https://vuldb.com/cve/CVE-2026-156211",
+    "https://vuldb.com/submit/1139503"
+   ],
+   "ai_summary": "TOTOLINK X5000R 路由器韌體 9.1.0cu.2350_B20230313／9.1.0cu.2415_B20250515 身分驗證不當漏洞：/cgi-bin/cstecgi.cgi 操縱 p 參數可繞過身分驗證，遠端攻擊者可能未登入就存取路由器功能；來源未說明繞過後可存取的具體功能。利用程式已公開。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156212",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-119, CWE-121",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://gist.github.com/minifish120/2c23666923e8e3aa1452ff60bdfdcc27",
+    "https://vuldb.com/cve/CVE-2026-156212",
+    "https://vuldb.com/submit/1139836"
+   ],
+   "ai_summary": "TOTOLINK A7100RU 路由器韌體 7.4cu.2313_B20191024（含）以前堆疊緩衝區溢位漏洞：/cgi-bin/cstecgi.cgi 的 setDiagnosisCfg 功能處理 ip 參數不當，遠端攻擊者送入特製參數可觸發溢位、破壞記憶體；來源未說明溢位後的進一步後果。利用程式已公開。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156226",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-119, CWE-121",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/09-base64-encoder-stack-overflow",
+    "https://vuldb.com/cve/CVE-2026-156226",
+    "https://vuldb.com/submit/1141900"
+   ],
+   "ai_summary": "Netis NC63 路由器韌體 3.0.0.3327 堆疊緩衝區溢位漏洞：netis.cgi 處理輸入未妥善檢查長度，未登入的遠端攻擊者可觸發記憶體損壞，可能讓路由器當機或執行任意程式碼、接管路由器。來源稱利用程式已公開，尚無廠商修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156245",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-287, CWE-306",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://vuldb.com/cve/CVE-2026-156245",
+    "https://vuldb.com/submit/1102179",
+    "https://vuldb.com/vuln/462014"
+   ],
+   "ai_summary": "TRENDnet TEW-921DAP 無線存取點韌體 2.13B02／2.18B03 缺少身分驗證漏洞：Action Dispatcher 的 /www/cgi/ssi 元件未驗證身分，未登入的遠端攻擊者可繞過登入檢查存取該元件；來源未說明該元件的具體功能與後續後果，並稱廠商接獲通報後未回應。利用程式已公開，尚無修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156301",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-1392",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/saifyxpro/HeadlessX/blob/v2.1.2/infra/docker/.env.example#L16-L29",
+    "https://github.com/saifyxpro/HeadlessX/blob/v2.1.2/infra/docker/docker-compose.yml#L2-L26",
+    "https://github.com/saifyxpro/HeadlessX/commit/cb8155d6aba8b677132b0049dc5142afb95bbf76"
+   ],
+   "ai_summary": "HeadlessX 2.2.0 以前預設憑證漏洞：其 Docker Compose 部署把 PostgreSQL 與 Redis 開在所有網路介面上，PostgreSQL 使用預設帳密、Redis 無密碼，未登入的網路攻擊者可直接連入，讀取或竄改 API 金鑰、工作結果與工作佇列狀態。",
+   "ai_action": "升級 HeadlessX 至 2.2.0 以上。",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156316",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-269",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156316",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/codebuild/CodeBuildJsonHandler.java#L264-L265",
+    "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/codebuild/CodeBuildRunner.java#L249-L271",
+    "https://github.com/floci-io/floci/commit/33ecf85ec4cc06cd023856b9864d94d74db67e20"
+   ],
+   "ai_summary": "Floci 1.5.10 至 2.7.0 以前權限管理不當漏洞：其 CodeBuild 模擬功能允許未登入攻擊者設定 privilegedMode／privilegedModeOverride，以特權容器執行建置、掛載主機裝置並以 root 執行命令，進而接管 Docker 主機。",
+   "ai_action": "升級 Floci 至 2.7.0 以上。",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156317",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-21",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-73",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/floci-io/floci/blob/2.0.0/src/main/java/io/github/hectorvent/floci/services/lambda/launcher/ContainerLauncher.java#L311",
+    "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/lambda/LambdaService.java#L4156-L4195",
+    "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/lambda/launcher/ContainerLauncher.java#L340-L341"
+   ],
+   "ai_summary": "Floci 1.5.8 至 2.7.0 以前檔案路徑控制不當漏洞：Lambda hot-reload 功能允許未登入攻擊者在建立或更新函式時指定主機絕對路徑並掛載進容器，讀取 Docker 主機檔案（2.2.0 以前還可寫入），進而取得主機敏感資料。",
+   "ai_action": "升級 Floci 至 2.7.0 以上。",
+   "ai_generated_at": "2026-12-21 21:01:24 UTC+08:00"
   },
   {
    "id": "CVE-2026-128891",
@@ -1444,29 +1628,6 @@
     "https://vuldb.com/submit/1122987"
    ],
    "ai_summary": "Tenda W18E 16.01.0.23(5258) 命令注入：遠端攻擊者操弄 logoUrl 參數即可執行作業系統命令；公開 exploit 已釋出。",
-   "ai_action": "",
-   "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-151623",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-15",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.3（CVSS v4.0，CRITICAL）",
-   "cvss_score": 9.3,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-287, CWE-306",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://github.com/limou89/vul/blob/main/Linksys_E2500_tmUnblock.cgi_Authentication_Bypass.md",
-    "https://vuldb.com/cve/CVE-2026-151623",
-    "https://vuldb.com/submit/1126346"
-   ],
-   "ai_summary": "Linksys E2500 2.0.00.001 身分驗證缺失：遠端攻擊者操弄 http_passwd 參數可繞過 httpd 的登入檢查；公開 exploit 已公開。",
    "ai_action": "",
    "ai_generated_at": "2026-12-17 21:00:22 UTC+08:00"
   }
