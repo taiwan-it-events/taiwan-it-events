@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 08:27:46 UTC+08:00",
+  "generated_at": "2026-12-21 08:29:16 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 10 筆，移除 5 筆（過期/無法核實）"
+      "detail": "收錄 11 筆，移除 5 筆（過期/無法核實）"
     }
   ],
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "name": "開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）",
@@ -131,6 +131,18 @@
       "link": "https://msft.it/6044xzMqM",
       "source_url": "https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant",
       "source_name": "Microsoft 官方新聞"
+    },
+    {
+      "name": "迎戰個資行政調查：調查流程解析與常見缺失實務（TPIPAS 2027 年個資隱私講座第一梯次）",
+      "theme": "個資行政調查流程解析與常見缺失實務，講師張維正研究員；認列 TPIPAS PIMS 維護點數 3 點",
+      "date": "2027-01-20（時間未載明；2026-12-21 開放報名）",
+      "date_iso": "2027-01-20",
+      "location": "線上：Microsoft Teams 線上會議（資策會科法所）",
+      "category": "資訊安全／個資治理",
+      "fee": "NT$3,300（含稅；TPIPAS PIMS 證照優惠 NT$1,800／NT$1,200）",
+      "link": "http://www.tpipas.org.tw/course_list.aspx?no=118",
+      "source_url": "https://www.tpipas.org.tw/resource_download.aspx?tag=D&tno=2489",
+      "source_name": "TPIPAS 2027 年個資隱私講座簡章（資策會科法所）"
     }
   ],
   "dropped": [

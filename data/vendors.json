@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 08:27:07 UTC+08:00",
+  "generated_at": "2026-12-21 08:28:19 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -30,8 +30,8 @@
     {
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
-      "status": "ok",
-      "detail": "近 14 天 5 筆"
+      "status": "failed",
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gcp-incidents",
@@ -88,18 +88,8 @@
       "detail": "近 14 天 7 筆"
     }
   ],
-  "count": 73,
+  "count": 68,
   "items": [
-    {
-      "date": "未提供",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 說明在 Google Distributed Cloud 的隔離環境中，用 Antigravity 以接近雲端的速度開發程式。",
-      "ai_action": ""
-    },
     {
       "date": "未提供",
       "product": "Google Cloud (GCP)",
@@ -111,23 +101,23 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-20",
+      "date": "未提供",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google 說明在 Google Distributed Cloud 的隔離環境中，用 Antigravity 以接近雲端的速度開發程式。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-21",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
       "source_url": "https://status.cloud.microsoft/",
       "source_name": "Microsoft 365 服務健康狀態 RSS",
       "ai_summary": "微軟 365 服務健康狀態新增一筆與系統管理中心有關的公告，標題未載明影響範圍與狀態。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Strengthening security through modernization",
-      "source_url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明透過現代化來強化資安，標題未載明具體產品或功能變更。",
       "ai_action": ""
     },
     {
@@ -164,6 +154,16 @@
       "date": "2026-12-19",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
+      "title": "What’s new with Google Cloud",
+      "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 最新消息彙整，標題未載明個別更新內容。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
       "title": "88+ top gen AI how-to guides for enterprise",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "source_name": "Google Cloud Blog（官方）",
@@ -174,10 +174,10 @@
       "date": "2026-12-19",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "What’s new with Google Cloud",
-      "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "The year in Google Cloud - 2026",
+      "source_url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google Cloud 最新消息彙整，標題未載明個別更新內容。",
+      "ai_summary": "Google 回顧 2026 年 Google Cloud 的發展，標題未載明個別更新內容。",
       "ai_action": ""
     },
     {
@@ -198,16 +198,6 @@
       "source_url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
       "source_name": "Google Cloud Blog（官方）",
       "ai_summary": "Looker 把受治理的業務指標帶進 ChatGPT Work 的資料代理，讓查詢結果依既定指標定義計算。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "The year in Google Cloud - 2026",
-      "source_url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 回顧 2026 年 Google Cloud 的發展，標題未載明個別更新內容。",
       "ai_action": ""
     },
     {
@@ -294,6 +284,16 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
       "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
@@ -311,16 +311,6 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
-      "ai_action": ""
-    },
-    {
       "date": "2026-12-18",
       "product": "SAP",
       "category": "產品更新",
@@ -328,16 +318,6 @@
       "source_url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
       "source_name": "SAP News（官方新聞）",
       "ai_summary": "SAP 說明 AI 驅動的銷售績效管理未來方向，標題未載明具體產品或功能變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      "source_url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明與 NVIDIA 如何設計可大規模擴充的 AI 資料中心，重點在運算規模擴張時的工程作法。",
       "ai_action": ""
     },
     {
@@ -428,16 +408,6 @@
       "source_url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
       "source_name": "SAP News（官方新聞）",
       "ai_summary": "SAP 擴大 Success Plan 的 AI 產品組合，方向從導入 AI 走向自主化營運。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-17",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
-      "source_url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明與 Intel 如何在各層建立可驗證的主權與信任機制。",
       "ai_action": ""
     },
     {
@@ -542,16 +512,6 @@
     },
     {
       "date": "2026-12-15",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "The path from AI spend to AI value runs through your infrastructure",
-      "source_url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟指出，AI 支出要轉化為實際價值，關鍵在底層基礎架構。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-15",
       "product": "Palo Alto Networks",
       "category": "產品更新",
       "title": "Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise",
@@ -594,20 +554,20 @@
       "date": "2026-12-14",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
+      "ai_summary": "PAN-OS 已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0343）。",
       "ai_action": ""
     },
     {
       "date": "2026-12-14",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "PAN-OS 已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0343）。",
+      "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
       "ai_action": ""
     },
     {
@@ -642,16 +602,6 @@
     },
     {
       "date": "2026-12-10",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-      "source_url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明 Azure Storage 針對 AI、雲端原生與關鍵任務應用的新進展。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
       "product": "Fortinet FortiGate",
       "category": "安全公告",
       "title": "Out-of-bound write",
@@ -664,30 +614,30 @@
       "date": "2026-12-10",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0333",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira Secrets Manager 在 Windows 上有中間人程式碼執行漏洞，嚴重程度中級（CVE-2026-0333）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0335）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
       "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0334",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 在 PKI 實作上有授權不當漏洞，嚴重程度中級（CVE-2026-0334）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 部署紀錄可能洩漏敏感資訊，嚴重程度中級（CVE-2026-0336）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira Secrets Manager 在 Windows 上有中間人程式碼執行漏洞，嚴重程度中級（CVE-2026-0333）。",
       "ai_action": ""
     },
     {
