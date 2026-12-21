@@ -164,6 +164,17 @@
       "source_name": "Microsoft 官方新聞",
       "source_url": "https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant",
       "theme": "AI 規模化應用與企業轉型，慶祝 Azure Taiwan North 區域正式啟用"
+    },
+    {
+      "category": "資訊安全／個資治理",
+      "date": "2027-01-20（時間未載明；2026-12-21 開放報名）",
+      "fee": "NT$3,300（含稅；TPIPAS PIMS 證照優惠 NT$1,800／NT$1,200）",
+      "link": "http://www.tpipas.org.tw/course_list.aspx?no=118",
+      "location": "線上：Microsoft Teams 線上會議（資策會科法所）",
+      "name": "迎戰個資行政調查：調查流程解析與常見缺失實務（TPIPAS 2027 年個資隱私講座第一梯次）",
+      "source_name": "TPIPAS 2027 年個資隱私講座簡章（資策會科法所）",
+      "source_url": "https://www.tpipas.org.tw/resource_download.aspx?tag=D&tno=2489",
+      "theme": "個資行政調查流程解析與常見缺失實務，講師張維正研究員；認列 TPIPAS PIMS 維護點數 3 點"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
