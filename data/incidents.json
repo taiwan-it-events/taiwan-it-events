@@ -1,1 +1,42 @@
-{"generated_at": "2026-12-19 14:51:30 UTC+08:00", "items": [{"id": "MO1594722", "product": "Microsoft 365", "source_url": "https://status.cloud.microsoft/", "started_at": "2026-12-17", "status": "進行中", "summary_zh": "管理員目前無法變更 Microsoft 365 Apps 的更新通道，這是 MO1588495 修復的副作用。需要調整更新通道的組織暫時無法變更，待微軟後續處理。", "taiwan_impact": true, "taiwan_note": "全球事件，台灣管理員受影響", "title_zh": "無法變更 Microsoft 365 Apps 更新通道", "updated_at": "2026-12-17"}, {"id": "MO1588495", "product": "Microsoft 365", "source_url": "https://status.cloud.microsoft/", "started_at": "2026-12-12 03:07", "status": "進行中", "summary_zh": "Windows 版 Microsoft 365 Apps（含 Outlook）重新啟動後要求重新登入，起因是服務端更新缺陷。微軟 2026-12-19 08:29（Asia/Taipei）更新：追加的針對性修正已完成內部驗證，正在擴大部署給仍受影響的使用者，預計下次官方更新（2026-12-22 10:00，Asia/Taipei）前公布部署完成時間；事件尚未結案。", "taiwan_impact": true, "taiwan_note": "全球事件，台灣使用者受影響", "title_zh": "Windows 版 Microsoft 365 Apps 重開後要求重新登入", "updated_at": "2026-12-19"}, {"id": "YG6T-SK8", "product": "Azure", "source_url": "https://azure.status.microsoft/status/history/?trackingId=YG6T-SK8", "started_at": "2026-12-14 01:20", "status": "已恢復", "summary_zh": "Azure Storage 多區域故障，台灣北部 2026-12-14 01:20–12:30 受影響，當日 19:55 全數恢復，資料持久性未受威脅。初步 PIR 已發布：Host Agent 潛在軟體缺陷被微軟內部授權資安掃描觸發，無惡意活動證據；永久修復預計 2027 年 4 月。", "taiwan_impact": true, "taiwan_note": "台灣北部 2026-12-14 01:20–12:30 受影響", "title_zh": "Azure Storage 多區域故障（台灣北部受影響）", "updated_at": "2026-12-17"}], "timezone": "Asia/Taipei"}
+{
+  "generated_at": "2026-12-22 10:51:30 UTC+08:00",
+  "items": [
+    {
+      "id": "MO1594722",
+      "product": "Microsoft 365",
+      "source_url": "https://status.cloud.microsoft/",
+      "started_at": "2026-12-17",
+      "status": "進行中",
+      "summary_zh": "管理員目前無法變更 Microsoft 365 Apps 的更新通道，這是 MO1588495 修復的副作用。需要調整更新通道的組織暫時無法變更，待微軟後續處理。",
+      "taiwan_impact": true,
+      "taiwan_note": "全球事件，台灣管理員受影響",
+      "title_zh": "無法變更 Microsoft 365 Apps 更新通道",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "MO1588495",
+      "product": "Microsoft 365",
+      "source_url": "https://support.microsoft.com/en-us/support/known-issues/users-may-be-prompted-to-sign-in-each-time-microsoft-office-apps-are-restarted",
+      "started_at": "2026-12-12 03:07",
+      "status": "進行中",
+      "summary_zh": "Windows 版 Microsoft 365 Apps（含 Outlook）重新啟動後要求重新登入，起因是 Office 更新缺陷。微軟官方說明（2026-12-18 更新）：新版修正已驗證並推出，會清掉造成持續跳出登入提示的暫存檔，取代先前只有部分效果的版本；仍在舊版 build 的裝置可能繼續跳提示，須更新到新版（2611 版 16.0.20625.20254、2610 版 16.0.20527.20296 需手動更新、2609 版 16.0.20430.20348 需手動更新、2608 版 16.0.20326.20498、Office 2024 大量授權版 16.0.17932.21236）。事件尚未結案，更新後重開可能再要求登入一次，屬正常恢復步驟。",
+      "taiwan_impact": true,
+      "taiwan_note": "全球事件，台灣使用者受影響",
+      "title_zh": "Windows 版 Microsoft 365 Apps 重開後要求重新登入",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "YG6T-SK8",
+      "product": "Azure",
+      "source_url": "https://azure.status.microsoft/status/history/?trackingId=YG6T-SK8",
+      "started_at": "2026-12-14 01:20",
+      "status": "已恢復",
+      "summary_zh": "Azure Storage 多區域故障，台灣北部 2026-12-14 01:20–12:30 受影響，當日 19:55 全數恢復，資料持久性未受威脅。初步 PIR 已發布：Host Agent 潛在軟體缺陷被微軟內部授權資安掃描觸發，無惡意活動證據；永久修復預計 2027 年 4 月。",
+      "taiwan_impact": true,
+      "taiwan_note": "台灣北部 2026-12-14 01:20–12:30 受影響",
+      "title_zh": "Azure Storage 多區域故障（台灣北部受影響）",
+      "updated_at": "2026-12-17"
+    }
+  ],
+  "timezone": "Asia/Taipei"
+}
