@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 07:57:59 UTC+08:00",
+ "generated_at": "2026-12-22 12:01:18 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,10 +13,10 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，40 筆"
+   "detail": "近 7 天 CVSS≥9.0，48 筆"
   }
  ],
- "count": 68,
+ "count": 76,
  "items": [
   {
    "id": "CVE-2026-155815",
@@ -109,6 +109,188 @@
    "ai_summary": "Khoj 1.42.0 至 2.0.0 以前不安全預設設定漏洞：computer 服務的 VNC 連接埠 5900 開在所有網路介面上且使用寫死的密碼，未登入的遠端攻擊者可登入 VNC 桌面，再用免密碼 sudo 取得 root 權限執行程式碼，並觸及其他 Khoj 服務。",
    "ai_action": "升級 Khoj 至 2.0.0 以上。",
    "ai_generated_at": "2026-12-22 07:57:59 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156587",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-259, CWE-798",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156587",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip121w/01-hardcoded-maker-account",
+    "https://vuldb.com/cve/CVE-2026-156587",
+    "https://vuldb.com/submit/1143723"
+   ],
+   "ai_summary": "TRENDnet TV-IP121W 韌體 1.1.1 Build 36 寫死後門帳號漏洞：出廠設定藏有製造用 maker 帳號，管理介面看不到、改不掉也刪不掉；能連上攝影機網頁埠的攻擊者可用這組寫死帳密登入製造專用端點，串連 unittest.cgi 的命令注入後以 root 執行任意作業系統命令、接管攝影機。產品已停產，來源未提供修補版。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156588",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-77, CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156588",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Zimo-666/cves/tree/main/trendnet-tew-751dr/01-upnp-gena-cgi-command-injection",
+    "https://vuldb.com/cve/CVE-2026-156588",
+    "https://vuldb.com/submit/1143731"
+   ],
+   "ai_summary": "TRENDnet TEW-751DR 韌體 1.03B03 作業系統命令注入漏洞：預設啟用的 UPnP GENA 處理程式 /gena.cgi（TCP 49152）未驗證身分、未清理 service 參數就拼進 shell 命令；同一區網的未登入攻擊者送特製 SUBSCRIBE 請求即可用分號注入命令，以 root 執行任意命令、讀改設定與竊取憑證。產品已停產，廠商不提供修補。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156589",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-119, CWE-121",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156589",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow",
+    "https://vuldb.com/cve/CVE-2026-156589",
+    "https://vuldb.com/submit/1143734"
+   ],
+   "ai_summary": "TRENDnet TV-IP751WIC 韌體 1.03.03 堆疊緩衝區溢位漏洞：LANDAP 搜尋／設定服務 lanconfig（UDP 62976）在驗證身分時解碼管理員 ID 未檢查長度，寫入固定 64 位元組緩衝區；區網未登入攻擊者送單一特製 UDP 封包即可覆寫返回位址，以 root 執行程式碼，或直接打掛該管理服務。產品已停產、無修補版。",
+   "ai_action": "在網路邊界封鎖或限制 UDP 62976 埠。",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-156590",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-77, CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Zimo-666/cves/tree/main/d-link-dir-868l/01-dhcpv6-aftr-name-command-injection",
+    "https://vuldb.com/cve/CVE-2026-156590",
+    "https://vuldb.com/submit/1143733"
+   ],
+   "ai_summary": "D-Link DIR-868L RevB 韌體 2.05B02 作業系統命令注入漏洞：DS-Lite 模式下，設備從上游 DHCPv6 伺服器取得的 AFTR 名稱未驗證就拼進以 root 執行的 shell 命令；能冒充或竄改上游 DHCPv6 回應的攻擊者（惡意／被入侵的 ISP、路徑上攻擊者或區網偽造伺服器）可注入命令，以 root 執行任意命令、完全接管路由器。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-157031",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-306",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157031",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/joeferner/redis-commander/blob/v1.0.1/packages/server/lib/app.ts#L52-L54",
+    "https://github.com/joeferner/redis-commander/blob/v1.0.1/packages/server/lib/services/auth.ts#L44-L52",
+    "https://github.com/joeferner/redis-commander/commit/4c6b2c7903207462e4c70cc3f2633c3b50cb3792"
+   ],
+   "ai_summary": "redis-commander 0.7.0 至 1.0.2 以前缺少身分驗證漏洞：只設定 SSO JWT 登入、未設靜態 HTTP Basic 帳密時，createApp() 會把身分驗證整個關掉；未登入攻擊者可直接呼叫 API v3 與舊版路由，或用空帳密／SSO 端點取得工作階段權杖，讀取、修改、刪除 Redis 鍵值並執行 Redis 命令。",
+   "ai_action": "升級 redis-commander 至 1.0.2 以上。",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-157032",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-307",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157032",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/main.js#L88-L89",
+    "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/parsefunction/AuthLoginAsMail.js#L10-L23",
+    "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/parsefunction/SendMailOTPv1.js#L22"
+   ],
+   "ai_summary": "OpenSign 3.3.1 以前登入嘗試限制不足漏洞：AuthLoginAsMail 雲端函式未限制重複嘗試次數，知道受害者 email 的未登入攻擊者可先要求寄送 OTP，再暴力猜測 4 位數驗證碼取得工作階段權杖，接管任何帳號，包括管理員帳號。",
+   "ai_action": "升級 OpenSign 至 3.3.1 以上。",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-157037",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-862",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157037",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://www.twcert.org.tw/en/cp-139-11610-6f174-2.html",
+    "https://www.twcert.org.tw/tw/cp-132-11609-8cdb1-1.html"
+   ],
+   "ai_summary": "拓荒數碼科技 Zone Wallet App v5.20.0（含）以前授權檢查缺失漏洞：未經身分鑑別的遠端攻擊者可偽造身分憑證，呼叫未對其開放的功能，變更帳號綁定資訊並接管帳號。",
+   "ai_action": "更新 Zone Wallet App 至 6.4.0（含）以後版本。",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-157039",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-22",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-1391",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157039",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://www.twcert.org.tw/en/cp-139-11610-6f174-2.html",
+    "https://www.twcert.org.tw/tw/cp-132-11609-8cdb1-1.html"
+   ],
+   "ai_summary": "拓荒數碼科技 Zone Wallet App v5.20.0（含）以前弱憑證漏洞：未經身分鑑別的遠端攻擊者可偽造使用者身分憑證，替換目標使用者的生物辨識驗證資料，取得該使用者的有效存取權杖並接管帳號。",
+   "ai_action": "更新 Zone Wallet App 至 6.4.0（含）以後版本。",
+   "ai_generated_at": "2026-12-22 12:01:18 UTC+08:00"
   },
   {
    "id": "CVE-2026-156530",
