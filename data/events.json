@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 08:29:16 UTC+08:00",
+  "generated_at": "2026-12-22 08:28:16 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 11 筆，移除 5 筆（過期/無法核實）"
+      "detail": "收錄 12 筆，移除 5 筆（過期/無法核實）"
     }
   ],
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "name": "開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）",
@@ -143,6 +143,18 @@
       "link": "http://www.tpipas.org.tw/course_list.aspx?no=118",
       "source_url": "https://www.tpipas.org.tw/resource_download.aspx?tag=D&tno=2489",
       "source_name": "TPIPAS 2027 年個資隱私講座簡章（資策會科法所）"
+    },
+    {
+      "name": "2027 企業資安趨勢論壇（CIO Taiwan／CISO 資安學院）",
+      "theme": "以《2027 CISO Insight》調查為基礎，談企業資安成熟度、AI 軟體供應鏈防禦、數位信任與治理、台灣數位韌性；對象為 CEO、CIO、CISO 等高階與資安決策主管",
+      "date": "2027-01-21 09:00–16:30（08:30 開放入場）",
+      "date_iso": "2027-01-21",
+      "location": "實體：台北寒舍艾美酒店 3 樓宴會廳（台北市信義區松仁路 38 號 3 樓）",
+      "category": "資訊安全／AI",
+      "fee": "免費（須事先報名，報名成功以出席提醒函為主）",
+      "link": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
+      "source_url": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
+      "source_name": "CIO Taiwan 活動頁"
     }
   ],
   "dropped": [

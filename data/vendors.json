@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 08:28:19 UTC+08:00",
+  "generated_at": "2026-12-22 08:27:00 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -19,7 +19,7 @@
       "id": "m365-blog",
       "name": "Microsoft 365｜Microsoft 365 Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 0 筆"
+      "detail": "近 14 天 1 筆"
     },
     {
       "id": "azure-health",
@@ -30,8 +30,8 @@
     {
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
-      "status": "failed",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "detail": "近 14 天 4 筆"
     },
     {
       "id": "gcp-incidents",
@@ -88,7 +88,7 @@
       "detail": "近 14 天 7 筆"
     }
   ],
-  "count": 68,
+  "count": 73,
   "items": [
     {
       "date": "未提供",
@@ -111,13 +111,143 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
       "source_url": "https://status.cloud.microsoft/",
       "source_name": "Microsoft 365 服務健康狀態 RSS",
       "ai_summary": "微軟 365 服務健康狀態新增一筆與系統管理中心有關的公告，標題未載明影響範圍與狀態。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "source_url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google 彙整 12 月 AI 基礎架構與編排的新進展，標題未載明具體產品變更。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "source_url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 資安長分享 2026 年學到的 3 個雲端資安經驗，屬觀點文章而非產品變更。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon VPC now supports custom rule limits for individual security groups",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon VPC 現在可為個別安全群組自訂規則數量上限，不必全部套用同一上限。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "AWS Deadline Cloud 的用量檢視與預算管理現在會納入閒置工作節點的成本，費用計算更完整。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Claude Sonnet 5.6 與 Claude Opus 5.6 已在 AWS GovCloud（美國）的 Amazon Bedrock 上架。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon Connect Customer 為代理式自助服務新增 50 種語音選項。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon Connect Customer Profiles 現在支援 Connect Customer 的全球韌性功能，客戶資料可配合跨區備援。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon Connect Customer 的代理式語音體驗新增支援 4 種地區語言設定。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "OpenAI Voyager 計畫已對 AWS 客戶開放受控預覽，標題未載明申請條件。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon Connect Customer 簡化 Cases API，讓案件功能整合更快完成。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-22",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "OpenAI 的 GPT-6.2 Cyber（Daybreak Red）已在 Amazon Bedrock 上架。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-21",
+      "product": "SAP",
+      "category": "產品更新",
+      "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+      "source_url": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
+      "source_name": "SAP News（官方新聞）",
+      "ai_summary": "SAP 回顧 2026 年客戶體驗產品走向自主化的一年，屬年度回顧而非單一功能發布。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-21",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Claude Sonnet 5.6 與 Claude Opus 5.6 已在 AWS 上架可用。",
       "ai_action": ""
     },
     {
@@ -182,116 +312,6 @@
     },
     {
       "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "Interoperability and choice in the agentic era",
-      "source_url": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 說明代理式 AI 時代的互通性與選擇，標題未載明具體產品變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-      "source_url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Looker 把受治理的業務指標帶進 ChatGPT Work 的資料代理，讓查詢結果依既定指標定義計算。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS Control Tower AFT 1.25.0 新增支援 AWS 歐洲主權雲，並加入安全控制。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon Aurora DSQL 新增三個區域同時運作的多區域叢集互連。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon Aurora DSQL 新增支援 PostgreSQL 觸發器。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon EC2 G7 執行個體已在 AWS GovCloud（美國西部）區域推出。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon EC2 G7 instances now available in additional Regions",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon EC2 G7 執行個體在更多區域推出，標題未載明區域名單。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "AWS Lambda durable functions now supports stopping executions in bulk",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS Lambda 持久函式新增一次大量停止執行中的工作。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS Clean Rooms 的 PySpark 工作節點規格上限提高到 32 vCPU。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon Connect Customer 全球韌性功能在切換區域時，會把顧客優先回撥移到相連的 AWS 區域。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
       "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
@@ -311,6 +331,16 @@
       "ai_action": ""
     },
     {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
+      "ai_action": ""
+    },
+    {
       "date": "2026-12-18",
       "product": "SAP",
       "category": "產品更新",
@@ -322,22 +352,12 @@
     },
     {
       "date": "2026-12-18",
-      "product": "AWS",
+      "product": "Microsoft Azure",
       "category": "產品更新",
-      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon RDS for Db2 新增支援主要版本升級到 Db2 12.1。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon VPC IPAM 政策新增支援 Network Load Balancers，可把負載平衡器的 IP 位址納入 IPAM 政策管理。",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "source_url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "source_name": "Azure Blog（官方）",
+      "ai_summary": "微軟說明與 NVIDIA 如何設計可大規模擴充的 AI 資料中心，重點在運算規模擴張時的工程作法。",
       "ai_action": ""
     },
     {
@@ -408,6 +428,16 @@
       "source_url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
       "source_name": "SAP News（官方新聞）",
       "ai_summary": "SAP 擴大 Success Plan 的 AI 產品組合，方向從導入 AI 走向自主化營運。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-17",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "source_url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "source_name": "Azure Blog（官方）",
+      "ai_summary": "微軟說明與 Intel 如何在各層建立可驗證的主權與信任機制。",
       "ai_action": ""
     },
     {
@@ -512,6 +542,16 @@
     },
     {
       "date": "2026-12-15",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "source_url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "source_name": "Azure Blog（官方）",
+      "ai_summary": "微軟指出，AI 支出要轉化為實際價值，關鍵在底層基礎架構。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-15",
       "product": "Palo Alto Networks",
       "category": "產品更新",
       "title": "Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise",
@@ -554,6 +594,16 @@
       "date": "2026-12-14",
       "product": "Palo Alto Networks",
       "category": "安全公告",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-14",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
       "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
@@ -561,13 +611,13 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-14",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
+      "date": "2026-12-12",
+      "product": "Microsoft 365",
+      "category": "產品更新",
+      "title": "Every business needs AI FinOps. Here’s what to look for.",
+      "source_url": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
+      "source_name": "Microsoft 365 Blog（官方）",
+      "ai_summary": "微軟人員撰文談企業為何需要 AI 成本管理（FinOps）及挑選時該看什麼，屬觀點文章。",
       "ai_action": ""
     },
     {
@@ -602,32 +652,22 @@
     },
     {
       "date": "2026-12-10",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "source_url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "source_name": "Azure Blog（官方）",
+      "ai_summary": "微軟說明 Azure Storage 針對 AI、雲端原生與關鍵任務應用的新進展。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-10",
       "product": "Fortinet FortiGate",
       "category": "安全公告",
       "title": "Out-of-bound write",
       "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
       "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
       "ai_summary": "Fortinet 公告一項越界寫入漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 在 PKI 實作上有授權不當漏洞，嚴重程度中級（CVE-2026-0334）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0336",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 部署紀錄可能洩漏敏感資訊，嚴重程度中級（CVE-2026-0336）。",
       "ai_action": ""
     },
     {
@@ -643,21 +683,31 @@
     {
       "date": "2026-12-10",
       "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0335）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 在 PKI 實作上有授權不當漏洞，嚴重程度中級（CVE-2026-0334）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-10",
+      "product": "Palo Alto Networks",
       "category": "產品更新",
       "title": "When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible",
       "source_url": "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/",
       "source_name": "Palo Alto Networks Blog（官方）",
       "ai_summary": "Palo Alto Networks 說明 Prisma Browser 用於教育場景，並已符合 E-Rate 補助資格。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
-      "source_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "Palantir 的 SAP 資料遷移加速方案已在 SAP Solution Extensions 正式推出。",
       "ai_action": ""
     },
     {
