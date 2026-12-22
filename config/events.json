@@ -175,6 +175,17 @@
       "source_name": "TPIPAS 2027 年個資隱私講座簡章（資策會科法所）",
       "source_url": "https://www.tpipas.org.tw/resource_download.aspx?tag=D&tno=2489",
       "theme": "個資行政調查流程解析與常見缺失實務，講師張維正研究員；認列 TPIPAS PIMS 維護點數 3 點"
+    },
+    {
+      "category": "資訊安全／AI",
+      "date": "2027-01-21 09:00–16:30（08:30 開放入場）",
+      "fee": "免費（須事先報名，報名成功以出席提醒函為主）",
+      "link": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
+      "location": "實體：台北寒舍艾美酒店 3 樓宴會廳（台北市信義區松仁路 38 號 3 樓）",
+      "name": "2027 企業資安趨勢論壇（CIO Taiwan／CISO 資安學院）",
+      "source_name": "CIO Taiwan 活動頁",
+      "source_url": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
+      "theme": "以《2027 CISO Insight》調查為基礎，談企業資安成熟度、AI 軟體供應鏈防禦、數位信任與治理、台灣數位韌性；對象為 CEO、CIO、CISO 等高階與資安決策主管"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
