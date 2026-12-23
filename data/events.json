@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 08:28:16 UTC+08:00",
+  "generated_at": "2026-12-23 08:28:09 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,23 +7,11 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 12 筆，移除 5 筆（過期/無法核實）"
+      "detail": "收錄 12 筆，移除 6 筆（過期/無法核實）"
     }
   ],
   "count": 12,
   "items": [
-    {
-      "name": "開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）",
-      "theme": "企業開源 AI 策略、Agentic AI、國際開源生態",
-      "date": "2026-12-22 14:00–17:00",
-      "date_iso": "2026-12-22",
-      "location": "實體：張榮發基金會國際會議中心 1006 會議室（台北市中正區中山南路 11 號）",
-      "category": "AI／數位轉型",
-      "fee": "免費",
-      "link": "https://s.moda.gov.tw/vrTDNTMDUfgB",
-      "source_url": "https://moda.gov.tw/ADI/news/events/21732",
-      "source_name": "數位發展部數位產業署"
-    },
     {
       "name": "Grok Bot Meetup Taipei",
       "theme": "AI 助理／Agent 實戰：Grok Bot 在 Gmail、Slack、Notion 等工具中依任務與排程執行工作，團隊成員與使用者分享經驗",
@@ -109,6 +97,18 @@
       "source_name": "iThome 活動訊息（恆逸）"
     },
     {
+      "name": "AI 驅動系統競爭時代：嵌入式系統 × 無人載具關鍵技術與整合應用（DIGITIMES）",
+      "theme": "嵌入式 AI、邊緣運算、智慧感測與導航定位、無線通訊與系統測試驗證，談無人載具從技術研發、系統整合到應用落地",
+      "date": "2027-01-14 09:30–16:20（09:30–10:00 報到）",
+      "date_iso": "2027-01-14",
+      "location": "實體：台北文創 6F（臺北市信義區新仁里菸廠路 88 號 6 樓）",
+      "category": "AI／嵌入式系統",
+      "fee": "免費（預先線上報名並經主辦審核，不開放現場報名；報名截止 2027-01-08）",
+      "link": "https://startup.sme.gov.tw/home/modules/calendar/detail/index.php?sId=8606",
+      "source_url": "https://startup.sme.gov.tw/home/modules/calendar/detail/index.php?sId=8606",
+      "source_name": "新創圓夢網活動頁（主辦 DIGITIMES）"
+    },
+    {
       "name": "使用 Microsoft Defender XDR 防禦網路威脅 線上研討會（恆逸）",
       "theme": "Defender XDR 偵測、分析與回應網路威脅；1/8 前報名送微軟教材",
       "date": "2027-01-15 14:00–17:00",
@@ -176,6 +176,10 @@
     },
     {
       "name": "FinTech Taipei 2026 台北金融科技展",
+      "reason": "已過期"
+    },
+    {
+      "name": "開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）",
       "reason": "已過期"
     }
   ]
