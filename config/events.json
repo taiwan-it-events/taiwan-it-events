@@ -186,6 +186,17 @@
       "source_name": "CIO Taiwan 活動頁",
       "source_url": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
       "theme": "以《2027 CISO Insight》調查為基礎，談企業資安成熟度、AI 軟體供應鏈防禦、數位信任與治理、台灣數位韌性；對象為 CEO、CIO、CISO 等高階與資安決策主管"
+    },
+    {
+      "category": "AI／嵌入式系統",
+      "date": "2027-01-14 09:30–16:20（09:30–10:00 報到）",
+      "fee": "免費（預先線上報名並經主辦審核，不開放現場報名；報名截止 2027-01-08）",
+      "link": "https://startup.sme.gov.tw/home/modules/calendar/detail/index.php?sId=8606",
+      "location": "實體：台北文創 6F（臺北市信義區新仁里菸廠路 88 號 6 樓）",
+      "name": "AI 驅動系統競爭時代：嵌入式系統 × 無人載具關鍵技術與整合應用（DIGITIMES）",
+      "source_name": "新創圓夢網活動頁（主辦 DIGITIMES）",
+      "source_url": "https://startup.sme.gov.tw/home/modules/calendar/detail/index.php?sId=8606",
+      "theme": "嵌入式 AI、邊緣運算、智慧感測與導航定位、無線通訊與系統測試驗證，談無人載具從技術研發、系統整合到應用落地"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
