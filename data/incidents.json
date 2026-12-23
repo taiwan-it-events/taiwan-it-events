@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-22 12:51:30 UTC+08:00",
+  "generated_at": "2026-12-23 12:51:30 UTC+08:00",
   "items": [
+    {
+      "id": "SP1603643",
+      "product": "Microsoft 365",
+      "source_url": "https://status.cloud.microsoft/",
+      "started_at": "2026-12-23 07:53",
+      "status": "進行中",
+      "summary_zh": "SharePoint Online 搜尋結果頁停在載入狀態、查詢未被處理，起因是近期 SharePoint 搜尋更新的缺陷。微軟已暫停部署並對受影響使用者回復該變更（2026-12-23 10:49 台北時間更新）；暫時可用 Copilot 或其他 Office 應用程式的搜尋替代。下次更新預計 2026-12-24 13:00（台北時間）前。",
+      "taiwan_impact": true,
+      "taiwan_note": "全球事件，未限定地區，台灣使用者可能受影響",
+      "title_zh": "SharePoint Online 搜尋結果頁停在載入狀態",
+      "updated_at": "2026-12-23"
+    },
     {
       "id": "MO1594722",
       "product": "Microsoft 365",
@@ -19,11 +31,11 @@
       "source_url": "https://support.microsoft.com/en-us/support/known-issues/users-may-be-prompted-to-sign-in-each-time-microsoft-office-apps-are-restarted",
       "started_at": "2026-12-12 03:07",
       "status": "進行中",
-      "summary_zh": "Windows 版 Microsoft 365 Apps（含 Outlook）重新啟動後要求重新登入，起因是 Office 更新缺陷。微軟 2026-12-22 08:43（台北時間）更新：追加修正的擴大部署進行中，微軟正密切監控遙測數據確認成效、判斷是否需要其他緩解措施，完成時間表會盡快公布，目前尚未給出。官方說明（2026-12-18 更新）的新版修正會清掉造成持續跳出登入提示的暫存檔，取代先前只有部分效果的版本；仍在舊版 build 的裝置可能繼續跳提示，須更新到新版（2611 版 16.0.20625.20254、2610 版 16.0.20527.20296 需手動更新、2609 版 16.0.20430.20348 需手動更新、2608 版 16.0.20326.20498、Office 2024 大量授權版 16.0.17932.21236）。事件尚未結案，更新後重開可能再要求登入一次，屬正常恢復步驟。",
+      "summary_zh": "Windows 版 Microsoft 365 Apps（含 Outlook）重新啟動後要求重新登入，起因是 Office 更新缺陷。微軟 2026-12-23 08:59（台北時間）更新：追加修正的擴大部署已驗證有效，訊號顯示可解決問題，微軟正監控使用者更新到新版 build 的情形；下次更新預計 2026-12-24 10:00（台北時間）前。仍在舊版 build 的裝置可能繼續跳提示，須更新到新版（2611 版 16.0.20625.20254、2610 版 16.0.20527.20296 需手動更新、2609 版 16.0.20430.20348 需手動更新、2608 版 16.0.20326.20498、Office 2024 大量授權版 16.0.17932.21236）。事件尚未結案，更新後重開可能再要求登入一次，屬正常恢復步驟。",
       "taiwan_impact": true,
       "taiwan_note": "全球事件，台灣使用者受影響",
       "title_zh": "Windows 版 Microsoft 365 Apps 重開後要求重新登入",
-      "updated_at": "2026-12-22"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "YG6T-SK8",
