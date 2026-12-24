@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 08:28:09 UTC+08:00",
+  "generated_at": "2026-12-24 08:28:31 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,23 +7,11 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 12 筆，移除 6 筆（過期/無法核實）"
+      "detail": "收錄 12 筆，移除 7 筆（過期/無法核實）"
     }
   ],
   "count": 12,
   "items": [
-    {
-      "name": "Grok Bot Meetup Taipei",
-      "theme": "AI 助理／Agent 實戰：Grok Bot 在 Gmail、Slack、Notion 等工具中依任務與排程執行工作，團隊成員與使用者分享經驗",
-      "date": "2026-12-23 18:30–21:30",
-      "date_iso": "2026-12-23",
-      "location": "實體：台北市（PicCollage 提供場地，確切地址於報名審核通過後公布）",
-      "category": "AI",
-      "fee": "免費（報名需主辦審核，名額有限）",
-      "link": "https://luma.com/grok-bot-taipei-1223",
-      "source_url": "https://luma.com/grok-bot-taipei-1223",
-      "source_name": "Luma 活動頁"
-    },
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
       "theme": "AI 基本法施行後，法律、公共政策與資訊科技跨領域合作對企業經營與技術創新的影響",
@@ -155,6 +143,18 @@
       "link": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
       "source_url": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
       "source_name": "CIO Taiwan 活動頁"
+    },
+    {
+      "name": "AI 數位轉型圈實務培力工作坊「賦能組織協作：AI 自動化工作流設計」（《哈佛商業評論》全球繁體中文版）",
+      "theme": "AI 從個人效率到組織協作：系統化流程痛點拆解、自動化 Agent 建構、多元情境模型選擇與 AI 工作流自動化實戰演練；講師吳相勳、張彥文",
+      "date": "2027-01-22 13:30–17:00（13:00 報到入場）",
+      "date_iso": "2027-01-22",
+      "location": "實體：集思北科大會議中心 3 樓艾爾法廳（臺北市大安區忠孝東路三段 1 號，億光大樓 3 樓）；席次有限、額滿即止，請自備筆記型電腦及充電設備",
+      "category": "AI／數位轉型",
+      "fee": "未提供",
+      "link": "https://forms.gle/tLNCpTnYBhjv4o4Q7",
+      "source_url": "https://ctld.nfu.edu.tw/zh_tw/news/AI%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B%E5%9C%88-116-1-22%EF%BC%88%E4%BA%94%EF%BC%89%E8%88%89%E8%BE%A6-%E5%AF%A6%E5%8B%99%E5%9F%B9%E5%8A%9B%E5%B7%A5%E4%BD%9C%E5%9D%8A-%E8%B3%A6%E8%83%BD%E7%B5%84%E7%B9%94%E5%8D%94%E4%BD%9C-AI%E8%87%AA%E5%8B%95%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E8%A8%AD%E8%A8%88-18952779",
+      "source_name": "國立虎尾科技大學教學發展中心轉知公告"
     }
   ],
   "dropped": [
@@ -180,6 +180,10 @@
     },
     {
       "name": "開源應用交流會｜AI 與開源競爭力：從在地技術走向全球生態（數位發展部數位產業署主辦）",
+      "reason": "已過期"
+    },
+    {
+      "name": "Grok Bot Meetup Taipei",
       "reason": "已過期"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 08:27:01 UTC+08:00",
+  "generated_at": "2026-12-24 08:27:06 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -31,7 +31,7 @@
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 4 筆"
+      "detail": "近 14 天 5 筆"
     },
     {
       "id": "gcp-incidents",
@@ -73,22 +73,22 @@
       "id": "fortinet-psirt",
       "name": "Fortinet FortiGate｜Fortinet PSIRT 安全公告 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 10 筆"
+      "detail": "近 14 天 2 筆"
     },
     {
       "id": "paloalto-advisories",
       "name": "Palo Alto Networks｜Palo Alto Networks 安全公告 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 10 筆"
+      "detail": "近 14 天 9 筆"
     },
     {
       "id": "paloalto-blog",
       "name": "Palo Alto Networks｜Palo Alto Networks Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 5 筆"
+      "detail": "近 14 天 3 筆"
     }
   ],
-  "count": 71,
+  "count": 61,
   "items": [
     {
       "date": "未提供",
@@ -111,13 +111,103 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
       "source_url": "https://status.cloud.microsoft/",
       "source_name": "Microsoft 365 服務健康狀態 RSS",
       "ai_summary": "微軟 365 服務健康狀態新增一筆與系統管理中心有關的公告，標題未載明影響範圍與狀態。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-24",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon ECS Service Connect 現在支援 FIPS 模式，服務之間互相通訊時可用符合 FIPS 規範的加密方式。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-24",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "AWS 新版使用體驗再擴到另外四個 AWS 區域，更多地區的用戶會看到新版介面。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-24",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon Aurora 現在支援 PostgreSQL 18.7、17.12、16.16、15.20 與 14.25 等新版本，使用 Aurora PostgreSQL 的資料庫可升級到對應版本。",
+      "ai_action": "使用 Aurora PostgreSQL 者，可安排升級到對應的新次要版本。"
+    },
+    {
+      "date": "2026-12-24",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon EC2 M9g 執行個體擴大到更多區域上架，更多地區可直接開這種規格的虛擬主機。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-24",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon EC2 C9g 執行個體擴大到更多區域上架，更多地區可直接開這種規格的虛擬主機。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-24",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Claude Fable 5.2 與 Mythos 5.2 現在可在 Amazon Bedrock 使用，並支援歐盟跨區域推論。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-23",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "AWS Systems Manager Quick Setup 再擴到另外 15 個 AWS 區域，更多地區可用快速設定功能批次套用管理設定。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-23",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "AWS Account Management 現在支援自行重新開啟帳戶，帳戶關閉後可自己操作重開，不必等客服處理。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-23",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon S3 Tables 現在可在另外 9 個 AWS 區域，直接把資料列寫入 Apache Iceberg 資料表。",
       "ai_action": ""
     },
     {
@@ -132,23 +222,23 @@
     },
     {
       "date": "2026-12-23",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon S3 Files 已在 AWS 歐洲主權雲上架，歐洲主權雲用戶現在也能使用這項檔案服務。",
-      "ai_action": ""
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
       "date": "2026-12-23",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon RDS for PostgreSQL 延長支援推出新的次要版本：13.23、12.22 與 11.22，仍在舊版延長支援的資料庫可更新到這些版本。",
-      "ai_action": "使用 RDS for PostgreSQL 11／12／13 延長支援者，安排更新到對應的新次要版本。"
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
       "date": "2026-12-22",
@@ -182,76 +272,6 @@
     },
     {
       "date": "2026-12-22",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon RDS Custom 現在支援 Microsoft SQL Server 最新的累積更新與 GDR 更新，SQL Server 資料庫可跟上微軟的修補版本。",
-      "ai_action": "使用 RDS Custom for SQL Server 者，可安排套用最新累積更新與 GDR 更新。"
-    },
-    {
-      "date": "2026-12-22",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "AWS Organizations now protects primary email with multi-party approval",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS Organizations 現在可用多人核准保護主要電子郵件，變更重要信箱前需多人同意，降低單一帳號被盜就改掉聯絡信箱的風險。",
-      "ai_action": "在 AWS Organizations 啟用主要電子郵件的多人核准保護。"
-    },
-    {
-      "date": "2026-12-22",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon VPC now supports custom rule limits for individual security groups",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon VPC 現在可為個別安全群組自訂規則數量上限，不必全部套用同一上限。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-22",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS Deadline Cloud 的用量檢視與預算管理現在會納入閒置工作節點的成本，費用計算更完整。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-22",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Claude Sonnet 5.6 與 Claude Opus 5.6 已在 AWS GovCloud（美國）的 Amazon Bedrock 上架。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-22",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon Connect Customer 為代理式自助服務新增 50 種語音選項。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-22",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon Connect Customer Profiles 現在支援 Connect Customer 的全球韌性功能，客戶資料可配合跨區備援。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-22",
       "product": "VMware（Broadcom）",
       "category": "產品更新",
       "title": "VMware Cloud Foundation における耐量子（ポスト量子）への備え",
@@ -268,6 +288,26 @@
       "source_url": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
       "source_name": "SAP News（官方新聞）",
       "ai_summary": "SAP 回顧 2026 年客戶體驗產品走向自主化的一年，屬年度回顧而非單一功能發布。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-21",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "source_url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "source_name": "Azure Blog（官方）",
+      "ai_summary": "微軟宣布 GPT-Ada 加入 Microsoft Foundry，與 6.3 Astra 並列，定位為處理高難度問題的前沿模型。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Microsoft Azure",
+      "category": "產品更新",
+      "title": "Strengthening security through modernization",
+      "source_url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "source_name": "Azure Blog（官方）",
+      "ai_summary": "微軟說明透過現代化來強化資安，標題未載明具體產品或功能變更。",
       "ai_action": ""
     },
     {
@@ -344,6 +384,16 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
       "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
@@ -354,10 +404,10 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+      "source_url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
+      "ai_summary": "Palo Alto Networks 發布資訊公告，評估開源軟體 CVE 對 PAN-OS 的影響（PAN-SA-2026-0006）。",
       "ai_action": ""
     },
     {
@@ -429,16 +479,6 @@
       "source_name": "VMware Blog（官方）",
       "ai_summary": "VMware HyperArmor 推出新的實作實驗室，可實際動手操作體驗。",
       "ai_action": "可直接使用新實驗室實作 HyperArmor，驗證其防護作法。"
-    },
-    {
-      "date": "2026-12-18",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
-      "source_url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 發布資訊公告，評估開源軟體 CVE 對 PAN-OS 的影響（PAN-SA-2026-0006）。",
-      "ai_action": ""
     },
     {
       "date": "2026-12-17",
@@ -604,20 +644,20 @@
       "date": "2026-12-14",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
+      "ai_summary": "PAN-OS 已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0343）。",
       "ai_action": ""
     },
     {
       "date": "2026-12-14",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "PAN-OS 已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0343）。",
+      "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
       "ai_action": ""
     },
     {
@@ -652,152 +692,12 @@
     },
     {
       "date": "2026-12-10",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-      "source_url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明 Azure Storage 針對 AI、雲端原生與關鍵任務應用的新進展。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
       "product": "Fortinet FortiGate",
       "category": "安全公告",
       "title": "Out-of-bound write",
       "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
       "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
       "ai_summary": "Fortinet 公告一項越界寫入漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "source_url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 發布 Chromium 2026 年 12 月每月漏洞更新，嚴重程度高（PAN-SA-2026-0016）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0333",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira Secrets Manager 在 Windows 上有中間人程式碼執行漏洞，嚴重程度中級（CVE-2026-0333）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0336",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 部署紀錄可能洩漏敏感資訊，嚴重程度中級（CVE-2026-0336）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-10",
-      "product": "Palo Alto Networks",
-      "category": "產品更新",
-      "title": "When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible",
-      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/",
-      "source_name": "Palo Alto Networks Blog（官方）",
-      "ai_summary": "Palo Alto Networks 說明 Prisma Browser 用於教育場景，並已符合 E-Rate 補助資格。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Path confusion vulnerability in GUI",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告圖形介面的路徑混淆漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告 httpd 共用資源同步不當的並行執行漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Incorrect comparison in clusterd",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告 clusterd 比較邏輯錯誤漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Missing release of memory after effective lifetime in iked",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告 iked 記憶體釋放後仍被使用的漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Authentication bypass in administrative interface",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告管理介面驗證繞過漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Denial of service in the SSLVPN",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告 SSLVPN 阻斷服務漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Improper authentication in OFTP",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告 OFTP 驗證不當漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "Improper input validation in Windows Agent Templates",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告 Windows Agent 範本輸入驗證不當漏洞，標題未載明受影響產品與版本。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-09",
-      "product": "Palo Alto Networks",
-      "category": "產品更新",
-      "title": "UK NCAP: A New Era of Collective Defence",
-      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/",
-      "source_name": "Palo Alto Networks Blog（官方）",
-      "ai_summary": "Palo Alto Networks 說明英國 NCAP 集體防禦計畫。",
       "ai_action": ""
     }
   ],
