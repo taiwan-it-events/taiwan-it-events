@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 07:58:14 UTC+08:00",
+ "generated_at": "2026-12-24 12:00:07 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,11 +13,34 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，39 筆"
+   "detail": "近 7 天 CVSS≥9.0，45 筆"
   }
  ],
- "count": 67,
+ "count": 73,
  "items": [
+  {
+   "id": "CVE-2026-159152",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-24",
+   "published_label": "CVE 公開日期",
+   "cvss": "10.0（CVSS v4.0，CRITICAL）",
+   "cvss_score": 10.0,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-306",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://cwasecurity.com/research/facilemanager-ghsa-5v84-fh5m-7446/",
+    "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L126-L128",
+    "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L24-L42"
+   ],
+   "ai_summary": "facileManager 6.0.10 及更早版（管理 DNS、DHCP、防火牆等伺服器的網頁主控台）未登入即可下載 SSH 私鑰：攻擊者不用帳號、只要能連到主控台，就能拿到主控台用來管理伺服器的 SSH 私鑰，登入所有以 SSH 方式受管理的伺服器並取得 root 最高權限，進而竄改 DNS、網路位址與防火牆規則。",
+   "ai_action": "升級 facileManager 至 6.0.11；若主控台曾可被不可信使用者連到，升級後重新產生 SSH 金鑰對、移除各受管理伺服器上舊的公鑰，並檢查這些伺服器有無異常登入。",
+   "ai_generated_at": "2026-12-24 12:00:07 UTC+08:00"
+  },
   {
    "id": "CVE-2026-125351",
    "kind": "CVE（NVD）",
@@ -197,6 +220,121 @@
    "ai_summary": "NocoBase @nocobase/plugin-block-template 1.7.0 至 2.2.59 以前權限提升漏洞：一般登入使用者（開放註冊預設的 member 角色即可）呼叫 blockTemplates:link 時，系統未過濾傳入值就寫入資料庫，攻擊者可藉巢狀關聯建立有權限的角色、把自己帳號指派為內建 admin，取得管理員權限。",
    "ai_action": "升級 @nocobase/plugin-block-template 至 2.2.59（含）以上。",
    "ai_generated_at": "2026-12-24 07:58:14 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-159138",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-24",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-89",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/kirschbaum-development/eloquent-power-joins/blob/4.3.7/src/Mixins/JoinRelationship.php#L405-L427",
+    "https://github.com/kirschbaum-development/eloquent-power-joins/commit/b5dd5b77d5f582f8ff2cfa73967a1dd4a25adb8e",
+    "https://github.com/kirschbaum-development/eloquent-power-joins/issues/283"
+   ],
+   "ai_summary": "Kirschbaum-development eloquent-power-joins 4.4.0 之前版 SQL 注入漏洞：若應用程式把使用者可控的排序彙總值傳給 orderByPowerJoins()，攻擊者可注入 SQL，讀取該資料庫連線能存取的任何資料表資料。",
+   "ai_action": "升級 eloquent-power-joins 至 4.4.0 或更新版；升級前不要把不可信的彙總或排序值傳給 orderByPowerJoins()。",
+   "ai_generated_at": "2026-12-24 12:00:07 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-159153",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-24",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-22",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://cwasecurity.com/research/platypush-ghsa-8722-g7jc-8v8r/",
+    "https://github.com/blacklight/platypush/blob/v1.4.1/platypush/backend/http/app/routes/resources.py#L29-L66",
+    "https://github.com/blacklight/platypush/commit/6909191220f949e8965d0577ecfc37ceb9e6ba9c"
+   ],
+   "ai_summary": "Platypush 1.4.1 及更早版（自架居家自動化平台）共享資料夾路徑穿越漏洞：有設定 resource_dirs 時，未登入的攻擊者可跳出共享資料夾、讀取伺服器上任何檔案（含設定檔與資料庫），再利用資料庫中明文保存的登入 session 冒用屋主身分，在主機上執行系統命令。",
+   "ai_action": "升級 Platypush 至 1.4.2 或更新版；無法立即升級時移除 backend.http 的 resource_dirs 設定；升級後更換 config.yaml 內的憑證並登出所有網頁 session。",
+   "ai_generated_at": "2026-12-24 12:00:07 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-159159",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-24",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-436",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/pb33f/libopenapi-validator/blob/v0.16.2/radix/tree.go#L137-L159",
+    "https://github.com/pb33f/libopenapi-validator/commit/70dff799906e8a22774d756e0974e2a67b15a419",
+    "https://github.com/pb33f/libopenapi-validator/releases/tag/v0.16.3"
+   ],
+   "ai_summary": "pb33f libopenapi-validator 0.16.3 之前版身分驗證繞過漏洞：路徑比對未先解碼百分比編碼，未登入攻擊者送出編碼過的路徑，可讓驗證器誤判為公開操作、略過登入檢查，實際請求卻被路由到需要驗證的處理程式，存取受保護的 API。",
+   "ai_action": "升級 libopenapi-validator 至 0.16.3 或更新版。",
+   "ai_generated_at": "2026-12-24 12:00:07 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-159160",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-24",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-436",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/pb33f/libopenapi-validator/blob/v0.16.2/paths/paths.go#L228-L235",
+    "https://github.com/pb33f/libopenapi-validator/blob/v0.16.2/router/server.go#L207-L224",
+    "https://github.com/pb33f/libopenapi-validator/commit/70dff799906e8a22774d756e0974e2a67b15a419"
+   ],
+   "ai_summary": "pb33f libopenapi-validator 0.16.3 之前版身分驗證繞過漏洞：去除伺服器基礎路徑時未檢查路徑段邊界，未登入攻擊者送出如 /apistatus 的請求，可讓驗證器誤判為公開操作、略過登入檢查，實際請求卻被路由到需要驗證的處理程式，存取受保護的 API。",
+   "ai_action": "升級 libopenapi-validator 至 0.16.3 或更新版。",
+   "ai_generated_at": "2026-12-24 12:00:07 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-159174",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-24",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-22",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Tanq16/local-content-share/blob/v37/main.go#L593-L660",
+    "https://github.com/Tanq16/local-content-share/blob/v37/main.go#L711-L794",
+    "https://github.com/Tanq16/local-content-share/pull/57"
+   ],
+   "ai_summary": "Tanq16 local-content-share 37 版及更早版路徑穿越漏洞：/raw/、/download/、/delete/、/edit/、/rename/ 等處理程式未擋下編碼的 ../ 序列，未登入的遠端攻擊者可跳出 data/ 資料夾，讀取、覆寫、刪除或更名伺服器能存取的檔案。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-24 12:00:07 UTC+08:00"
   },
   {
    "id": "CVE-2026-13261",
