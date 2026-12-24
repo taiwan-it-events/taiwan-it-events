@@ -197,6 +197,17 @@
       "source_name": "新創圓夢網活動頁（主辦 DIGITIMES）",
       "source_url": "https://startup.sme.gov.tw/home/modules/calendar/detail/index.php?sId=8606",
       "theme": "嵌入式 AI、邊緣運算、智慧感測與導航定位、無線通訊與系統測試驗證，談無人載具從技術研發、系統整合到應用落地"
+    },
+    {
+      "category": "AI／數位轉型",
+      "date": "2027-01-22 13:30–17:00（13:00 報到入場）",
+      "fee": null,
+      "link": "https://forms.gle/tLNCpTnYBhjv4o4Q7",
+      "location": "實體：集思北科大會議中心 3 樓艾爾法廳（臺北市大安區忠孝東路三段 1 號，億光大樓 3 樓）；席次有限、額滿即止，請自備筆記型電腦及充電設備",
+      "name": "AI 數位轉型圈實務培力工作坊「賦能組織協作：AI 自動化工作流設計」（《哈佛商業評論》全球繁體中文版）",
+      "source_name": "國立虎尾科技大學教學發展中心轉知公告",
+      "source_url": "https://ctld.nfu.edu.tw/zh_tw/news/AI%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B%E5%9C%88-116-1-22%EF%BC%88%E4%BA%94%EF%BC%89%E8%88%89%E8%BE%A6-%E5%AF%A6%E5%8B%99%E5%9F%B9%E5%8A%9B%E5%B7%A5%E4%BD%9C%E5%9D%8A-%E8%B3%A6%E8%83%BD%E7%B5%84%E7%B9%94%E5%8D%94%E4%BD%9C-AI%E8%87%AA%E5%8B%95%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E8%A8%AD%E8%A8%88-18952779",
+      "theme": "AI 從個人效率到組織協作：系統化流程痛點拆解、自動化 Agent 建構、多元情境模型選擇與 AI 工作流自動化實戰演練；講師吳相勳、張彥文"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
