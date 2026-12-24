@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 12:00:07 UTC+08:00",
+ "generated_at": "2026-12-24 20:59:32 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,10 +13,10 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，45 筆"
+   "detail": "近 7 天 CVSS≥9.0，42 筆"
   }
  ],
- "count": 73,
+ "count": 70,
  "items": [
   {
    "id": "CVE-2026-159152",
@@ -40,48 +40,6 @@
    "ai_summary": "facileManager 6.0.10 及更早版（管理 DNS、DHCP、防火牆等伺服器的網頁主控台）未登入即可下載 SSH 私鑰：攻擊者不用帳號、只要能連到主控台，就能拿到主控台用來管理伺服器的 SSH 私鑰，登入所有以 SSH 方式受管理的伺服器並取得 root 最高權限，進而竄改 DNS、網路位址與防火牆規則。",
    "ai_action": "升級 facileManager 至 6.0.11；若主控台曾可被不可信使用者連到，升級後重新產生 SSH 金鑰對、移除各受管理伺服器上舊的公鑰，並檢查這些伺服器有無異常登入。",
    "ai_generated_at": "2026-12-24 12:00:07 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-125351",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-24",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.8（CVSS v3.1，CRITICAL）",
-   "cvss_score": 9.8,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-1336",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://www.ibm.com/support/pages/node/7301976"
-   ],
-   "ai_summary": "IBM Verify Identity Access 11.0 至 11.0.3.2 Interim Fix 001、IBM Security Verify Access 10.0 至 10.0.9.4 Interim Fix 001 範本引擎注入漏洞：未登入的遠端攻擊者可藉此執行任意系統命令，接管身分驗證設備。",
-   "ai_action": "",
-   "ai_generated_at": "2026-12-24 07:58:14 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-17205",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-24",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.8（CVSS v3.1，CRITICAL）",
-   "cvss_score": 9.8,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-287",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://www.ibm.com/support/pages/node/7301977"
-   ],
-   "ai_summary": "IBM Security Verify Access 10.0 至 10.0.9.4 Interim Fix 001、IBM Verify Identity Access 11.0 至 11.0.3.2 Interim Fix 001 設備身分驗證繞過漏洞：身分驗證與憑證檢查不當，遠端攻擊者可繞過登入驗證。",
-   "ai_action": "",
-   "ai_generated_at": "2026-12-24 07:58:14 UTC+08:00"
   },
   {
    "id": "CVE-2026-158537",
@@ -375,27 +333,6 @@
     "https://www.ibm.com/support/pages/node/7301955"
    ],
    "ai_summary": "IBM Cloud Pak for Data 5.4.0 程式碼注入漏洞：具平台管理員權限者可透過多種途徑注入程式碼，完全接管 Cloud Pak for Data 平台。",
-   "ai_action": "",
-   "ai_generated_at": "2026-12-24 07:58:14 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-16995",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-24",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.0（CVSS v3.1，CRITICAL）",
-   "cvss_score": 9.0,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-502",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://www.ibm.com/support/pages/node/7301977"
-   ],
-   "ai_summary": "IBM Security Verify Access 10.0 至 10.0.9.4 Interim Fix 001、IBM Verify Identity Access 11.0 至 11.0.3.2 Interim Fix 001 設備不安全反序列化漏洞：遠端攻擊者送入特製 Java 物件可執行任意程式碼，接管設備。",
    "ai_action": "",
    "ai_generated_at": "2026-12-24 07:58:14 UTC+08:00"
   },
