@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 12:51:30 UTC+08:00",
+  "generated_at": "2026-12-24 10:51:30 UTC+08:00",
   "items": [
     {
       "id": "SP1603643",
@@ -43,11 +43,11 @@
       "source_url": "https://azure.status.microsoft/status/history/?trackingId=YG6T-SK8",
       "started_at": "2026-12-14 01:20",
       "status": "已恢復",
-      "summary_zh": "Azure Storage 多區域故障，台灣北部 2026-12-14 01:20–12:30 受影響，當日 19:55 全數恢復，資料持久性未受威脅。初步 PIR 已發布：Host Agent 潛在軟體缺陷被微軟內部授權資安掃描觸發，無惡意活動證據；永久修復預計 2027 年 4 月。",
+      "summary_zh": "Azure Storage 多區域故障，台灣北部 2026-12-14 01:20–12:30 受影響，當日 19:55 全數恢復，資料持久性未受威脅。最終 PIR 已發布：共 57 個 Azure 公有雲區域受影響，任一區域受影響的 Storage 節點不超過 10%，台灣北部明列於 Azure Storage、PostgreSQL Flexible Server 與 VM/VMSS 受影響區域。起因是 Host Agent 自建立以來就存在的潛在軟體缺陷，被微軟內部授權資安掃描觸發；該掃描當時被視為維運資安評估、未套用軟體部署的安全漸進推出機制，微軟已將漸進推出防護擴及所有資安掃描（已完成），復原工具自動化亦已強化（已完成），無惡意活動或未授權存取證據。後續：提升韌性的設定變更預計 2027 年 1 月完成，Host Agent 永久修復預計 2027 年 4 月完成。",
       "taiwan_impact": true,
       "taiwan_note": "台灣北部 2026-12-14 01:20–12:30 受影響",
       "title_zh": "Azure Storage 多區域故障（台灣北部受影響）",
-      "updated_at": "2026-12-17"
+      "updated_at": "2026-12-24"
     }
   ],
   "timezone": "Asia/Taipei"
