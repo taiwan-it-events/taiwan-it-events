@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24 12:51:30 UTC+08:00",
+  "generated_at": "2026-12-24 14:51:30 UTC+08:00",
   "items": [
     {
       "id": "SP1603643",
       "product": "Microsoft 365",
       "source_url": "https://status.cloud.microsoft/",
-      "started_at": "2026-12-23 07:53",
-      "status": "進行中",
-      "summary_zh": "SharePoint Online 搜尋結果頁停在載入狀態、查詢未被處理，起因是近期 SharePoint 搜尋更新的缺陷。微軟已暫停部署並對受影響使用者回復該變更（2026-12-23 10:49 台北時間更新）；暫時可用 Copilot 或其他 Office 應用程式的搜尋替代。下次更新預計 2026-12-24 13:00（台北時間）前。",
+      "started_at": "2026-12-17 13:00",
+      "status": "已恢復",
+      "summary_zh": "SharePoint Online 搜尋結果頁停在載入狀態、查詢未被處理，起因是近期 SharePoint 搜尋版本在查詢流程引入缺陷。微軟已完成回復該版本，遙測確認服務健康恢復正常，事件於 2026-12-23 23:45（台北時間）結束；最終更新 2026-12-24 12:48（台北時間）。若仍看到舊畫面，清除瀏覽器快取即可取得修復後版本。微軟表示將檢討版本更新的測試與驗證方式，避免同類問題再發生。最終報告所載影響起始時間為 2026-12-17 13:00（台北時間）。",
       "taiwan_impact": true,
       "taiwan_note": "全球事件，未限定地區，台灣使用者可能受影響",
       "title_zh": "SharePoint Online 搜尋結果頁停在載入狀態",
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-24"
     },
     {
       "id": "MO1594722",
