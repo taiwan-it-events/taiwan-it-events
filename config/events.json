@@ -208,6 +208,39 @@
       "source_name": "國立虎尾科技大學教學發展中心轉知公告",
       "source_url": "https://ctld.nfu.edu.tw/zh_tw/news/AI%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B%E5%9C%88-116-1-22%EF%BC%88%E4%BA%94%EF%BC%89%E8%88%89%E8%BE%A6-%E5%AF%A6%E5%8B%99%E5%9F%B9%E5%8A%9B%E5%B7%A5%E4%BD%9C%E5%9D%8A-%E8%B3%A6%E8%83%BD%E7%B5%84%E7%B9%94%E5%8D%94%E4%BD%9C-AI%E8%87%AA%E5%8B%95%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E8%A8%AD%E8%A8%88-18952779",
       "theme": "AI 從個人效率到組織協作：系統化流程痛點拆解、自動化 Agent 建構、多元情境模型選擇與 AI 工作流自動化實戰演練；講師吳相勳、張彥文"
+    },
+    {
+      "category": "基礎架構／網路",
+      "date": "2027-01-12（時間未載明）",
+      "fee": null,
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=779252",
+      "location": "實體：台北國泰萬怡酒店（台北市）",
+      "name": "HPE Networking Day - 2027 流通產業科技高峰會（慧與科技 HPE）",
+      "source_name": "DIGITIMES 活動報導（HPE 提供）",
+      "source_url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=779252",
+      "theme": "AI 智慧網路：AIOps 智慧維運、AI Data Center 地端 AI 運算網路、電子標籤 ESL；對象為流通零售業技術長、資訊長與 IT 決策層"
+    },
+    {
+      "category": "資安",
+      "date": "2027-01-14 11:00–12:00",
+      "fee": null,
+      "link": "https://techops.digiwin.com/erp-security-zero-trust/",
+      "location": "線上：YouTube 直播（活動前一天寄觀影網址）",
+      "name": "115 年新版上市櫃資安指引實戰：免改網路架構，守護 ERP 核心連線與備份防勒索（鼎新數智、零壹科技、碩壹 TrustONE）",
+      "source_name": "鼎新數智活動頁",
+      "source_url": "https://techops.digiwin.com/erp-security-zero-trust/",
+      "theme": "上市上櫃資通安全管控指引、零信任與微分段、ERP 核心與備份防勒索實機攻防、AI 安全治理與後量子加密（PQC）"
+    },
+    {
+      "category": "資安／AI",
+      "date": "2027-01-22（時間未載明）",
+      "fee": null,
+      "link": "https://money.udn.com/money/story/5639/9945332",
+      "location": "實體：台中市禾康商旅",
+      "name": "企業資安 Lounge 交流分享會（LCIA 低碳產業永續發展聯盟）",
+      "source_name": "經濟日報商情報導",
+      "source_url": "https://money.udn.com/money/story/5639/9945332",
+      "theme": "AI 資安與個資管理、ASUS 內部資安控管實務、ISO 27001／27701／42001 導入方向；對象為企業主、經營與資訊行政主管"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
