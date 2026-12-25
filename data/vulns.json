@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 12:00:38 UTC+08:00",
+ "generated_at": "2026-12-25 20:59:35 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,10 +13,10 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，36 筆"
+   "detail": "近 7 天 CVSS≥9.0，34 筆"
   }
  ],
- "count": 66,
+ "count": 64,
  "items": [
   {
    "id": "CVE-2026-159562",
@@ -38,28 +38,6 @@
    ],
    "ai_summary": "Argo CD v1.8.0 起（GitOps 部署工具）的符號連結漏洞：能推送到被追蹤 Git 儲存庫的人，把指向 .git 目錄的符號連結提交進去，repo-server（啟用 Source Hydrator 時還有 commit-server）寫檔時會跟著連結覆寫 .git/HEAD，下次抓取時 Git 誤把工作目錄當成裸儲存庫，執行儲存庫內 Git 設定寫的指令。攻擊者因此能以 repo-server 使用者身分跑任意指令，讀其他專案的儲存庫、竄改其他 Application 產生的部署檔，並取得環境中的 Redis 密碼；commit-server 上還能取得儲存庫寫入憑證。",
    "ai_action": "升級 Argo CD 至 v3.4.19、v3.5.13 或 v3.6.7（依目前分支）；無法立刻升級時，在 repo-server（及啟用 Source Hydrator 時的 commit-server）系統 Git 設定 /etc/gitconfig 加上 safe.bareRepository = explicit。",
-   "ai_generated_at": "2026-12-25 07:58:16 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-159564",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-25",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.4（CVSS v4.0，CRITICAL）",
-   "cvss_score": 9.4,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-88",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw",
-    "https://www.vulncheck.com/advisories/argo-cd-2.1.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-rce-via-kustomize-helm-releasename"
-   ],
-   "ai_summary": "Argo CD v2.1.0 起的參數注入漏洞：啟用 Kustomize 的 Helm 整合（--enable-helm）且使用 Helm 3 時，有單一 Kustomize Application 檢視權限的已登入使用者，上傳 Kustomization 把 Helm releaseName 設成 --post-renderer=/bin/sh，Kustomize 未擋下就傳給 helm template，Helm 把它當選項、執行 shell。攻擊者能在共用的 repo-server 容器跑任意指令，不需同步或部署即可讀取其他儲存庫內容與憑證。",
-   "ai_action": "升級 Argo CD 至 v3.4.19、v3.5.13 或 v3.6.7（依目前分支）；不需要 Kustomize Helm 整合時，不要在 kustomize.buildOptions 啟用 --enable-helm，或把內含的 kustomize 換成 v5.8.2 以上。",
    "ai_generated_at": "2026-12-25 07:58:16 UTC+08:00"
   },
   {
@@ -890,29 +868,6 @@
    "ai_summary": "LinkPi ENC1（build 20231130–20260930）缺少驗證：/link/relay.php 未驗證身分，未登入攻擊者可透過 JSON 的 url 參數呼叫任意 Link\\Ctx 類別方法，再以特製 data 參數拼入 exec()，以 root 權限執行 shell 命令、完全接管設備。",
    "ai_action": "",
    "ai_generated_at": "2026-12-19 07:59:47 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-155295",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-18",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.3（CVSS v4.0，CRITICAL）",
-   "cvss_score": 9.3,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-287, CWE-306",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://vuldb.com/cve/CVE-2026-155295",
-    "https://vuldb.com/submit/1138248",
-    "https://vuldb.com/vuln/460950"
-   ],
-   "ai_summary": "TOTOLINK X6000R 9.4.0cu.1640_B20260528 缺少驗證：shttpd 的 VPN 帳號設定功能（讀取／設定／刪除）未做驗證，遠端攻擊者可未登入操作 VPN 帳號設定；利用程式已公開。",
-   "ai_action": "",
-   "ai_generated_at": "2026-12-18 21:13:31 UTC+08:00"
   },
   {
    "id": "CVE-2026-155597",
