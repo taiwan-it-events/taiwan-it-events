@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 08:28:31 UTC+08:00",
+  "generated_at": "2026-12-25 08:28:33 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 12 筆，移除 7 筆（過期/無法核實）"
+      "detail": "收錄 15 筆，移除 7 筆（過期/無法核實）"
     }
   ],
-  "count": 12,
+  "count": 15,
   "items": [
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
@@ -73,6 +73,18 @@
       "source_name": "AIAA 活動宣傳影片"
     },
     {
+      "name": "HPE Networking Day - 2027 流通產業科技高峰會（慧與科技 HPE）",
+      "theme": "AI 智慧網路：AIOps 智慧維運、AI Data Center 地端 AI 運算網路、電子標籤 ESL；對象為流通零售業技術長、資訊長與 IT 決策層",
+      "date": "2027-01-12（時間未載明）",
+      "date_iso": "2027-01-12",
+      "location": "實體：台北國泰萬怡酒店（台北市）",
+      "category": "基礎架構／網路",
+      "fee": "未提供",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=779252",
+      "source_url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=779252",
+      "source_name": "DIGITIMES 活動報導（HPE 提供）"
+    },
+    {
       "name": "打 AI、防 AI、用 AI：AI 安全的五面向 線上研討會",
       "theme": "AI 安全五面向：AI Security、AI Safety、AI Augmented、AI Governance、Autonomous AI；Prompt Injection 與 AI Agent 防禦",
       "date": "2027-01-14",
@@ -95,6 +107,18 @@
       "link": "https://startup.sme.gov.tw/home/modules/calendar/detail/index.php?sId=8606",
       "source_url": "https://startup.sme.gov.tw/home/modules/calendar/detail/index.php?sId=8606",
       "source_name": "新創圓夢網活動頁（主辦 DIGITIMES）"
+    },
+    {
+      "name": "115 年新版上市櫃資安指引實戰：免改網路架構，守護 ERP 核心連線與備份防勒索（鼎新數智、零壹科技、碩壹 TrustONE）",
+      "theme": "上市上櫃資通安全管控指引、零信任與微分段、ERP 核心與備份防勒索實機攻防、AI 安全治理與後量子加密（PQC）",
+      "date": "2027-01-14 11:00–12:00",
+      "date_iso": "2027-01-14",
+      "location": "線上：YouTube 直播（活動前一天寄觀影網址）",
+      "category": "資安",
+      "fee": "未提供",
+      "link": "https://techops.digiwin.com/erp-security-zero-trust/",
+      "source_url": "https://techops.digiwin.com/erp-security-zero-trust/",
+      "source_name": "鼎新數智活動頁"
     },
     {
       "name": "使用 Microsoft Defender XDR 防禦網路威脅 線上研討會（恆逸）",
@@ -155,6 +179,18 @@
       "link": "https://forms.gle/tLNCpTnYBhjv4o4Q7",
       "source_url": "https://ctld.nfu.edu.tw/zh_tw/news/AI%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B%E5%9C%88-116-1-22%EF%BC%88%E4%BA%94%EF%BC%89%E8%88%89%E8%BE%A6-%E5%AF%A6%E5%8B%99%E5%9F%B9%E5%8A%9B%E5%B7%A5%E4%BD%9C%E5%9D%8A-%E8%B3%A6%E8%83%BD%E7%B5%84%E7%B9%94%E5%8D%94%E4%BD%9C-AI%E8%87%AA%E5%8B%95%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E8%A8%AD%E8%A8%88-18952779",
       "source_name": "國立虎尾科技大學教學發展中心轉知公告"
+    },
+    {
+      "name": "企業資安 Lounge 交流分享會（LCIA 低碳產業永續發展聯盟）",
+      "theme": "AI 資安與個資管理、ASUS 內部資安控管實務、ISO 27001／27701／42001 導入方向；對象為企業主、經營與資訊行政主管",
+      "date": "2027-01-22（時間未載明）",
+      "date_iso": "2027-01-22",
+      "location": "實體：台中市禾康商旅",
+      "category": "資安／AI",
+      "fee": "未提供",
+      "link": "https://money.udn.com/money/story/5639/9945332",
+      "source_url": "https://money.udn.com/money/story/5639/9945332",
+      "source_name": "經濟日報商情報導"
     }
   ],
   "dropped": [
