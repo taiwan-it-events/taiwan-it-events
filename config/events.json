@@ -241,6 +241,17 @@
       "source_name": "經濟日報商情報導",
       "source_url": "https://money.udn.com/money/story/5639/9945332",
       "theme": "AI 資安與個資管理、ASUS 內部資安控管實務、ISO 27001／27701／42001 導入方向；對象為企業主、經營與資訊行政主管"
+    },
+    {
+      "category": "AI／遊戲產業",
+      "date": "2027-01-21–2027-01-22 10:00–17:00",
+      "fee": "免費（聽眾線上預先登錄）",
+      "link": "https://taipeigameshow.kktix.cc/events/apgs2027",
+      "location": "實體：南港展覽館 1 館 1 樓 I 區（台北市）",
+      "name": "APGS 亞太遊戲高峰會 2027 年度大會（台北市電腦商業同業公會）",
+      "source_name": "遊戲基地報導（台北國際電玩展提供資訊）",
+      "source_url": "https://news.gamebase.com.tw/news/detail/99442314",
+      "theme": "MAIN STAGE 與 AI STAGE 兩大舞台，逾 30 場演講：遊戲開發、生成式 AI、電子競技、金流支付與趨勢應用；AI STAGE 講者含 Google Cloud、NVIDIA、台灣亞馬遜網路服務等，談 AI 技術布局與創新應用"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
