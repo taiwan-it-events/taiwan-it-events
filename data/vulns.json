@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 21:00:13 UTC+08:00",
+ "generated_at": "2026-12-27 07:58:23 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,11 +13,57 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，39 筆"
+   "detail": "近 7 天 CVSS≥9.0，43 筆"
   }
  ],
- "count": 69,
+ "count": 73,
  "items": [
+  {
+   "id": "CVE-2026-160414",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-27",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-1393",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/ContactBookAftersave.js#L28-L33",
+    "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/editContact.js#L45-L50",
+    "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/linkContactToDoc.js#L220-L225"
+   ],
+   "ai_summary": "OpenSign 3.3.3（含）以前版本把聯絡人的預設密碼設成聯絡人自己的電子郵件地址：未登入的攻擊者只要知道聯絡人的信箱，就能用同一個信箱同時當帳號與密碼登入，讀取、下載、修改簽署文件，並改掉密碼接管該帳號。來源未列出已修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-27 07:58:23 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-160415",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-27",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/index.js#L1090-L1102",
+    "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/plugins/system_controller/system/index.js#L1696-L1703",
+    "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/plugins/user_interface/websocket/index.js#L329-L337"
+   ],
+   "ai_summary": "Volumio 4.264 以前版本的作業系統指令注入漏洞：未登入的攻擊者只要連得到 3000 連接埠，就能透過 Socket.IO 的 callMethod 事件呼叫外掛方法，把 shell 指令塞進 setTimezone()、setHostname() 等方法，以 volumio 使用者甚至 root 身分在裝置上執行任意指令。",
+   "ai_action": "升級 Volumio 至 4.264 或更新版本。",
+   "ai_generated_at": "2026-12-27 07:58:23 UTC+08:00"
+  },
   {
    "id": "CVE-2026-160191",
    "kind": "CVE（NVD）",
@@ -107,29 +153,6 @@
    "ai_generated_at": "2026-12-26 12:00:12 UTC+08:00"
   },
   {
-   "id": "CVE-2026-160093",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-26",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.3（CVSS v4.0，CRITICAL）",
-   "cvss_score": 9.3,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-862",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://github.com/OpenSignLabs/OpenSign/blob/v3.0.1/apps/OpenSignServer/cloud/parsefunction/AuthLoginAsMail.js#L15-L24",
-    "https://github.com/OpenSignLabs/OpenSign/blob/v3.0.1/apps/OpenSignServer/cloud/parsefunction/SendMailOTPv1.js#L53-L72",
-    "https://github.com/OpenSignLabs/OpenSign/commit/602c05caba444664b5978154afceadfbdca134a1"
-   ],
-   "ai_summary": "OpenSign 3.3.1 以前版本缺少授權檢查：未登入的攻擊者只要持有公開的 Parse application ID，就能透過 Parse REST API 寫入自選的 email 登入碼，再取得任一帳號的 session token，冒充該使用者登入。",
-   "ai_action": "升級 OpenSign 至 3.3.1 或更新版本。",
-   "ai_generated_at": "2026-12-26 12:00:12 UTC+08:00"
-  },
-  {
    "id": "CVE-2026-160131",
    "kind": "CVE（NVD）",
    "published": "2026-12-26",
@@ -151,6 +174,98 @@
    "ai_summary": "@smenikdov/libreoffice-convert 1.0.6 以前版本的作業系統指令注入漏洞：convertWordFiles() 把未加引號的輸出目錄與檢查不嚴的輸出格式直接拼進 soffice 指令。能影響這兩個參數的攻擊者可塞入分號等 shell 特殊字元，以執行 Node.js 程式的身分在伺服器上執行任意指令。",
    "ai_action": "升級 @smenikdov/libreoffice-convert 至 1.0.6 或更新版本。",
    "ai_generated_at": "2026-12-26 21:00:13 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-160205",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-26",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-94",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/studio-dots-ai/dots.ocr/blob/36d7248878f181c6257dc1cbd799ae940970444f/demo/demo_gradio_batch.py#L2760-L2777",
+    "https://github.com/studio-dots-ai/dots.ocr/blob/36d7248878f181c6257dc1cbd799ae940970444f/demo/demo_gradio_batch.py#L534-L565",
+    "https://github.com/studio-dots-ai/dots.ocr/blob/36d7248878f181c6257dc1cbd799ae940970444f/demo/demo_gradio_batch.py#L624-L660"
+   ],
+   "ai_summary": "dots.ocr（至 commit 36d7248）的 Gradio 批次示範程式 demo/demo_gradio_batch.py 有程式碼注入漏洞：進階腳本面板的輸入會被送進 exec() 執行，示範程式又綁定 0.0.0.0 對網路開放且不需登入，攻擊者可利用暴露的 Path 類別跳出 _safe_builtins() 限制，以示範程式使用者的身分執行任意 Python 程式碼。來源未列出已修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-27 07:58:23 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-160222",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-26",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-95",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160222",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/daq-tools/kotori/blob/0.29.1/kotori/io/export/plot.py#L228",
+    "https://github.com/daq-tools/kotori/blob/0.29.1/kotori/io/protocol/influx.py#L40",
+    "https://github.com/daq-tools/kotori/blob/0.29.1/kotori/io/protocol/util.py#L265-L286"
+   ],
+   "ai_summary": "Kotori 0.29.1（含）以前版本的 eval 注入漏洞：get_timedelta() 會把查詢參數當程式碼求值，未登入的攻擊者只要在 HTTP 匯出端點的 from／to 參數塞入非日期的特製值，或在 PNG 繪圖的 theme 參數動手腳，就能以 Kotori 服務使用者的身分執行任意 Python 程式碼。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-27 07:58:23 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-160227",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-26",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-307",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/controllers/user.php#L240-L268",
+    "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/libraries/service/Utility/TOTP.php#L9-L65",
+    "https://github.com/PGYER/codefever/commit/1a89c07dcfff062eee4fbf43015b9086ed5bd700"
+   ],
+   "ai_summary": "PGYER CodeFever（commit 21078db 以前）重設密碼功能沒有限制嘗試次數：重設用的 TOTP 驗證碼很弱（21 個時間步內都是 4 的倍數），未登入的攻擊者只要知道帳號的電子郵件地址，就能暴力猜出驗證碼、重設密碼並接管帳號。",
+   "ai_action": "更新 PGYER CodeFever 至 commit 21078db 或更新版本。",
+   "ai_generated_at": "2026-12-27 07:58:23 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-160235",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-26",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-306",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160235",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/ycode/ycode/blob/1.42.2/proxy.ts#L107-L115",
+    "https://github.com/ycode/ycode/blob/1.42.2/proxy.ts#L36-L58",
+    "https://github.com/ycode/ycode/commit/b490bba9b506ceed0dda4b1fa57419fd9245788a"
+   ],
+   "ai_summary": "Ycode 1.8.0 至 1.43.0 以前版本的身分驗證繞過漏洞：proxy.ts 的 verifyApiAuth() 在 getSupabaseEnvConfig() 回傳 null 時直接放行，直接連線設定的站台因此門戶大開——未登入的攻擊者可呼叫受保護的 /ycode/api/* 路由，鑄造 API 金鑰、發布內容、上傳檔案，進而接管網站建置工具。",
+   "ai_action": "升級 Ycode 至 1.43.0 或更新版本。",
+   "ai_generated_at": "2026-12-27 07:58:23 UTC+08:00"
   },
   {
    "id": "CVE-2026-160189",
@@ -194,29 +309,6 @@
    "ai_summary": "Argo CD v1.8.0 起（GitOps 部署工具）的符號連結漏洞：能推送到被追蹤 Git 儲存庫的人，把指向 .git 目錄的符號連結提交進去，repo-server（啟用 Source Hydrator 時還有 commit-server）寫檔時會跟著連結覆寫 .git/HEAD，下次抓取時 Git 誤把工作目錄當成裸儲存庫，執行儲存庫內 Git 設定寫的指令。攻擊者因此能以 repo-server 使用者身分跑任意指令，讀其他專案的儲存庫、竄改其他 Application 產生的部署檔，並取得環境中的 Redis 密碼；commit-server 上還能取得儲存庫寫入憑證。",
    "ai_action": "升級 Argo CD 至 v3.4.19、v3.5.13 或 v3.6.7（依目前分支）；無法立刻升級時，在 repo-server（及啟用 Source Hydrator 時的 commit-server）系統 Git 設定 /etc/gitconfig 加上 safe.bareRepository = explicit。",
    "ai_generated_at": "2026-12-25 07:58:16 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-159640",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-25",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.4（CVSS v4.0，CRITICAL）",
-   "cvss_score": 9.4,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-78",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://github.com/Dokploy/dokploy/blob/v0.30.6/packages/server/src/db/schema/patch.ts#L56-L63",
-    "https://github.com/Dokploy/dokploy/blob/v0.30.6/packages/server/src/services/patch.ts#L136-L176",
-    "https://github.com/Dokploy/dokploy/commit/0c424ec35de5570cce692a25cd08dd3cab7dec29"
-   ],
-   "ai_summary": "Dokploy 0.28.0 至 0.31.0 前（自架部署平台）作業系統命令注入與路徑穿越漏洞：套用 patch 的指令未清理 patch 的 filePath，具 service 建立權限的已登入使用者可經 patch.create 或 patch.saveFileAsPatch 存入含指令替換或 ../ 路徑的 patch，在部署時執行 shell 指令，或修改程式目錄以外的檔案。",
-   "ai_action": "升級 Dokploy 至 0.31.0 或更新版。",
-   "ai_generated_at": "2026-12-25 12:00:38 UTC+08:00"
   },
   {
    "id": "CVE-2026-159152",
