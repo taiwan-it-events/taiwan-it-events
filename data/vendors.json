@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 08:27:01 UTC+08:00",
+  "generated_at": "2026-12-26 08:26:59 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,7 +7,7 @@
       "id": "sap-news",
       "name": "SAP｜SAP News（官方新聞）",
       "status": "ok",
-      "detail": "近 14 天 9 筆"
+      "detail": "近 14 天 8 筆"
     },
     {
       "id": "m365-health",
@@ -19,7 +19,7 @@
       "id": "m365-blog",
       "name": "Microsoft 365｜Microsoft 365 Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 1 筆"
+      "detail": "近 14 天 0 筆"
     },
     {
       "id": "azure-health",
@@ -88,7 +88,7 @@
       "detail": "近 14 天 3 筆"
     }
   ],
-  "count": 59,
+  "count": 57,
   "items": [
     {
       "date": "未提供",
@@ -111,7 +111,7 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
@@ -244,20 +244,20 @@
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
@@ -394,6 +394,16 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
       "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
@@ -408,16 +418,6 @@
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
       "ai_action": ""
     },
     {
@@ -658,26 +658,6 @@
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-12",
-      "product": "Microsoft 365",
-      "category": "產品更新",
-      "title": "Every business needs AI FinOps. Here’s what to look for.",
-      "source_url": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
-      "source_name": "Microsoft 365 Blog（官方）",
-      "ai_summary": "微軟人員撰文談企業為何需要 AI 成本管理（FinOps）及挑選時該看什麼，屬觀點文章。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-11",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
-      "source_url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "SAP CX 獲 TrustRadius Buyer's Choice 2027，並發表 SAP Autonomous Enterprise 概念。",
       "ai_action": ""
     }
   ],

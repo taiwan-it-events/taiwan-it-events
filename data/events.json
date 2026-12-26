@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 08:28:33 UTC+08:00",
+  "generated_at": "2026-12-26 08:28:35 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 15 筆，移除 7 筆（過期/無法核實）"
+      "detail": "收錄 16 筆，移除 7 筆（過期/無法核實）"
     }
   ],
-  "count": 15,
+  "count": 16,
   "items": [
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
@@ -167,6 +167,18 @@
       "link": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
       "source_url": "https://www.cio.com.tw/events/cisoacademy-securityforum2027/",
       "source_name": "CIO Taiwan 活動頁"
+    },
+    {
+      "name": "APGS 亞太遊戲高峰會 2027 年度大會（台北市電腦商業同業公會）",
+      "theme": "MAIN STAGE 與 AI STAGE 兩大舞台，逾 30 場演講：遊戲開發、生成式 AI、電子競技、金流支付與趨勢應用；AI STAGE 講者含 Google Cloud、NVIDIA、台灣亞馬遜網路服務等，談 AI 技術布局與創新應用",
+      "date": "2027-01-21–2027-01-22 10:00–17:00",
+      "date_iso": "2027-01-21",
+      "location": "實體：南港展覽館 1 館 1 樓 I 區（台北市）",
+      "category": "AI／遊戲產業",
+      "fee": "免費（聽眾線上預先登錄）",
+      "link": "https://taipeigameshow.kktix.cc/events/apgs2027",
+      "source_url": "https://news.gamebase.com.tw/news/detail/99442314",
+      "source_name": "遊戲基地報導（台北國際電玩展提供資訊）"
     },
     {
       "name": "AI 數位轉型圈實務培力工作坊「賦能組織協作：AI 自動化工作流設計」（《哈佛商業評論》全球繁體中文版）",
