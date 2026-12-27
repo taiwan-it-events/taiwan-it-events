@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 08:28:35 UTC+08:00",
+  "generated_at": "2026-12-27 08:27:59 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 16 筆，移除 7 筆（過期/無法核實）"
+      "detail": "收錄 20 筆，移除 7 筆（過期/無法核實）"
     }
   ],
-  "count": 16,
+  "count": 20,
   "items": [
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
@@ -35,6 +35,18 @@
       "link": "https://forms.gle/98ECdhumwLQXfhij8",
       "source_url": "https://lis.stust.edu.tw/tc/news/1-96974-n",
       "source_name": "南臺科技大學圖書暨資訊處轉知公告"
+    },
+    {
+      "name": "Taipei | Claude Meetup Year End Party（Claude 社群年終聚會）",
+      "theme": "Claude Code 開發者社群年終聚會，跨年專題不限題目，分享用 Claude 做視覺特效或互動小遊戲等作品",
+      "date": "2026-12-30 18:30–21:30",
+      "date_iso": "2026-12-30",
+      "location": "實體：AWS 台北辦公室（微風南山 12 樓，台北市信義區松仁路 100 號 12 樓）",
+      "category": "AI",
+      "fee": "免費（一般票已額滿）",
+      "link": "https://luma.com/claude-u287?utm_source=foundercal&utm_medium=referral&utm_campaign=taipei",
+      "source_url": "https://luma.com/claude-u287?utm_source=foundercal&utm_medium=referral&utm_campaign=taipei",
+      "source_name": "Luma 活動頁"
     },
     {
       "name": "「AI 落地・應用啟航」AI 算力應用展示會",
@@ -71,6 +83,18 @@
       "link": null,
       "source_url": "https://www.youtube.com/shorts/3Htk1nTTNL0",
       "source_name": "AIAA 活動宣傳影片"
+    },
+    {
+      "name": "1/11 Generative AI 年會小聚 2027｜常駐助理",
+      "theme": "主動式 AI 助理長期參與工作的實用場景：提醒截止日、調出會議紀錄與檔案、預先擬信供確認後寄出；講者與講題持續更新中",
+      "date": "2027-01-11 19:00–21:30",
+      "date_iso": "2027-01-11",
+      "location": "實體：SPARKFUL（原 Fourdesire，臺北市大同區重慶北路一段 1-1 號 12 樓）",
+      "category": "AI",
+      "fee": "未提供",
+      "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_name": "台灣生成式 AI 活動彙整頁"
     },
     {
       "name": "HPE Networking Day - 2027 流通產業科技高峰會（慧與科技 HPE）",
@@ -121,6 +145,18 @@
       "source_name": "鼎新數智活動頁"
     },
     {
+      "name": "無人載具科技交流會（國科會指導、工程科技推展中心主辦）",
+      "theme": "無人機關鍵技術與智慧載具研究成果：產業趨勢專題演講、關鍵技術論壇、研發成果展示與產學媒合，涵蓋 AI、智慧感測、自主導航與通訊網路",
+      "date": "2027-01-14 13:20–16:40",
+      "date_iso": "2027-01-14",
+      "location": "實體：臺南市太子文旅 3 樓會議室（臺南市東區大學路 2 號）",
+      "category": "AI／無人載具",
+      "fee": "免費（名額有限）",
+      "link": "https://forms.gle/2EfcxZaUP1eNDuSv5",
+      "source_url": "https://www.ctee.com.tw/news/20261222702195-431204",
+      "source_name": "工商時報商情"
+    },
+    {
       "name": "使用 Microsoft Defender XDR 防禦網路威脅 線上研討會（恆逸）",
       "theme": "Defender XDR 偵測、分析與回應網路威脅；1/8 前報名送微軟教材",
       "date": "2027-01-15 14:00–17:00",
@@ -155,6 +191,18 @@
       "link": "http://www.tpipas.org.tw/course_list.aspx?no=118",
       "source_url": "https://www.tpipas.org.tw/resource_download.aspx?tag=D&tno=2489",
       "source_name": "TPIPAS 2027 年個資隱私講座簡章（資策會科法所）"
+    },
+    {
+      "name": "ACAMS 第 18 屆台灣反洗錢與金融犯罪防制年會",
+      "theme": "台灣反詐與虛擬資產監管、AI 代理在反洗錢調查與可疑交易報告的應用、跨國資金追蹤與隱私強化技術",
+      "date": "2027-01-20 09:00–17:00",
+      "date_iso": "2027-01-20",
+      "location": "混合式：台灣（確切地點未載明）",
+      "category": "AI／金融科技",
+      "fee": "US$245（會員與非會員同價）",
+      "link": "https://www.acams.org/en/events/conferences/acams-18th-annual-aml-anti-financial-crime-conference-taiwan",
+      "source_url": "https://www.acams.org/en/events/conferences/acams-18th-annual-aml-anti-financial-crime-conference-taiwan",
+      "source_name": "ACAMS 官方活動頁"
     },
     {
       "name": "2027 企業資安趨勢論壇（CIO Taiwan／CISO 資安學院）",

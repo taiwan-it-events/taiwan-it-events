@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 08:26:59 UTC+08:00",
+  "generated_at": "2026-12-27 08:27:14 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -111,7 +111,7 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
@@ -244,20 +244,20 @@
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
@@ -394,16 +394,6 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
       "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
@@ -418,6 +408,16 @@
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
       "ai_action": ""
     },
     {
