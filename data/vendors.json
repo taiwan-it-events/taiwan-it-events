@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 08:27:14 UTC+08:00",
+  "generated_at": "2026-12-28 08:27:07 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -111,7 +111,7 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
@@ -244,20 +244,20 @@
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
@@ -274,20 +274,20 @@
       "date": "2026-12-22",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "What’s new in AI infrastructure and orchestration in December",
-      "source_url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "source_url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
       "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 彙整 12 月 AI 基礎架構與編排的新進展，標題未載明具體產品變更。",
+      "ai_summary": "Google Cloud 資安長分享 2026 年學到的 3 個雲端資安經驗，屬觀點文章而非產品變更。",
       "ai_action": ""
     },
     {
       "date": "2026-12-22",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "source_url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "source_url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
       "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google Cloud 資安長分享 2026 年學到的 3 個雲端資安經驗，屬觀點文章而非產品變更。",
+      "ai_summary": "Google 彙整 12 月 AI 基礎架構與編排的新進展，標題未載明具體產品變更。",
       "ai_action": ""
     },
     {
@@ -374,30 +374,20 @@
       "date": "2026-12-19",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "The year in Google Cloud - 2026",
-      "source_url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 回顧 2026 年 Google Cloud 的發展，標題未載明個別更新內容。",
+      "ai_summary": "Google 整理 88 篇以上給企業的生成式 AI 操作指南。",
       "ai_action": ""
     },
     {
       "date": "2026-12-19",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "Interoperability and choice in the agentic era",
-      "source_url": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
+      "title": "The year in Google Cloud - 2026",
+      "source_url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 說明代理式 AI 時代的互通性與選擇，標題未載明具體產品變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
+      "ai_summary": "Google 回顧 2026 年 Google Cloud 的發展，標題未載明個別更新內容。",
       "ai_action": ""
     },
     {
@@ -408,6 +398,16 @@
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
       "ai_action": ""
     },
     {

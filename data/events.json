@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 08:27:59 UTC+08:00",
+  "generated_at": "2026-12-28 08:28:50 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 20 筆，移除 7 筆（過期/無法核實）"
+      "detail": "收錄 21 筆，移除 7 筆（過期/無法核實）"
     }
   ],
-  "count": 20,
+  "count": 21,
   "items": [
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
@@ -47,6 +47,18 @@
       "link": "https://luma.com/claude-u287?utm_source=foundercal&utm_medium=referral&utm_campaign=taipei",
       "source_url": "https://luma.com/claude-u287?utm_source=foundercal&utm_medium=referral&utm_campaign=taipei",
       "source_name": "Luma 活動頁"
+    },
+    {
+      "name": "企業導入 AI，專案管理有什麼不同？AI 專案管理圓桌交流論壇（長宏專案 × 台灣敏捷部落 TAT）",
+      "theme": "AI 專案與傳統專案的差異、企業導入 AI 的資料準備與模型風險、跨部門協作與 CPMAI 管理觀念，四位 CPMAI 認證者分享",
+      "date": "2026-12-30 20:30–22:00",
+      "date_iso": "2026-12-30",
+      "location": "線上（免費線上論壇，報名後取得登入網址）",
+      "category": "AI／數位轉型",
+      "fee": "免費",
+      "link": "https://forms.gle/6X8AnCMUByAjq2bBA",
+      "source_url": "https://www.pm-abc.com.tw/News/News_Content?News_id=2393&p=1",
+      "source_name": "長宏專案活動公告"
     },
     {
       "name": "「AI 落地・應用啟航」AI 算力應用展示會",
