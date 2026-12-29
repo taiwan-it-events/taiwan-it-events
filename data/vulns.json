@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 12:00:26 UTC+08:00",
+ "generated_at": "2026-12-29 20:59:48 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,11 +13,34 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，15 筆"
+   "detail": "近 7 天 CVSS≥9.0，19 筆"
   }
  ],
- "count": 45,
+ "count": 49,
  "items": [
+  {
+   "id": "CVE-2026-161556",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-29",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.4（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.4,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-942",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161556",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/multica-ai/multica/blob/v0.19.0/apps/desktop/src/main/renderer-web-preferences.ts#L31-L37",
+    "https://github.com/multica-ai/multica/blob/v0.19.0/packages/views/editor/code-block-iframe.tsx#L51-L58",
+    "https://github.com/multica-ai/multica/issues/12008"
+   ],
+   "ai_summary": "Multica Desktop（0.19.0 及以前版本）來源驗證漏洞：本機檔案視窗停用了網頁安全檢查，已登入的工作區訪客可在留言放含腳本的 HTML 程式碼區塊，受害者開啟該議題時腳本就會讀取本機檔案，竊取 config.json 內的明文個人存取權杖，進而接管帳號並執行受害者的代理程式。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-29 20:59:48 UTC+08:00"
+  },
   {
    "id": "CVE-2026-160954",
    "kind": "CVE（NVD）",
@@ -109,6 +132,74 @@
    "ai_summary": "DRYTRIX TimeTracker 工時追蹤系統（5.20.0 至 5.23.0 之前版本，且登入方式設為 SAML 時）身分驗證繞過漏洞：未登入的攻擊者只要知道有效帳號名稱（例如 admin）、不用密碼送出登入請求，就能取得未啟用雙因素驗證帳號的登入工作階段，冒充該使用者。",
    "ai_action": "升級 DRYTRIX TimeTracker 至 5.23.0 或更新版本。",
    "ai_generated_at": "2026-12-29 12:00:26 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-161469",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-29",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-321",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161469",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://www.twcert.org.tw/en/cp-139-11635-2d6bd-2.html",
+    "https://www.twcert.org.tw/tw/cp-132-11634-1bfc8-1.html"
+   ],
+   "ai_summary": "哈瑪星科技 MeetingHub 無紙化會議系統 v2.1 使用固定加密密鑰漏洞：未登入的遠端攻擊者可用這把寫死的金鑰加密想查詢的使用者名稱，向系統 API 發送請求，取得使用者名稱與明文通行碼等敏感資料。",
+   "ai_action": "更新 MeetingHub 無紙化會議系統至 v2.2 或更新版本。",
+   "ai_generated_at": "2026-12-29 20:59:48 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-161567",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-29",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-863",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161567",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/polterguy/magic/blob/v24.5.9/plugins/magic.lambda.io/magic.lambda.io/file/ExecuteFile.cs#L21-L45",
+    "https://github.com/polterguy/magic/blob/v24.5.9/plugins/magic.lambda.io/magic.lambda.io/file/ExecuteFile.cs#L90-L116",
+    "https://github.com/polterguy/magic/commit/7ffb6fa807df30a73da8b3ebc42b9d8a06feb83a"
+   ],
+   "ai_summary": "Magic（24.5.10 之前版本）授權檢查錯誤漏洞：沙箱白名單未要求檔案執行功能須經固定授權，未登入的攻擊者可呼叫沙箱端點，以完整信任執行伺服器上任意 Hyperlambda 檔案，竊取 JWT 密鑰並偽造最高權限權杖。",
+   "ai_action": "升級 Magic 至 24.5.10 或更新版本。",
+   "ai_generated_at": "2026-12-29 20:59:48 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-161571",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-29",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-640",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161571",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/intri-in/manage-my-damn-life-nextjs/blob/v0.11.0/src/helpers/api/otp.ts#L112-L142",
+    "https://github.com/intri-in/manage-my-damn-life-nextjs/commit/bcf081e5e1d21ee284dad7c474e39b6f9af9dfd8",
+    "https://github.com/intri-in/manage-my-damn-life-nextjs/releases/tag/v0.11.1"
+   ],
+   "ai_summary": "Manage My Damn Life（0.10.5 至 0.11.1 之前版本）密碼復原機制漏洞：一次性驗證碼是拿來和攻擊者自己先前送出的嘗試紀錄比對，而不是和寄到信箱的驗證碼比對；未登入的攻擊者只要知道使用者名稱，就能重設任意帳號密碼，包括管理員帳號。",
+   "ai_action": "升級 Manage My Damn Life 至 0.11.1 或更新版本。",
+   "ai_generated_at": "2026-12-29 20:59:48 UTC+08:00"
   },
   {
    "id": "CVE-2026-152654",
