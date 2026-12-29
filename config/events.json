@@ -307,6 +307,17 @@
       "source_name": "長宏專案活動公告",
       "source_url": "https://www.pm-abc.com.tw/News/News_Content?News_id=2393&p=1",
       "theme": "AI 專案與傳統專案的差異、企業導入 AI 的資料準備與模型風險、跨部門協作與 CPMAI 管理觀念，四位 CPMAI 認證者分享"
+    },
+    {
+      "category": "AI／嵌入式系統",
+      "date": "2027-01-08 14:00–16:45（13:30 開放報到）",
+      "fee": null,
+      "link": "https://www.digitimes.com.tw/seminar/Avnet_20270108/",
+      "location": "實體：台北華南會議中心（臺北市信義區松仁路 123 號）；預先線上報名審核制，報名截止 2026-12-31",
+      "name": "Wireless Journey 2027 次世代無線技術研討會（Avnet × Nordic Semiconductor）",
+      "source_name": "DIGITIMES 活動頁（Avnet 與 Nordic Semiconductor 主辦）",
+      "source_url": "https://www.digitimes.com.tw/seminar/Avnet_20270108/",
+      "theme": "次世代無線終端設計：Axon NPU 邊緣 AI 推論、藍牙 Channel Sounding 精準測距與高吞吐傳輸、歐盟網路韌性法案（CE CRA）資安合規、PMIC 超低功耗電源管理"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
