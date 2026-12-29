@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 08:28:50 UTC+08:00",
+  "generated_at": "2026-12-29 08:29:40 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 21 筆，移除 7 筆（過期/無法核實）"
+      "detail": "收錄 22 筆，移除 7 筆（過期/無法核實）"
     }
   ],
-  "count": 21,
+  "count": 22,
   "items": [
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
@@ -83,6 +83,18 @@
       "link": "https://reurl.cc/EYqRnm",
       "source_url": "https://acade.must.edu.tw/news/page.aspx?UnitID=45&id=32994",
       "source_name": "明新科技大學管理學院轉知公告"
+    },
+    {
+      "name": "Wireless Journey 2027 次世代無線技術研討會（Avnet × Nordic Semiconductor）",
+      "theme": "次世代無線終端設計：Axon NPU 邊緣 AI 推論、藍牙 Channel Sounding 精準測距與高吞吐傳輸、歐盟網路韌性法案（CE CRA）資安合規、PMIC 超低功耗電源管理",
+      "date": "2027-01-08 14:00–16:45（13:30 開放報到）",
+      "date_iso": "2027-01-08",
+      "location": "實體：台北華南會議中心（臺北市信義區松仁路 123 號）；預先線上報名審核制，報名截止 2026-12-31",
+      "category": "AI／嵌入式系統",
+      "fee": "未提供",
+      "link": "https://www.digitimes.com.tw/seminar/Avnet_20270108/",
+      "source_url": "https://www.digitimes.com.tw/seminar/Avnet_20270108/",
+      "source_name": "DIGITIMES 活動頁（Avnet 與 Nordic Semiconductor 主辦）"
     },
     {
       "name": "2026 AIAA 台灣人工智慧應用發展協會年度論壇「信任 AI：從原則到落地」",

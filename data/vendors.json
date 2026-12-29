@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 08:27:07 UTC+08:00",
+  "generated_at": "2026-12-29 08:27:06 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,7 +7,7 @@
       "id": "sap-news",
       "name": "SAP｜SAP News（官方新聞）",
       "status": "ok",
-      "detail": "近 14 天 8 筆"
+      "detail": "近 14 天 7 筆"
     },
     {
       "id": "m365-health",
@@ -31,7 +31,7 @@
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 5 筆"
+      "detail": "近 14 天 4 筆"
     },
     {
       "id": "gcp-incidents",
@@ -49,7 +49,7 @@
       "id": "aws-health",
       "name": "AWS｜AWS 服務健康 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 0 筆"
+      "detail": "近 14 天 4 筆"
     },
     {
       "id": "aws-whats-new",
@@ -73,22 +73,22 @@
       "id": "fortinet-psirt",
       "name": "Fortinet FortiGate｜Fortinet PSIRT 安全公告 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 1 筆"
+      "detail": "近 14 天 0 筆"
     },
     {
       "id": "paloalto-advisories",
       "name": "Palo Alto Networks｜Palo Alto Networks 安全公告 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 9 筆"
+      "detail": "近 14 天 7 筆"
     },
     {
       "id": "paloalto-blog",
       "name": "Palo Alto Networks｜Palo Alto Networks Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 3 筆"
+      "detail": "近 14 天 2 筆"
     }
   ],
-  "count": 57,
+  "count": 54,
   "items": [
     {
       "date": "未提供",
@@ -111,13 +111,73 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
       "source_url": "https://status.cloud.microsoft/",
       "source_name": "Microsoft 365 服務健康狀態 RSS",
       "ai_summary": "微軟 365 服務健康狀態新增一筆與系統管理中心有關的公告，標題未載明影響範圍與狀態。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-29",
+      "product": "AWS",
+      "category": "服務健康",
+      "title": "Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "source_url": "https://status.aws.amazon.com/",
+      "source_name": "AWS 服務健康 RSS（官方）",
+      "ai_summary": "AWS 歐洲（法蘭克福）EU-CENTRAL-1 區域的 Amazon Connect 即時指標異常已解決，服務恢復正常運作。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-29",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "AWS IoT Core 現在支援自訂網域使用 P-384 伺服器憑證，可用較高等級的橢圓曲線憑證對外提供服務。",
+      "ai_action": "使用 AWS IoT Core 自訂網域者，可改用 P-384 伺服器憑證。"
+    },
+    {
+      "date": "2026-12-28",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+      "source_url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google 表揚 Intelligent Endpoints 計畫的推廣者與合作夥伴，屬社群表揚文章，非產品功能變更。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-28",
+      "product": "AWS",
+      "category": "服務健康",
+      "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "source_url": "https://status.aws.amazon.com/",
+      "source_name": "AWS 服務健康 RSS（官方）",
+      "ai_summary": "AWS 歐洲（法蘭克福）EU-CENTRAL-1 區域的 Amazon Connect 即時指標異常已恢復，服務正常運作。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-28",
+      "product": "AWS",
+      "category": "服務健康",
+      "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "source_url": "https://status.aws.amazon.com/",
+      "source_name": "AWS 服務健康 RSS（官方）",
+      "ai_summary": "AWS 歐洲（法蘭克福）EU-CENTRAL-1 區域的 Amazon Connect 即時指標發生異常，影響該區域的即時監控數據。",
+      "ai_action": "在 EU-CENTRAL-1 使用 Amazon Connect 者，留意即時指標數據是否完整。"
+    },
+    {
+      "date": "2026-12-28",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "AWS Quick 的 Flows 自動化、研究功能、升級版代理與新網頁體驗，現在在 AWS GovCloud（美國西部）區域提供。",
       "ai_action": ""
     },
     {
@@ -202,16 +262,6 @@
     },
     {
       "date": "2026-12-24",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Claude Fable 5.2 與 Mythos 5.2 現在可在 Amazon Bedrock 使用，並支援歐盟跨區域推論。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-24",
       "product": "VMware（Broadcom）",
       "category": "產品更新",
       "title": "【2026年総括】VCF 9.1.2 / ネイティブ S3 / 耐量子暗号まで — VMware Japan Blog で振り返る次世代プライベートクラウドの進化",
@@ -231,13 +281,13 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-23",
-      "product": "AWS",
+      "date": "2026-12-24",
+      "product": "Palo Alto Networks",
       "category": "產品更新",
-      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS Systems Manager Quick Setup 再擴到另外 15 個 AWS 區域，更多地區可用快速設定功能批次套用管理設定。",
+      "title": "Seven Themes That Will Shape Cybersecurity in 2027",
+      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/seven-themes-that-will-shape-cybersecurity-in-2027/",
+      "source_name": "Palo Alto Networks Blog（官方）",
+      "ai_summary": "Palo Alto Networks 提出將影響 2027 年資安的七大主題，屬趨勢預測文章。",
       "ai_action": ""
     },
     {
@@ -382,12 +432,12 @@
     },
     {
       "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "The year in Google Cloud - 2026",
-      "source_url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 回顧 2026 年 Google Cloud 的發展，標題未載明個別更新內容。",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
       "ai_action": ""
     },
     {
@@ -398,16 +448,6 @@
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
       "ai_action": ""
     },
     {
@@ -588,76 +628,6 @@
       "source_url": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
       "source_name": "SAP News（官方新聞）",
       "ai_summary": "案例分享：Meyer Turku 導入 SAP Cloud ERP。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-15",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "The path from AI spend to AI value runs through your infrastructure",
-      "source_url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟指出，AI 支出要轉化為實際價值，關鍵在底層基礎架構。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-15",
-      "product": "Palo Alto Networks",
-      "category": "產品更新",
-      "title": "Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise",
-      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/",
-      "source_name": "Palo Alto Networks Blog（官方）",
-      "ai_summary": "Palo Alto Networks 宣布 Prisma AIRS 在澳洲推出，主打代理式企業的 AI 安全。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-15",
-      "product": "Palo Alto Networks",
-      "category": "產品更新",
-      "title": "Making AI Governance Enforceable: A 7-Step Roadmap for the Agentic Era",
-      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era/",
-      "source_name": "Palo Alto Networks Blog（官方）",
-      "ai_summary": "Palo Alto Networks 提出七步驟路線圖，讓代理式 AI 時代的 AI 治理能實際落地執行。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-14",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-      "source_url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "案例分享：CEEC 導入 SAP Cloud ERP，成為巴西首家 SAP GROW Fast 客戶。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-14",
-      "product": "Fortinet FortiGate",
-      "category": "安全公告",
-      "title": "SSHole password authentication bypass (CVE-2026-123158)",
-      "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
-      "source_name": "Fortinet PSIRT 安全公告 RSS（官方）",
-      "ai_summary": "Fortinet 公告 SSHole 漏洞（CVE-2026-123158），密碼驗證可被繞過。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-14",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "PAN-OS 已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0343）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-14",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "PAN-OS 簽章驗證不當漏洞，嚴重程度高（CVE-2026-0342）。",
       "ai_action": ""
     }
   ],
