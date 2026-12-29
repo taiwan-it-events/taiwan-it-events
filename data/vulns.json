@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 07:58:40 UTC+08:00",
+ "generated_at": "2026-12-29 12:00:26 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,10 +13,10 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，13 筆"
+   "detail": "近 7 天 CVSS≥9.0，15 筆"
   }
  ],
- "count": 43,
+ "count": 45,
  "items": [
   {
    "id": "CVE-2026-160954",
@@ -63,6 +63,52 @@
    "ai_summary": "HaloPSA（2.250.115 之前版本、beta 版 2.264.9 之前）身分驗證繞過漏洞：未登入的攻擊者把 /api/Tickets 請求偽裝成 Slack 匯入，就能以 HaloPSA 資料庫帳號執行任意 SQL，進而建立管理員 API 應用程式、重設管理員密碼、刪除工單，形同接管系統。",
    "ai_action": "升級 HaloPSA 至 2.250.115（beta 版升級至 2.264.9）或更新版本。",
    "ai_generated_at": "2026-12-29 07:58:40 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-161347",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-29",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-89",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/cdevroe/unmark/blob/2026.1/application/core/Plain_Controller.php#L256-L270",
+    "https://github.com/cdevroe/unmark/blob/2026.1/application/core/Plain_Controller.php#L352-L370",
+    "https://github.com/cdevroe/unmark/commit/ab3b5943500a26ac1a8cbb78f5942341ed5fbd7e"
+   ],
+   "ai_summary": "Unmark 書籤管理軟體（2026.2 之前版本）SQL 注入漏洞：未登入的攻擊者透過 user_token 參數注入 SQL 指令，可讀取資料庫任意內容，包括私人書籤與密碼重設權杖，並利用外洩的重設權杖接管帳號。",
+   "ai_action": "升級 Unmark 至 2026.2 或更新版本。",
+   "ai_generated_at": "2026-12-29 12:00:26 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-161356",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-29",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-288",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L379-L388",
+    "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L630-L636",
+    "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/utils/auth_method.py#L34-L37"
+   ],
+   "ai_summary": "DRYTRIX TimeTracker 工時追蹤系統（5.20.0 至 5.23.0 之前版本，且登入方式設為 SAML 時）身分驗證繞過漏洞：未登入的攻擊者只要知道有效帳號名稱（例如 admin）、不用密碼送出登入請求，就能取得未啟用雙因素驗證帳號的登入工作階段，冒充該使用者。",
+   "ai_action": "升級 DRYTRIX TimeTracker 至 5.23.0 或更新版本。",
+   "ai_generated_at": "2026-12-29 12:00:26 UTC+08:00"
   },
   {
    "id": "CVE-2026-152654",
