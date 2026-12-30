@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 12:00:20 UTC+08:00",
+ "generated_at": "2026-12-30 20:59:55 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,10 +13,10 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，22 筆"
+   "detail": "近 7 天 CVSS≥9.0，28 筆"
   }
  ],
- "count": 52,
+ "count": 58,
  "items": [
   {
    "id": "CVE-2026-161581",
@@ -40,6 +40,28 @@
    "ai_summary": "Mercury B360G（1.0.5 Build 20241220 Rel.16619）網頁管理介面授權檢查不當漏洞：設定密碼的 uhttpdSetPassword 功能授權判斷有誤，遠端攻擊者操弄 Password 參數就能未經授權變更設備密碼，進而接管設備；廠商經通報未回應，來源未列修補版本。",
    "ai_action": "",
    "ai_generated_at": "2026-12-30 12:00:20 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162399",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.8（CVSS v3.1，CRITICAL）",
+   "cvss_score": 9.8,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://access.redhat.com/security/cve/CVE-2026-162399",
+    "https://bugzilla.redhat.com/show_bug.cgi?id=2609109"
+   ],
+   "ai_summary": "resource-agents 的 redis 資源代理（在 Pacemaker 叢集中管理 Redis／Valkey 伺服器）作業系統命令注入漏洞：代理程式不安全地處理被管理伺服器的 INFO 回應，伺服器的用戶端只要能執行少數資料庫命令，就能在叢集節點上以 root 權限執行任意命令；伺服器若未設定驗證，任何能連到伺服器連接埠的人都能利用並取得 root 權限。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-30 20:59:55 UTC+08:00"
   },
   {
    "id": "CVE-2026-162000",
@@ -293,6 +315,121 @@
    "ai_summary": "Star Micronics TSP100（20261202 及以前版本）寫死憑證漏洞：Telnet 服務與網頁管理介面內建寫死的帳號密碼，遠端攻擊者可用已知憑證未經授權登入管理介面，接管印表機；利用方式已公開，廠商經通報未回應，來源未列修補版本。",
    "ai_action": "停用 TSP100 的 Telnet 與網頁管理介面，或將其限制在受信任的管理網路內。",
    "ai_generated_at": "2026-12-30 12:00:20 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162121",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-77, CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162121",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://gist.github.com/aaaakkun/0b757621a24fb677d9b4652e213dad89",
+    "https://vuldb.com/cve/CVE-2026-162121",
+    "https://vuldb.com/submit/1140130"
+   ],
+   "ai_summary": "Mercury MAC1200R（2.0_150228／2.0_161124）作業系統命令注入漏洞：/bin/ated 中未明示的函式未清理輸入，遠端攻擊者可注入並執行作業系統命令；利用方式已公開，廠商經通報未回應，來源未列修補版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-30 20:59:55 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162122",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-77, CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162122",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Axelioc/CVE/blob/main/SUCHAI/suchai-fsw/obc_system/obc_system.md",
+    "https://vuldb.com/cve/CVE-2026-162122",
+    "https://vuldb.com/submit/1140712"
+   ],
+   "ai_summary": "智利大學 SUCHAI Flight Software（3.0.0.rc-2 及以前版本）作業系統命令注入漏洞：OBC 命令處理元件 src/system/cmdOBC.c 的 obc_system 函式未清理輸入，遠端攻擊者可注入並執行作業系統命令；利用方式已公開，廠商經通報未回應，來源未列修補版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-30 20:59:55 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162124",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-77, CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162124",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Axelioc/CVE/blob/main/SUCHAI/suchai-fsw/tm_merge_file/tm_merge_file.md",
+    "https://vuldb.com/cve/CVE-2026-162124",
+    "https://vuldb.com/submit/1140880"
+   ],
+   "ai_summary": "智利大學 SUCHAI Flight Software（3.0.0.rc-2 及以前版本）作業系統命令注入漏洞：src/system/cmdTM.c 的 tm_merge_file 函式未清理 file_name 參數，遠端攻擊者操弄該參數即可注入並執行作業系統命令；利用方式已公開，廠商經通報未回應，來源未列修補版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-30 20:59:55 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162129",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-119, CWE-121",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162129",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://gist.github.com/yerodin/ce99cc7a235ff86a94b0c57bbaf475ea",
+    "https://vuldb.com/cve/CVE-2026-162129",
+    "https://vuldb.com/submit/1141476"
+   ],
+   "ai_summary": "Vantiva SBG10（9.1.103AA72）堆疊緩衝區溢位漏洞：CM Web UI 憑證處理元件 libarris_web.so 的 cmWEB_ValidCredential 函式未妥善處理 credential 參數，遠端攻擊者操弄該參數可造成堆疊溢位；利用方式已公開。廠商說明此 SURFboard 設備已停止支援與生產、不再提供安全或韌體更新。",
+   "ai_action": "將 SBG10 更換為仍受支援的產品（廠商建議；此設備已無修補更新）。",
+   "ai_generated_at": "2026-12-30 20:59:55 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162432",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-288",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162432",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/projectnessie/nessie/blob/nessie-0.110.1/servers/quarkus-authn/src/main/java/org/projectnessie/server/authn/NessieAuthMechanism.java#L113-L123",
+    "https://github.com/projectnessie/nessie/blob/nessie-0.110.1/servers/quarkus-server/src/main/resources/application.properties#L341-L346",
+    "https://github.com/projectnessie/nessie/commit/ceac701d40fc18cc1beca18fa1a37b66b0c4f602"
+   ],
+   "ai_summary": "Nessie（0.110.2 之前版本）身分驗證繞過漏洞：NessieAuthMechanism.authenticate() 的 checkPath() 以未正規化的原始請求路徑比對匿名路徑，未登入的遠端攻擊者用 /nessie-openapi 等匿名開頭加上點段（dot segments）的路徑，就能存取受保護的 Nessie REST API 端點。",
+   "ai_action": "升級 Nessie 至 0.110.2 或更新版本。",
+   "ai_generated_at": "2026-12-30 20:59:55 UTC+08:00"
   },
   {
    "id": "CVE-2026-160954",
