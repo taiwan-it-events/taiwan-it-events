@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 08:29:40 UTC+08:00",
+  "generated_at": "2026-12-30 08:28:27 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,23 +7,11 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 22 筆，移除 7 筆（過期/無法核實）"
+      "detail": "收錄 24 筆，移除 8 筆（過期/無法核實）"
     }
   ],
-  "count": 22,
+  "count": 24,
   "items": [
-    {
-      "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
-      "theme": "AI 基本法施行後，法律、公共政策與資訊科技跨領域合作對企業經營與技術創新的影響",
-      "date": "2026-12-29 12:00–14:00",
-      "date_iso": "2026-12-29",
-      "location": "線上（報名完成後另行通知）",
-      "category": "AI 治理",
-      "fee": "未提供",
-      "link": "https://forms.gle/t2MgpBp66WtdPvcD6",
-      "source_url": "https://news.stust.edu.tw/id/96838",
-      "source_name": "南臺科技大學轉知國立臺北大學講座公告"
-    },
     {
       "name": "資安鑑識課程－系列Ⅰ初級課程：網路威脅解密與智慧情資蒐集實戰：從社交工程到人工智慧（台灣 E 化資安分析管理協會）",
       "theme": "資安鑑識入門：網路威脅解密、智慧情資蒐集、社交工程與 AI",
@@ -95,6 +83,18 @@
       "link": "https://www.digitimes.com.tw/seminar/Avnet_20270108/",
       "source_url": "https://www.digitimes.com.tw/seminar/Avnet_20270108/",
       "source_name": "DIGITIMES 活動頁（Avnet 與 Nordic Semiconductor 主辦）"
+    },
+    {
+      "name": "資安鑑識課程－系列Ⅰ初級課程：物聯網資訊安全與雲端模擬實作（台灣 E 化資安分析管理協會）",
+      "theme": "物聯網資訊安全與雲端模擬實作，講座賀盛志；完成課程發給研習證書",
+      "date": "2027-01-08（時間未載明；報名至 2027-01-04）",
+      "date_iso": "2027-01-08",
+      "location": "線上（影音直播研習課程）",
+      "category": "資訊安全",
+      "fee": "會員 NT$800／非會員 NT$1,000",
+      "link": "https://forms.gle/dX1XnhZHKzQbTMiq5",
+      "source_url": "https://news.scu.edu.tw/news/396697",
+      "source_name": "東吳大學轉知台灣 E 化資安分析管理協會公告"
     },
     {
       "name": "2026 AIAA 台灣人工智慧應用發展協會年度論壇「信任 AI：從原則到落地」",
@@ -229,6 +229,18 @@
       "source_name": "ACAMS 官方活動頁"
     },
     {
+      "name": "【三萬元打造中小企業資安防線】極限預算配置與政府免費資源落地工作坊",
+      "theme": "中小企業資安採購地雷與風險投資優先順序，0 元／3 萬元／5 萬元分級防護菜單，TWCERT/CC 免費情資、政府健檢與電信免費資安體驗資源；講師許宏恩",
+      "date": "2027-01-20 13:30–16:30",
+      "date_iso": "2027-01-20",
+      "location": "實體：財團法人台中世界貿易中心（臺中市西屯區天保街 60 號）",
+      "category": "資訊安全",
+      "fee": "NT$2,100（2026-12-31 前報名繳費早鳥 NT$1,800；同企業 3 人以上每人 NT$1,700）",
+      "link": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180002",
+      "source_url": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180002",
+      "source_name": "中小企業網路大學校課程頁（財團法人台中世界貿易中心）"
+    },
+    {
       "name": "2027 企業資安趨勢論壇（CIO Taiwan／CISO 資安學院）",
       "theme": "以《2027 CISO Insight》調查為基礎，談企業資安成熟度、AI 軟體供應鏈防禦、數位信任與治理、台灣數位韌性；對象為 CEO、CIO、CISO 等高階與資安決策主管",
       "date": "2027-01-21 09:00–16:30（08:30 開放入場）",
@@ -275,6 +287,18 @@
       "link": "https://money.udn.com/money/story/5639/9945332",
       "source_url": "https://money.udn.com/money/story/5639/9945332",
       "source_name": "經濟日報商情報導"
+    },
+    {
+      "name": "【一人網管 × AI 聯防】用免費工具與 AI 打造 24 小時自動巡檢小隊工作坊",
+      "theme": "用免費 EASM 外部攻擊面工具做企業外網體檢，盤點台灣官方與電信免費資安資源，資料去識別化後用 AI 判讀異常登入與錯誤日誌；講師許宏恩",
+      "date": "2027-01-27 13:30–16:30",
+      "date_iso": "2027-01-27",
+      "location": "實體：財團法人台中世界貿易中心（臺中市西屯區天保街 60 號）；請自備筆記型電腦",
+      "category": "資訊安全／AI",
+      "fee": "NT$2,100（2026-12-31 前報名繳費早鳥 NT$1,800；同企業 3 人以上每人 NT$1,700）",
+      "link": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180003",
+      "source_url": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180003",
+      "source_name": "中小企業網路大學校課程頁（財團法人台中世界貿易中心）"
     }
   ],
   "dropped": [
@@ -304,6 +328,10 @@
     },
     {
       "name": "Grok Bot Meetup Taipei",
+      "reason": "已過期"
+    },
+    {
+      "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
       "reason": "已過期"
     }
   ]

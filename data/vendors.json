@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 08:27:06 UTC+08:00",
+  "generated_at": "2026-12-30 08:27:11 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,7 +7,7 @@
       "id": "sap-news",
       "name": "SAP｜SAP News（官方新聞）",
       "status": "ok",
-      "detail": "近 14 天 7 筆"
+      "detail": "近 14 天 5 筆"
     },
     {
       "id": "m365-health",
@@ -49,7 +49,7 @@
       "id": "aws-health",
       "name": "AWS｜AWS 服務健康 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 4 筆"
+      "detail": "近 14 天 0 筆"
     },
     {
       "id": "aws-whats-new",
@@ -79,7 +79,7 @@
       "id": "paloalto-advisories",
       "name": "Palo Alto Networks｜Palo Alto Networks 安全公告 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 7 筆"
+      "detail": "近 14 天 6 筆"
     },
     {
       "id": "paloalto-blog",
@@ -88,7 +88,7 @@
       "detail": "近 14 天 2 筆"
     }
   ],
-  "count": 54,
+  "count": 48,
   "items": [
     {
       "date": "未提供",
@@ -111,7 +111,7 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
@@ -121,14 +121,34 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "product": "AWS",
-      "category": "服務健康",
-      "title": "Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
-      "source_url": "https://status.aws.amazon.com/",
-      "source_name": "AWS 服務健康 RSS（官方）",
-      "ai_summary": "AWS 歐洲（法蘭克福）EU-CENTRAL-1 區域的 Amazon Connect 即時指標異常已解決，服務恢復正常運作。",
-      "ai_action": ""
+      "category": "產品更新",
+      "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon EC2 的 Allowed AMIs 現在可依 AWS Organizations 組織或組織單位（OU）放行映像檔：新建立的 AMI 會標上所屬帳號的組織路徑，管理者可用一份設定管控整個組織或 OU 的 AMI 來源，不必逐一維護帳號清單；所有 AWS 區域可用，無額外費用。",
+      "ai_action": "用 EC2 Allowed AMIs 做映像檔治理者，可開啟組織路徑標記，改以組織／OU 為單位放行。"
+    },
+    {
+      "date": "2026-12-30",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon Connect Customer 現在可針對個別客服人員停用通話後處理（ACW）時間，通話一結束就直接接下一通；也可讓客服在需要整理筆記時手動要求 ACW 並設定逾時，管理者可依通路與角色分別設定。",
+      "ai_action": "客服中心管理者可依客服工作型態，在 Amazon Connect 逐人調整 ACW 設定。"
+    },
+    {
+      "date": "2026-12-30",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon RDS Blue/Green 部署現在可在綠色環境使用與藍色環境不同的 KMS 金鑰加密，能把未加密資料庫改為加密，或更換既有加密金鑰，透過複寫同步後切換、停機時間極短，不必再用快照還原；支援 Aurora MySQL／PostgreSQL 相容版與 RDS for MySQL、PostgreSQL、MariaDB，所有區域可用。",
+      "ai_action": "需要更換 RDS 資料庫加密金鑰或補上加密者，可用 Blue/Green 部署切換，減少停機。"
     },
     {
       "date": "2026-12-29",
@@ -149,26 +169,6 @@
       "source_name": "Google Cloud Blog（官方）",
       "ai_summary": "Google 表揚 Intelligent Endpoints 計畫的推廣者與合作夥伴，屬社群表揚文章，非產品功能變更。",
       "ai_action": ""
-    },
-    {
-      "date": "2026-12-28",
-      "product": "AWS",
-      "category": "服務健康",
-      "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
-      "source_url": "https://status.aws.amazon.com/",
-      "source_name": "AWS 服務健康 RSS（官方）",
-      "ai_summary": "AWS 歐洲（法蘭克福）EU-CENTRAL-1 區域的 Amazon Connect 即時指標異常已恢復，服務正常運作。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-28",
-      "product": "AWS",
-      "category": "服務健康",
-      "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
-      "source_url": "https://status.aws.amazon.com/",
-      "source_name": "AWS 服務健康 RSS（官方）",
-      "ai_summary": "AWS 歐洲（法蘭克福）EU-CENTRAL-1 區域的 Amazon Connect 即時指標發生異常，影響該區域的即時監控數據。",
-      "ai_action": "在 EU-CENTRAL-1 使用 Amazon Connect 者，留意即時指標數據是否完整。"
     },
     {
       "date": "2026-12-28",
@@ -232,36 +232,6 @@
     },
     {
       "date": "2026-12-24",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon Aurora 現在支援 PostgreSQL 18.7、17.12、16.16、15.20 與 14.25 等新版本，使用 Aurora PostgreSQL 的資料庫可升級到對應版本。",
-      "ai_action": "使用 Aurora PostgreSQL 者，可安排升級到對應的新次要版本。"
-    },
-    {
-      "date": "2026-12-24",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon EC2 M9g instances are now available in additional regions",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon EC2 M9g 執行個體擴大到更多區域上架，更多地區可直接開這種規格的虛擬主機。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-24",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon EC2 C9g instances are now available in additional regions",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon EC2 C9g 執行個體擴大到更多區域上架，更多地區可直接開這種規格的虛擬主機。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-24",
       "product": "VMware（Broadcom）",
       "category": "產品更新",
       "title": "【2026年総括】VCF 9.1.2 / ネイティブ S3 / 耐量子暗号まで — VMware Japan Blog で振り返る次世代プライベートクラウドの進化",
@@ -294,20 +264,20 @@
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
       "date": "2026-12-23",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-111497",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Palo Alto Networks 公布 PHP 重大漏洞 CVE-2026-109618、CVE-2026-109619 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
+      "ai_summary": "Palo Alto Networks 公布 Brotli 漏洞 CVE-2026-111497 對其產品的影響評估，嚴重程度標示為重大（CRITICAL）；受影響產品與修復版本以該公告頁為準。",
       "ai_action": "到公告頁核對受影響產品與修復版本，有在用受影響產品就升級到修復版本。"
     },
     {
@@ -324,20 +294,20 @@
       "date": "2026-12-22",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "source_url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "source_url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
       "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google Cloud 資安長分享 2026 年學到的 3 個雲端資安經驗，屬觀點文章而非產品變更。",
+      "ai_summary": "Google 彙整 12 月 AI 基礎架構與編排的新進展，標題未載明具體產品變更。",
       "ai_action": ""
     },
     {
       "date": "2026-12-22",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "What’s new in AI infrastructure and orchestration in December",
-      "source_url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "source_url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
       "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 彙整 12 月 AI 基礎架構與編排的新進展，標題未載明具體產品變更。",
+      "ai_summary": "Google Cloud 資安長分享 2026 年學到的 3 個雲端資安經驗，屬觀點文章而非產品變更。",
       "ai_action": ""
     },
     {
@@ -414,16 +384,6 @@
       "date": "2026-12-19",
       "product": "Google Cloud (GCP)",
       "category": "產品更新",
-      "title": "What’s new with Google Cloud",
-      "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google Cloud 最新消息彙整，標題未載明個別更新內容。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
       "title": "88+ top gen AI how-to guides for enterprise",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "source_name": "Google Cloud Blog（官方）",
@@ -432,12 +392,12 @@
     },
     {
       "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
+      "product": "Google Cloud (GCP)",
+      "category": "產品更新",
+      "title": "What’s new with Google Cloud",
+      "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "source_name": "Google Cloud Blog（官方）",
+      "ai_summary": "Google Cloud 最新消息彙整，標題未載明個別更新內容。",
       "ai_action": ""
     },
     {
@@ -448,6 +408,16 @@
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
       "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
+      "ai_action": ""
+    },
+    {
+      "date": "2026-12-19",
+      "product": "Palo Alto Networks",
+      "category": "安全公告",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
+      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
       "ai_action": ""
     },
     {
@@ -593,41 +563,11 @@
     {
       "date": "2026-12-16",
       "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0337",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 PSM 元件有漏洞，部署紀錄可能洩漏敏感資訊，嚴重程度中級（CVE-2026-0337）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-16",
-      "product": "Palo Alto Networks",
       "category": "產品更新",
       "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
       "source_url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
       "source_name": "Palo Alto Networks Blog（官方）",
       "ai_summary": "Palo Alto Networks 提供防禦者指南，說明如何加速組織轉向後量子密碼。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-15",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "The Most Expensive Holiday Gift Is the One Nobody Wants",
-      "source_url": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "SAP 的節慶主題文章，標題未載明具體產品或功能變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-15",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "Meyer Turku Sets Course for SAP Cloud ERP",
-      "source_url": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "案例分享：Meyer Turku 導入 SAP Cloud ERP。",
       "ai_action": ""
     }
   ],
