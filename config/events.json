@@ -318,6 +318,39 @@
       "source_name": "DIGITIMES 活動頁（Avnet 與 Nordic Semiconductor 主辦）",
       "source_url": "https://www.digitimes.com.tw/seminar/Avnet_20270108/",
       "theme": "次世代無線終端設計：Axon NPU 邊緣 AI 推論、藍牙 Channel Sounding 精準測距與高吞吐傳輸、歐盟網路韌性法案（CE CRA）資安合規、PMIC 超低功耗電源管理"
+    },
+    {
+      "category": "資訊安全",
+      "date": "2027-01-08（時間未載明；報名至 2027-01-04）",
+      "fee": "會員 NT$800／非會員 NT$1,000",
+      "link": "https://forms.gle/dX1XnhZHKzQbTMiq5",
+      "location": "線上（影音直播研習課程）",
+      "name": "資安鑑識課程－系列Ⅰ初級課程：物聯網資訊安全與雲端模擬實作（台灣 E 化資安分析管理協會）",
+      "source_name": "東吳大學轉知台灣 E 化資安分析管理協會公告",
+      "source_url": "https://news.scu.edu.tw/news/396697",
+      "theme": "物聯網資訊安全與雲端模擬實作，講座賀盛志；完成課程發給研習證書"
+    },
+    {
+      "category": "資訊安全",
+      "date": "2027-01-20 13:30–16:30",
+      "fee": "NT$2,100（2026-12-31 前報名繳費早鳥 NT$1,800；同企業 3 人以上每人 NT$1,700）",
+      "link": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180002",
+      "location": "實體：財團法人台中世界貿易中心（臺中市西屯區天保街 60 號）",
+      "name": "【三萬元打造中小企業資安防線】極限預算配置與政府免費資源落地工作坊",
+      "source_name": "中小企業網路大學校課程頁（財團法人台中世界貿易中心）",
+      "source_url": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180002",
+      "theme": "中小企業資安採購地雷與風險投資優先順序，0 元／3 萬元／5 萬元分級防護菜單，TWCERT/CC 免費情資、政府健檢與電信免費資安體驗資源；講師許宏恩"
+    },
+    {
+      "category": "資訊安全／AI",
+      "date": "2027-01-27 13:30–16:30",
+      "fee": "NT$2,100（2026-12-31 前報名繳費早鳥 NT$1,800；同企業 3 人以上每人 NT$1,700）",
+      "link": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180003",
+      "location": "實體：財團法人台中世界貿易中心（臺中市西屯區天保街 60 號）；請自備筆記型電腦",
+      "name": "【一人網管 × AI 聯防】用免費工具與 AI 打造 24 小時自動巡檢小隊工作坊",
+      "source_name": "中小企業網路大學校課程頁（財團法人台中世界貿易中心）",
+      "source_url": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180003",
+      "theme": "用免費 EASM 外部攻擊面工具做企業外網體檢，盤點台灣官方與電信免費資安資源，資料去識別化後用 AI 判讀異常登入與錯誤日誌；講師許宏恩"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
