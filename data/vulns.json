@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 07:58:09 UTC+08:00",
+ "generated_at": "2026-12-30 12:00:20 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,11 +13,34 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，19 筆"
+   "detail": "近 7 天 CVSS≥9.0，22 筆"
   }
  ],
- "count": 49,
+ "count": 52,
  "items": [
+  {
+   "id": "CVE-2026-161581",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "10.0（CVSS v4.0，CRITICAL）",
+   "cvss_score": 10.0,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-285, CWE-863",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/xiaobai718-ab/CVE-2026-161581",
+    "https://vuldb.com/cve/CVE-2026-161581",
+    "https://vuldb.com/submit/1131084"
+   ],
+   "ai_summary": "Mercury B360G（1.0.5 Build 20241220 Rel.16619）網頁管理介面授權檢查不當漏洞：設定密碼的 uhttpdSetPassword 功能授權判斷有誤，遠端攻擊者操弄 Password 參數就能未經授權變更設備密碼，進而接管設備；廠商經通報未回應，來源未列修補版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-30 12:00:20 UTC+08:00"
+  },
   {
    "id": "CVE-2026-162000",
    "kind": "CVE（NVD）",
@@ -224,6 +247,52 @@
    "ai_summary": "TRENDnet TEW-673GRU（1.00B40）HNAP 處理程式缺少授權檢查漏洞：遠端攻擊者可未經授權存取，相關利用方式已公開；該機型自 2012 年起已停產停支援，廠商表示無法查核也無修補計畫。",
    "ai_action": "停用並汰換 TRENDnet TEW-673GRU，該機型已停產停支援且無修補。",
    "ai_generated_at": "2026-12-30 07:58:09 UTC+08:00"
+  },
+  {
+   "id": "CVE-2023-54432",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-1394",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/Dockerfile#L54-L57",
+    "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/controllers/user.php#L240-L268",
+    "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/libraries/service/Utility/TOTP.php#L7-L21"
+   ],
+   "ai_summary": "PGYER CodeFever（commit 21078db 之前版本）密碼重設驗證碼可預測漏洞：重設碼以預設鹽值衍生的 TOTP 計算，未登入的攻擊者只要知道帳號信箱，就能在離線算出有效重設碼、重設密碼，進而接管一般或管理員帳號。",
+   "ai_action": "升級 CodeFever 至 commit 21078db 或之後的版本。",
+   "ai_generated_at": "2026-12-30 12:00:20 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-161538",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-30",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-259, CWE-798",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/DavCloudz/cve/blob/main/Star%20Micronics/TSP100-default-credentials.md",
+    "https://vuldb.com/cve/CVE-2026-161538",
+    "https://vuldb.com/submit/1130813"
+   ],
+   "ai_summary": "Star Micronics TSP100（20261202 及以前版本）寫死憑證漏洞：Telnet 服務與網頁管理介面內建寫死的帳號密碼，遠端攻擊者可用已知憑證未經授權登入管理介面，接管印表機；利用方式已公開，廠商經通報未回應，來源未列修補版本。",
+   "ai_action": "停用 TSP100 的 Telnet 與網頁管理介面，或將其限制在受信任的管理網路內。",
+   "ai_generated_at": "2026-12-30 12:00:20 UTC+08:00"
   },
   {
    "id": "CVE-2026-160954",
