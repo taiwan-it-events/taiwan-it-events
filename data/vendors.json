@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 08:27:11 UTC+08:00",
+  "generated_at": "2026-12-31 08:27:08 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,7 +7,7 @@
       "id": "sap-news",
       "name": "SAP｜SAP News（官方新聞）",
       "status": "ok",
-      "detail": "近 14 天 5 筆"
+      "detail": "近 14 天 4 筆"
     },
     {
       "id": "m365-health",
@@ -31,7 +31,7 @@
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 4 筆"
+      "detail": "近 14 天 3 筆"
     },
     {
       "id": "gcp-incidents",
@@ -61,7 +61,7 @@
       "id": "vmware-blog",
       "name": "VMware（Broadcom）｜VMware Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 10 筆"
+      "detail": "近 14 天 9 筆"
     },
     {
       "id": "omnissa-blog",
@@ -85,10 +85,10 @@
       "id": "paloalto-blog",
       "name": "Palo Alto Networks｜Palo Alto Networks Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 2 筆"
+      "detail": "近 14 天 1 筆"
     }
   ],
-  "count": 48,
+  "count": 44,
   "items": [
     {
       "date": "未提供",
@@ -111,7 +111,7 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
@@ -139,6 +139,16 @@
       "source_name": "AWS What's New RSS（官方）",
       "ai_summary": "Amazon Connect Customer 現在可針對個別客服人員停用通話後處理（ACW）時間，通話一結束就直接接下一通；也可讓客服在需要整理筆記時手動要求 ACW 並設定逾時，管理者可依通路與角色分別設定。",
       "ai_action": "客服中心管理者可依客服工作型態，在 Amazon Connect 逐人調整 ACW 設定。"
+    },
+    {
+      "date": "2026-12-30",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon WorkSpaces Personal 現在支援 IAM 角色，工作區可透過 IAM 角色取得權限。",
+      "ai_action": "使用 WorkSpaces Personal 者，可改用 IAM 角色授權工作區存取。"
     },
     {
       "date": "2026-12-30",
@@ -219,16 +229,6 @@
       "source_name": "AWS What's New RSS（官方）",
       "ai_summary": "AWS WorkSpaces 自帶授權（BYOL）版本現在可原地升級，不必重建工作區即可升級。",
       "ai_action": "使用 BYOL WorkSpaces 者，可評估原地升級，免重建工作區。"
-    },
-    {
-      "date": "2026-12-24",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "New AWS experience now places builders in four additional AWS Regions",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS 新版使用體驗再擴到另外四個 AWS 區域，更多地區的用戶會看到新版介面。",
-      "ai_action": ""
     },
     {
       "date": "2026-12-24",
@@ -512,16 +512,6 @@
     },
     {
       "date": "2026-12-17",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
-      "source_url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明與 Intel 如何在各層建立可驗證的主權與信任機制。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-17",
       "product": "VMware（Broadcom）",
       "category": "產品更新",
       "title": "Tanzu GemFire Expands Polyglot Connectivity, AI Agent Integration, and Incident Visibility",
@@ -538,36 +528,6 @@
       "source_url": "https://blogs.vmware.com/vmware-japan/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html",
       "source_name": "VMware Blog（官方）",
       "ai_summary": "VMware 說明如何用 vDefend 與 Avi 因應後量子密碼轉換的迫切需求。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-17",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "Getting Started with AI infrastructure quickstart in VCF",
-      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started/",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "VMware 說明在 VCF 上用 AI 基礎架構快速入門套件起步的做法。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-16",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
-      "source_url": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "案例分享：Enercon 用企業服務管理改善人資服務交付的歷程。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-16",
-      "product": "Palo Alto Networks",
-      "category": "產品更新",
-      "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
-      "source_url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
-      "source_name": "Palo Alto Networks Blog（官方）",
-      "ai_summary": "Palo Alto Networks 提供防禦者指南，說明如何加速組織轉向後量子密碼。",
       "ai_action": ""
     }
   ],

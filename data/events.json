@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 08:28:27 UTC+08:00",
+  "generated_at": "2026-12-31 08:28:36 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,47 +7,11 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 24 筆，移除 8 筆（過期/無法核實）"
+      "detail": "收錄 22 筆，移除 11 筆（過期/無法核實）"
     }
   ],
-  "count": 24,
+  "count": 22,
   "items": [
-    {
-      "name": "資安鑑識課程－系列Ⅰ初級課程：網路威脅解密與智慧情資蒐集實戰：從社交工程到人工智慧（台灣 E 化資安分析管理協會）",
-      "theme": "資安鑑識入門：網路威脅解密、智慧情資蒐集、社交工程與 AI",
-      "date": "2026-12-30",
-      "date_iso": "2026-12-30",
-      "location": "線上課程",
-      "category": "資訊安全",
-      "fee": "會員 NT$800／非會員 NT$1,000（12/23 前報名）",
-      "link": "https://forms.gle/98ECdhumwLQXfhij8",
-      "source_url": "https://lis.stust.edu.tw/tc/news/1-96974-n",
-      "source_name": "南臺科技大學圖書暨資訊處轉知公告"
-    },
-    {
-      "name": "Taipei | Claude Meetup Year End Party（Claude 社群年終聚會）",
-      "theme": "Claude Code 開發者社群年終聚會，跨年專題不限題目，分享用 Claude 做視覺特效或互動小遊戲等作品",
-      "date": "2026-12-30 18:30–21:30",
-      "date_iso": "2026-12-30",
-      "location": "實體：AWS 台北辦公室（微風南山 12 樓，台北市信義區松仁路 100 號 12 樓）",
-      "category": "AI",
-      "fee": "免費（一般票已額滿）",
-      "link": "https://luma.com/claude-u287?utm_source=foundercal&utm_medium=referral&utm_campaign=taipei",
-      "source_url": "https://luma.com/claude-u287?utm_source=foundercal&utm_medium=referral&utm_campaign=taipei",
-      "source_name": "Luma 活動頁"
-    },
-    {
-      "name": "企業導入 AI，專案管理有什麼不同？AI 專案管理圓桌交流論壇（長宏專案 × 台灣敏捷部落 TAT）",
-      "theme": "AI 專案與傳統專案的差異、企業導入 AI 的資料準備與模型風險、跨部門協作與 CPMAI 管理觀念，四位 CPMAI 認證者分享",
-      "date": "2026-12-30 20:30–22:00",
-      "date_iso": "2026-12-30",
-      "location": "線上（免費線上論壇，報名後取得登入網址）",
-      "category": "AI／數位轉型",
-      "fee": "免費",
-      "link": "https://forms.gle/6X8AnCMUByAjq2bBA",
-      "source_url": "https://www.pm-abc.com.tw/News/News_Content?News_id=2393&p=1",
-      "source_name": "長宏專案活動公告"
-    },
     {
       "name": "「AI 落地・應用啟航」AI 算力應用展示會",
       "theme": "政府算力支持的 AI 產品化成果展示（30 組業者、10 組亮點發表）與產業／投資媒合，涵蓋醫療、製造、金融、零售、教育、防救災",
@@ -289,6 +253,18 @@
       "source_name": "經濟日報商情報導"
     },
     {
+      "name": "AI 時代的企業風險現場系列｜第一場 2027 EP.01：公司多了一批 AI 同事，誰知道它們在做什麼？（易璽科技）",
+      "theme": "Shadow AI 與 AI Agent 可視性：盤點公司 AI 使用與存取行為（Read、Change、Send），把核准清單轉成受管瀏覽器可執行政策；講師 Alson Tsai",
+      "date": "2027-01-22 14:00–14:45",
+      "date_iso": "2027-01-22",
+      "location": "線上研討會（Zoom）",
+      "category": "資訊安全／AI",
+      "fee": "免費（需預先報名，審核通過後發送觀看連結）",
+      "link": "https://www.ecnetworker.com/2026/12/30/%e7%b6%b2%e8%b7%af%e7%a0%94%e8%a8%8e%e6%9c%83-ai-%e6%99%82%e4%bb%a3%e7%9a%84%e4%bc%81%e6%a5%ad%e9%a2%a8%e9%9a%aa%e7%8f%be%e5%a0%b4%e7%b3%bb%e5%88%97%ef%bd%9c%e7%ac%ac%e4%b8%80%e5%a0%b4%ef%bd%9c2027/",
+      "source_url": "https://www.ecnetworker.com/2026/12/30/%e7%b6%b2%e8%b7%af%e7%a0%94%e8%a8%8e%e6%9c%83-ai-%e6%99%82%e4%bb%a3%e7%9a%84%e4%bc%81%e6%a5%ad%e9%a2%a8%e9%9a%aa%e7%8f%be%e5%a0%b4%e7%b3%bb%e5%88%97%ef%bd%9c%e7%ac%ac%e4%b8%80%e5%a0%b4%ef%bd%9c2027/",
+      "source_name": "易璽科技 ECNETWORKER 活動頁"
+    },
+    {
       "name": "【一人網管 × AI 聯防】用免費工具與 AI 打造 24 小時自動巡檢小隊工作坊",
       "theme": "用免費 EASM 外部攻擊面工具做企業外網體檢，盤點台灣官方與電信免費資安資源，資料去識別化後用 AI 判讀異常登入與錯誤日誌；講師許宏恩",
       "date": "2027-01-27 13:30–16:30",
@@ -332,6 +308,18 @@
     },
     {
       "name": "2026 產學合作線上講座：AI 基本法上路後，政府、企業與學界的合作新契機（國立臺北大學）",
+      "reason": "已過期"
+    },
+    {
+      "name": "資安鑑識課程－系列Ⅰ初級課程：網路威脅解密與智慧情資蒐集實戰：從社交工程到人工智慧（台灣 E 化資安分析管理協會）",
+      "reason": "已過期"
+    },
+    {
+      "name": "Taipei | Claude Meetup Year End Party（Claude 社群年終聚會）",
+      "reason": "已過期"
+    },
+    {
+      "name": "企業導入 AI，專案管理有什麼不同？AI 專案管理圓桌交流論壇（長宏專案 × 台灣敏捷部落 TAT）",
       "reason": "已過期"
     }
   ]
