@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 07:58:18 UTC+08:00",
+ "generated_at": "2026-12-31 12:03:02 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,10 +13,10 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，14 筆"
+   "detail": "近 7 天 CVSS≥9.0，20 筆"
   }
  ],
- "count": 43,
+ "count": 49,
  "items": [
   {
    "id": "CVE-2026-162566",
@@ -109,6 +109,144 @@
    "ai_summary": "Robustel M1200（韌體 5.3.7 之前版本）作業系統命令注入漏洞：/weblogin 端點在帳號驗證失敗時，把未驗證的 username 參數直接拼進以 root 執行的命令，未登入的遠端攻擊者在帳號欄塞入 $(...) 命令替換，就能在 root 權限的 nginx 程序中執行任意指令、接管設備。",
    "ai_action": "升級 Robustel M1200 韌體至 5.3.7 或更新版本。",
    "ai_generated_at": "2026-12-31 07:58:18 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162819",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-749",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162819",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/BaaRai/ARTEX/commit/64b5e5dee50bf027015aaad75b4380ca17df086b",
+    "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3",
+    "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-gm49-hfpg-94jq"
+   ],
+   "ai_summary": "BaaRai ARTEX 0.7.2 沙箱逃逸漏洞：共用瀏覽器的 Playwright MCP 工具沒有過濾，攻擊者控制的目標內容可用提示注入誘使代理呼叫 browser_run_code_unsafe、browser_file_upload 或 browser_drop，在面板程序中執行伺服器端 JavaScript，存取其他任務的工作區、瀏覽器設定檔與稽核資料。",
+   "ai_action": "升級 ARTEX 至 0.7.3 或更新版本。",
+   "ai_generated_at": "2026-12-31 12:03:02 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162826",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-73",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162826",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/BaaRai/ARTEX/commit/ff4c32097aa87881b6e71fc947f429dbf93e2af7",
+    "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3",
+    "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-pvm4-cqq9-43gf"
+   ],
+   "ai_summary": "BaaRai ARTEX 0.7.2 遠端程式碼執行漏洞：sandboxCheckBrowserInput 只檢查 URL 參數、忽略共用瀏覽器 MCP 工具的 filename 參數，惡意掃描頁面可誘使代理用 browser_network_request 把攻擊者內容寫進面板，植入 Chromium 會載入的 PKCS#11 模組，以執行者權限執行程式碼。",
+   "ai_action": "升級 ARTEX 至 0.7.3 或更新版本。",
+   "ai_generated_at": "2026-12-31 12:03:02 UTC+08:00"
+  },
+  {
+   "id": "CVE-2022-51038",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-321",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51038",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/Startup.cs#L219-L245",
+    "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/Startup.cs#L353-L366",
+    "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/appsettings.json#L61-L69"
+   ],
+   "ai_summary": "Virto Commerce Platform（3.0.0 至 3.216.0 之前版本）身分驗證繞過漏洞：JWT 存取權杖用寫死的簽章金鑰 virtocommerce.pfx，未登入的攻擊者可自行簽出帶 __administrator 角色的權杖，透過平台 API 列出帳號並建立管理員帳號。",
+   "ai_action": "升級 Virto Commerce Platform 至 3.216.0 或更新版本。",
+   "ai_generated_at": "2026-12-31 12:03:02 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162879",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-22",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162879",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/polterguy/magic/blob/v23.5.18/backend/files/system/openai/download-pdf.get.hl#L12-L28",
+    "https://github.com/polterguy/magic/blob/v23.5.18/backend/files/system/openai/download-txt.get.hl#L12-L28",
+    "https://github.com/polterguy/magic/commit/a2e07fae642229cc8582c0cd41f66ff4d03fb455"
+   ],
+   "ai_summary": "Magic（23.5.19 之前版本）路徑穿越漏洞：未驗證的 download-pdf 與 download-txt 端點未擋 ../，攻擊者在 file 參數塞入 ../ 就能讀取 files/ 根目錄下任意檔案，包括 files/config/appsettings.json 內的 magic:auth:secret 簽章金鑰，進而偽造 root JWT，透過 evaluator 端點執行 Hyperlambda 程式碼。",
+   "ai_action": "升級 Magic 至 23.5.19 或更新版本。",
+   "ai_generated_at": "2026-12-31 12:03:02 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162891",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-287",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162891",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/LibreChat-AI/LibreChat/blob/v0.8.9/api/strategies/discordStrategy.js#L15-L22",
+    "https://github.com/LibreChat-AI/LibreChat/blob/v0.8.9/api/strategies/socialLogin.js#L55-L91",
+    "https://github.com/LibreChat-AI/LibreChat/blob/v0.8.9/packages/api/src/auth/openid.ts#L270-L307"
+   ],
+   "ai_summary": "LibreChat（0.9.0 之前版本）身分驗證繞過漏洞：Discord 或 OpenID 登入時接受未驗證的供應商信箱，未登入的攻擊者把受害者信箱未驗證地設在自己的 Discord 或 OpenID 帳號上，就能冒充他人登入，劫持以 Discord 註冊或未綁定的預建 OpenID 帳號（包括管理員），並繞過 registration.allowedDomains 限制。",
+   "ai_action": "升級 LibreChat 至 0.9.0 或更新版本。",
+   "ai_generated_at": "2026-12-31 12:03:02 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162896",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-180",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162896",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/oauthproxy.go#L598-L616",
+    "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/pkg/requests/util/util.go#L51-L61",
+    "https://github.com/oauth2-proxy/oauth2-proxy/commit/bea3f04bf87b93f5354f392fe2216a88e6031350"
+   ],
+   "ai_summary": "OAuth2 Proxy（7.5.1 至 7.15.5 之前版本）身分驗證繞過漏洞：isAllowedPath() 與 GetRequestPath() 對免驗證路徑的解讀不一致，未登入的攻擊者送出含編碼點段、開頭雙斜線或 servlet matrix 參數的路徑，可命中 --skip-auth-route 或 --skip-auth-regex 豁免，而下游元件卻把路徑解析到受保護資源，藉此未驗證存取。",
+   "ai_action": "升級 OAuth2 Proxy 至 7.15.5 或更新版本。",
+   "ai_generated_at": "2026-12-31 12:03:02 UTC+08:00"
   },
   {
    "id": "CVE-2026-161581",
