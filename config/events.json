@@ -351,6 +351,17 @@
       "source_name": "中小企業網路大學校課程頁（財團法人台中世界貿易中心）",
       "source_url": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180003",
       "theme": "用免費 EASM 外部攻擊面工具做企業外網體檢，盤點台灣官方與電信免費資安資源，資料去識別化後用 AI 判讀異常登入與錯誤日誌；講師許宏恩"
+    },
+    {
+      "category": "資訊安全／AI",
+      "date": "2027-01-22 14:00–14:45",
+      "fee": "免費（需預先報名，審核通過後發送觀看連結）",
+      "link": "https://www.ecnetworker.com/2026/12/30/%e7%b6%b2%e8%b7%af%e7%a0%94%e8%a8%8e%e6%9c%83-ai-%e6%99%82%e4%bb%a3%e7%9a%84%e4%bc%81%e6%a5%ad%e9%a2%a8%e9%9a%aa%e7%8f%be%e5%a0%b4%e7%b3%bb%e5%88%97%ef%bd%9c%e7%ac%ac%e4%b8%80%e5%a0%b4%ef%bd%9c2027/",
+      "location": "線上研討會（Zoom）",
+      "name": "AI 時代的企業風險現場系列｜第一場 2027 EP.01：公司多了一批 AI 同事，誰知道它們在做什麼？（易璽科技）",
+      "source_name": "易璽科技 ECNETWORKER 活動頁",
+      "source_url": "https://www.ecnetworker.com/2026/12/30/%e7%b6%b2%e8%b7%af%e7%a0%94%e8%a8%8e%e6%9c%83-ai-%e6%99%82%e4%bb%a3%e7%9a%84%e4%bc%81%e6%a5%ad%e9%a2%a8%e9%9a%aa%e7%8f%be%e5%a0%b4%e7%b3%bb%e5%88%97%ef%bd%9c%e7%ac%ac%e4%b8%80%e5%a0%b4%ef%bd%9c2027/",
+      "theme": "Shadow AI 與 AI Agent 可視性：盤點公司 AI 使用與存取行為（Read、Change、Send），把核准清單轉成受管瀏覽器可執行政策；講師 Alson Tsai"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
