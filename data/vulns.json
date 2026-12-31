@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 12:03:02 UTC+08:00",
+ "generated_at": "2026-12-31 20:59:53 UTC+08:00",
  "timezone": "Asia/Taipei",
  "stale": false,
  "source_status": [
@@ -13,11 +13,34 @@
    "id": "nvd",
    "name": "NIST NVD API 2.0（官方，無金鑰）",
    "status": "ok",
-   "detail": "近 7 天 CVSS≥9.0，20 筆"
+   "detail": "近 7 天 CVSS≥9.0，24 筆"
   }
  ],
- "count": 49,
+ "count": 53,
  "items": [
+  {
+   "id": "CVE-2026-162910",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.4（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.4,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-79",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/mikopbx/Core/blob/2026.11.1/sites/admin-cabinet/assets/js/src/Extensions/extension-modify-status-monitor.js#L307-L312",
+    "https://github.com/mikopbx/Core/commit/78f784a1c2cb7691a20abaf8fc6f1ece295d5443",
+    "https://github.com/mikopbx/Core/releases/tag/2026.12.32"
+   ],
+   "ai_summary": "MikoPBX（2026.1.223 至 2026.12.32 之前版本）儲存型跨站指令碼漏洞：握有 SIP 分機帳密的攻擊者可在裝置 User-Agent 標頭塞入指令碼，管理員開啟員工頁面時，未跳脫的 User-Agent 值會在管理員工作階段中執行，進而呼叫 REST API，包括以 root 權限執行 system:executeBashCommand。",
+   "ai_action": "升級 MikoPBX 至 2026.12.32 或更新版本。",
+   "ai_generated_at": "2026-12-31 20:59:53 UTC+08:00"
+  },
   {
    "id": "CVE-2026-162566",
    "kind": "CVE（NVD）",
@@ -249,6 +272,98 @@
    "ai_generated_at": "2026-12-31 12:03:02 UTC+08:00"
   },
   {
+   "id": "CVE-2026-162911",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-94",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162911",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/mikopbx/Core/blob/2026.11.1/src/Core/Asterisk/Configs/Generators/Extensions/IncomingContexts.php#L280",
+    "https://github.com/mikopbx/Core/commit/ce550b03562445fefec12a770439f15319d34e6b",
+    "https://github.com/mikopbx/Core/commit/f9fb8eb18f7af7d59b4c76f7dc6f3adc2a0a82db"
+   ],
+   "ai_summary": "MikoPBX（2021.1.54 至 2026.12.32 之前版本）撥號計畫注入漏洞：未驗證的攻擊者透過中繼線來電，在來電號碼中塞入 ) 與 : 字元，把未過濾的 SIP 通話資料嵌入 ExecIf() 與 $[...] 運算式，加入 MixMonitor 應用程式，以 root 權限執行作業系統指令。",
+   "ai_action": "升級 MikoPBX 至 2026.12.32 或更新版本。",
+   "ai_generated_at": "2026-12-31 20:59:53 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162635",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-119, CWE-121",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162635",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Axelioc/CVE/blob/main/UPSat/upsat-ecss-services/ADCS_TLE_offbyone/ADCS_TLE_offbyone.md",
+    "https://vuldb.com/cve/CVE-2026-162635",
+    "https://vuldb.com/submit/1140888"
+   ],
+   "ai_summary": "Libre Space Foundation upsat-ecss-services（至提交 616003e52e2ab282054b89c1dfac0b4bd0f96e1b）堆疊緩衝區溢位漏洞：ADCS 電源控制遙控指令處理器的 power_control_api 函式有缺陷，可遠端觸發堆疊式緩衝區溢位；攻擊程式已公開，廠商經通報未回應，來源未提供修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-31 20:59:53 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162739",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-77, CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162739",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Zimo-666/cves/tree/main/icpdas-ua-2200/01-lan-ipv4-static-command-injection",
+    "https://vuldb.com/cve/CVE-2026-162739",
+    "https://vuldb.com/submit/1143724"
+   ],
+   "ai_summary": "ICP DAS UA-2200（1.5.6.5／1.5.9.2）作業系統指令注入漏洞：LAN IPv4 靜態 IP 設定功能的 Lan1_SetIpv4StaticIp／Lan2_SetIpv4StaticIp 未過濾 ParameterArray 參數，攻擊者可遠端注入作業系統指令；攻擊程式已公開，廠商經通報未回應，來源未提供修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-31 20:59:53 UTC+08:00"
+  },
+  {
+   "id": "CVE-2026-162740",
+   "kind": "CVE（NVD）",
+   "published": "2026-12-31",
+   "published_label": "CVE 公開日期",
+   "cvss": "9.3（CVSS v4.0，CRITICAL）",
+   "cvss_score": 9.3,
+   "severity": "重大",
+   "affected": "未提供",
+   "cause": "CWE-77, CWE-78",
+   "due_date": "未提供",
+   "ransomware": "未提供",
+   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162740",
+   "source_name": "NIST NVD",
+   "references": [
+    "https://github.com/Zimo-666/cves/tree/main/icpdas-ua-5200/01-getweballlink-command-injection",
+    "https://vuldb.com/cve/CVE-2026-162740",
+    "https://vuldb.com/submit/1143726"
+   ],
+   "ai_summary": "ICP DAS UA-5200（1.5.6.5／1.5.8.7）作業系統指令注入漏洞：Web 伺服器 CGI 介面的 _GetWebAllLink_ 函式未過濾 ParameterArray 參數，攻擊者可遠端注入作業系統指令；攻擊程式已公開，廠商經通報未回應，來源未提供修復版本。",
+   "ai_action": "",
+   "ai_generated_at": "2026-12-31 20:59:53 UTC+08:00"
+  },
+  {
    "id": "CVE-2026-161581",
    "kind": "CVE（NVD）",
    "published": "2026-12-30",
@@ -270,28 +385,6 @@
    "ai_summary": "Mercury B360G（1.0.5 Build 20241220 Rel.16619）網頁管理介面授權檢查不當漏洞：設定密碼的 uhttpdSetPassword 功能授權判斷有誤，遠端攻擊者操弄 Password 參數就能未經授權變更設備密碼，進而接管設備；廠商經通報未回應，來源未列修補版本。",
    "ai_action": "",
    "ai_generated_at": "2026-12-30 12:00:20 UTC+08:00"
-  },
-  {
-   "id": "CVE-2026-162399",
-   "kind": "CVE（NVD）",
-   "published": "2026-12-30",
-   "published_label": "CVE 公開日期",
-   "cvss": "9.8（CVSS v3.1，CRITICAL）",
-   "cvss_score": 9.8,
-   "severity": "重大",
-   "affected": "未提供",
-   "cause": "CWE-78",
-   "due_date": "未提供",
-   "ransomware": "未提供",
-   "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
-   "source_name": "NIST NVD",
-   "references": [
-    "https://access.redhat.com/security/cve/CVE-2026-162399",
-    "https://bugzilla.redhat.com/show_bug.cgi?id=2609109"
-   ],
-   "ai_summary": "resource-agents 的 redis 資源代理（在 Pacemaker 叢集中管理 Redis／Valkey 伺服器）作業系統命令注入漏洞：代理程式不安全地處理被管理伺服器的 INFO 回應，伺服器的用戶端只要能執行少數資料庫命令，就能在叢集節點上以 root 權限執行任意命令；伺服器若未設定驗證，任何能連到伺服器連接埠的人都能利用並取得 root 權限。",
-   "ai_action": "",
-   "ai_generated_at": "2026-12-30 20:59:55 UTC+08:00"
   },
   {
    "id": "CVE-2026-162065",
