@@ -362,6 +362,50 @@
       "source_name": "易璽科技 ECNETWORKER 活動頁",
       "source_url": "https://www.ecnetworker.com/2026/12/30/%e7%b6%b2%e8%b7%af%e7%a0%94%e8%a8%8e%e6%9c%83-ai-%e6%99%82%e4%bb%a3%e7%9a%84%e4%bc%81%e6%a5%ad%e9%a2%a8%e9%9a%aa%e7%8f%be%e5%a0%b4%e7%b3%bb%e5%88%97%ef%bd%9c%e7%ac%ac%e4%b8%80%e5%a0%b4%ef%bd%9c2027/",
       "theme": "Shadow AI 與 AI Agent 可視性：盤點公司 AI 使用與存取行為（Read、Change、Send），把核准清單轉成受管瀏覽器可執行政策；講師 Alson Tsai"
+    },
+    {
+      "category": "AI",
+      "date": "2027-01-13 19:30–21:30（19:20 報到）",
+      "fee": null,
+      "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "location": "實體：慧邦科技 9F（台北市中正區羅斯福路二段 100 號 9 樓）",
+      "name": "Generative AI 社群讀書會 - Code With AI / 用 AI 寫程式 #23",
+      "source_name": "台灣生成式 AI 活動彙整頁",
+      "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "theme": "專為非工程師設計的動手實作與交流：帶進行中的專案、想自動化的工作或寫到一半的程式碼，與「程式好朋友」拆解問題並分享 AI 工具技巧"
+    },
+    {
+      "category": "AI／數位轉型",
+      "date": "2027-01-14 13:00–16:30",
+      "fee": "免費（免費報名 150 位，額滿即關閉報名）",
+      "link": "https://www.aiga.tw/2027newai",
+      "location": "實體：台大集思會議中心國際會議廳（臺北市大安區羅斯福路四段 85 號 B1，限額 300 名）",
+      "name": "2027 銷售式 AI AI 商務及應用大會（人工智慧商業學院）",
+      "source_name": "人工智慧商業學院活動頁",
+      "source_url": "https://www.aiga.tw/2027newai",
+      "theme": "AI 在企業經營與商業場域的實戰應用：AI 品牌行銷、智慧銷售、電子商務、代理式 AI、企業自動化及數據決策"
+    },
+    {
+      "category": "AI",
+      "date": "2027-01-15 13:00–20:30（下午場 13:00–17:00、晚上場 18:00–20:30）",
+      "fee": "免費（名額有限，需於 Luma 報名）",
+      "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "location": "實體：digiBlock C 數位創新基地 C 棟（台北市大同區承德路三段 287 號）",
+      "name": "2027 國際 AI 技術小聚（台北場）× Twinkle AI 兩歲生日趴",
+      "source_name": "台灣生成式 AI 活動彙整頁",
+      "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "theme": "下午場臺灣 AI 發展論壇：從資料到模型的臺灣 AI 訓練實踐、社群協作開發 AI、MCP 與開放協定的 AI 工具串接；晚上場社群成果 Lightning Talk 與 Twinkle Hub 快速黑客松"
+    },
+    {
+      "category": "AI",
+      "date": "2027-01-22 09:30–16:30",
+      "fee": "原價 NT$6,000（事前報名有優惠；報名截止 2027-01-19）",
+      "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "location": "實體：工研院產業學院產業人才訓練一部（台北；確切地點以上課通知為準）",
+      "name": "工研院產業學院｜生成式 AI 程式開發與 Vibe Coding 實務（1/22 台北）",
+      "source_name": "台灣生成式 AI 活動彙整頁",
+      "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "theme": "Vibe Coding 與 AI Native Development、Cursor／Codex／Claude Code／Gemini 工具比較、AI 輔助需求分析與前後端程式生成、除錯重構、Prompt Engineering 與 Token 成本管理"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
