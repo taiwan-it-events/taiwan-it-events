@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 08:28:36 UTC+08:00",
+  "generated_at": "2027-01-01 08:28:02 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 22 筆，移除 11 筆（過期/無法核實）"
+      "detail": "收錄 26 筆，移除 11 筆（過期/無法核實）"
     }
   ],
-  "count": 22,
+  "count": 26,
   "items": [
     {
       "name": "「AI 落地・應用啟航」AI 算力應用展示會",
@@ -97,6 +97,18 @@
       "source_name": "DIGITIMES 活動報導（HPE 提供）"
     },
     {
+      "name": "Generative AI 社群讀書會 - Code With AI / 用 AI 寫程式 #23",
+      "theme": "專為非工程師設計的動手實作與交流：帶進行中的專案、想自動化的工作或寫到一半的程式碼，與「程式好朋友」拆解問題並分享 AI 工具技巧",
+      "date": "2027-01-13 19:30–21:30（19:20 報到）",
+      "date_iso": "2027-01-13",
+      "location": "實體：慧邦科技 9F（台北市中正區羅斯福路二段 100 號 9 樓）",
+      "category": "AI",
+      "fee": "未提供",
+      "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_name": "台灣生成式 AI 活動彙整頁"
+    },
+    {
       "name": "打 AI、防 AI、用 AI：AI 安全的五面向 線上研討會",
       "theme": "AI 安全五面向：AI Security、AI Safety、AI Augmented、AI Governance、Autonomous AI；Prompt Injection 與 AI Agent 防禦",
       "date": "2027-01-14",
@@ -145,6 +157,18 @@
       "source_name": "工商時報商情"
     },
     {
+      "name": "2027 銷售式 AI AI 商務及應用大會（人工智慧商業學院）",
+      "theme": "AI 在企業經營與商業場域的實戰應用：AI 品牌行銷、智慧銷售、電子商務、代理式 AI、企業自動化及數據決策",
+      "date": "2027-01-14 13:00–16:30",
+      "date_iso": "2027-01-14",
+      "location": "實體：台大集思會議中心國際會議廳（臺北市大安區羅斯福路四段 85 號 B1，限額 300 名）",
+      "category": "AI／數位轉型",
+      "fee": "免費（免費報名 150 位，額滿即關閉報名）",
+      "link": "https://www.aiga.tw/2027newai",
+      "source_url": "https://www.aiga.tw/2027newai",
+      "source_name": "人工智慧商業學院活動頁"
+    },
+    {
       "name": "使用 Microsoft Defender XDR 防禦網路威脅 線上研討會（恆逸）",
       "theme": "Defender XDR 偵測、分析與回應網路威脅；1/8 前報名送微軟教材",
       "date": "2027-01-15 14:00–17:00",
@@ -155,6 +179,18 @@
       "link": "https://reurl.cc/xe5VN5",
       "source_url": "https://www.ithome.com.tw/pr/181123",
       "source_name": "iThome 活動訊息（恆逸）"
+    },
+    {
+      "name": "2027 國際 AI 技術小聚（台北場）× Twinkle AI 兩歲生日趴",
+      "theme": "下午場臺灣 AI 發展論壇：從資料到模型的臺灣 AI 訓練實踐、社群協作開發 AI、MCP 與開放協定的 AI 工具串接；晚上場社群成果 Lightning Talk 與 Twinkle Hub 快速黑客松",
+      "date": "2027-01-15 13:00–20:30（下午場 13:00–17:00、晚上場 18:00–20:30）",
+      "date_iso": "2027-01-15",
+      "location": "實體：digiBlock C 數位創新基地 C 棟（台北市大同區承德路三段 287 號）",
+      "category": "AI",
+      "fee": "免費（名額有限，需於 Luma 報名）",
+      "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_name": "台灣生成式 AI 活動彙整頁"
     },
     {
       "name": "Microsoft Frontier Tour Taipei 2027",
@@ -263,6 +299,18 @@
       "link": "https://www.ecnetworker.com/2026/12/30/%e7%b6%b2%e8%b7%af%e7%a0%94%e8%a8%8e%e6%9c%83-ai-%e6%99%82%e4%bb%a3%e7%9a%84%e4%bc%81%e6%a5%ad%e9%a2%a8%e9%9a%aa%e7%8f%be%e5%a0%b4%e7%b3%bb%e5%88%97%ef%bd%9c%e7%ac%ac%e4%b8%80%e5%a0%b4%ef%bd%9c2027/",
       "source_url": "https://www.ecnetworker.com/2026/12/30/%e7%b6%b2%e8%b7%af%e7%a0%94%e8%a8%8e%e6%9c%83-ai-%e6%99%82%e4%bb%a3%e7%9a%84%e4%bc%81%e6%a5%ad%e9%a2%a8%e9%9a%aa%e7%8f%be%e5%a0%b4%e7%b3%bb%e5%88%97%ef%bd%9c%e7%ac%ac%e4%b8%80%e5%a0%b4%ef%bd%9c2027/",
       "source_name": "易璽科技 ECNETWORKER 活動頁"
+    },
+    {
+      "name": "工研院產業學院｜生成式 AI 程式開發與 Vibe Coding 實務（1/22 台北）",
+      "theme": "Vibe Coding 與 AI Native Development、Cursor／Codex／Claude Code／Gemini 工具比較、AI 輔助需求分析與前後端程式生成、除錯重構、Prompt Engineering 與 Token 成本管理",
+      "date": "2027-01-22 09:30–16:30",
+      "date_iso": "2027-01-22",
+      "location": "實體：工研院產業學院產業人才訓練一部（台北；確切地點以上課通知為準）",
+      "category": "AI",
+      "fee": "原價 NT$6,000（事前報名有優惠；報名截止 2027-01-19）",
+      "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
+      "source_name": "台灣生成式 AI 活動彙整頁"
     },
     {
       "name": "【一人網管 × AI 聯防】用免費工具與 AI 打造 24 小時自動巡檢小隊工作坊",

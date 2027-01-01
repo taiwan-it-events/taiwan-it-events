@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 08:27:08 UTC+08:00",
+  "generated_at": "2027-01-01 08:27:00 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,7 +7,7 @@
       "id": "sap-news",
       "name": "SAP｜SAP News（官方新聞）",
       "status": "ok",
-      "detail": "近 14 天 4 筆"
+      "detail": "近 14 天 3 筆"
     },
     {
       "id": "m365-health",
@@ -31,7 +31,7 @@
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 3 筆"
+      "detail": "近 14 天 2 筆"
     },
     {
       "id": "gcp-incidents",
@@ -61,7 +61,7 @@
       "id": "vmware-blog",
       "name": "VMware（Broadcom）｜VMware Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 9 筆"
+      "detail": "近 14 天 6 筆"
     },
     {
       "id": "omnissa-blog",
@@ -88,7 +88,7 @@
       "detail": "近 14 天 1 筆"
     }
   ],
-  "count": 44,
+  "count": 39,
   "items": [
     {
       "date": "未提供",
@@ -111,13 +111,33 @@
       "ai_action": ""
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
       "source_url": "https://status.cloud.microsoft/",
       "source_name": "Microsoft 365 服務健康狀態 RSS",
       "ai_summary": "微軟 365 服務健康狀態新增一筆與系統管理中心有關的公告，標題未載明影響範圍與狀態。",
+      "ai_action": ""
+    },
+    {
+      "date": "2027-01-01",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Amazon Connect Customer 的客服熟練度等級由原本 1 至 5 擴大為 0 至 10，客服中心可更細分新手與專家，把複雜案件分派給高等級客服、例行問題分派給較新客服；既有熟練度與分派條件不需修改。",
+      "ai_action": "使用 Amazon Connect Customer 熟練度分派者，可依新等級重新區分客服技能程度。"
+    },
+    {
+      "date": "2026-12-31",
+      "product": "AWS",
+      "category": "產品更新",
+      "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+      "source_name": "AWS What's New RSS（官方）",
+      "ai_summary": "Moonshot AI 的 Kimi K3.2 Flash 已上架 Amazon Bedrock，支援 100 萬 token 上下文與圖片、影片輸入，主打大量、對延遲敏感的文件處理、資訊擷取與平行代理程式編碼，並支援明確提示快取。",
       "ai_action": ""
     },
     {
@@ -209,26 +229,6 @@
       "source_name": "AWS What's New RSS（官方）",
       "ai_summary": "Amazon RDS 現在支援 Microsoft SQL Server 最新累積更新（Cumulative Update）與 GDR 更新，使用 RDS SQL Server 者可套用最新修補。",
       "ai_action": "使用 Amazon RDS SQL Server 者，可安排套用最新累積更新與 GDR 更新。"
-    },
-    {
-      "date": "2026-12-24",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "Amazon ECS Service Connect 現在支援 FIPS 模式，服務之間互相通訊時可用符合 FIPS 規範的加密方式。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-24",
-      "product": "AWS",
-      "category": "產品更新",
-      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
-      "source_name": "AWS What's New RSS（官方）",
-      "ai_summary": "AWS WorkSpaces 自帶授權（BYOL）版本現在可原地升級，不必重建工作區即可升級。",
-      "ai_action": "使用 BYOL WorkSpaces 者，可評估原地升級，免重建工作區。"
     },
     {
       "date": "2026-12-24",
@@ -404,10 +404,10 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
+      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
       "ai_action": ""
     },
     {
@@ -424,10 +424,10 @@
       "date": "2026-12-19",
       "product": "Palo Alto Networks",
       "category": "安全公告",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
+      "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
       "ai_action": ""
     },
     {
@@ -438,16 +438,6 @@
       "source_url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
       "source_name": "SAP News（官方新聞）",
       "ai_summary": "SAP 說明 AI 驅動的銷售績效管理未來方向，標題未載明具體產品或功能變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      "source_url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明與 NVIDIA 如何設計可大規模擴充的 AI 資料中心，重點在運算規模擴張時的工程作法。",
       "ai_action": ""
     },
     {
@@ -488,46 +478,6 @@
       "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/defend-your-infrastructure-at-the-speed-of-ai-accelerated-threats/",
       "source_name": "VMware Blog（官方）",
       "ai_summary": "VMware 說明如何因應 AI 加速的威脅速度來防護基礎架構，標題未載明具體產品變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "Hands-On with VMware HyperArmor: New Lab Now Available!",
-      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/hands-on-vmware-hyperarmor-new-lab-now-available/",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "VMware HyperArmor 推出新的實作實驗室，可實際動手操作體驗。",
-      "ai_action": "可直接使用新實驗室實作 HyperArmor，驗證其防護作法。"
-    },
-    {
-      "date": "2026-12-17",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
-      "source_url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "SAP 擴大 Success Plan 的 AI 產品組合，方向從導入 AI 走向自主化營運。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-17",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "Tanzu GemFire Expands Polyglot Connectivity, AI Agent Integration, and Incident Visibility",
-      "source_url": "https://blogs.vmware.com/tanzu/tanzu-gemfire-expands-polyglot-connectivity-ai-agent-integration-and-incident-visibility/",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "Tanzu GemFire 擴充多語言連接能力、AI 代理整合與事件可視性。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-17",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "vDefendとAviで耐量子計算機暗号（PQC）の緊急性に対応する",
-      "source_url": "https://blogs.vmware.com/vmware-japan/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "VMware 說明如何用 vDefend 與 Avi 因應後量子密碼轉換的迫切需求。",
       "ai_action": ""
     }
   ],
