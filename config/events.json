@@ -406,6 +406,28 @@
       "source_name": "台灣生成式 AI 活動彙整頁",
       "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
       "theme": "Vibe Coding 與 AI Native Development、Cursor／Codex／Claude Code／Gemini 工具比較、AI 輔助需求分析與前後端程式生成、除錯重構、Prompt Engineering 與 Token 成本管理"
+    },
+    {
+      "category": "資訊安全",
+      "date": "2027-01-13 19:00–20:00",
+      "fee": "免費",
+      "link": "https://www.accupass.com/event/2612250817461972820368",
+      "location": "線上讀書會（活動頁另載實體地點：誠遠國際商務中心，臺北市大安區安和路一段 29 號 15 樓，參與方式以主辦單位通知為準）",
+      "name": "免費線上讀書會：新時代的駭客任務（資安大考驗）",
+      "source_name": "ACCUPASS 活動頁",
+      "source_url": "https://www.accupass.com/event/2612250817461972820368",
+      "theme": "從著名資安事件看網路技術快速發展下的資訊安全挑戰、市場對策與趨勢，商業創新讀書會形式"
+    },
+    {
+      "category": "AI／資訊安全",
+      "date": "2027-01-20 15:00–17:30（另有 2027-02-01、2027-02-17 兩堂）",
+      "fee": "NT$6,999／每家組織（早鳥 NT$6,000 已於 2026-12-20 截止；錄播 NT$3,000／每家組織）",
+      "link": "https://www.jooinnow.io/articles/20",
+      "location": "實體小班：臺北市松山區復興北路 73 號 7 樓之 1（每家公益組織限派一位代表）",
+      "name": "NPO 數位培力坊｜公益組織 AI 應用與資安實作課程（星芽社會企業）",
+      "source_name": "星芽社會企業課程頁",
+      "source_url": "https://www.jooinnow.io/articles/20",
+      "theme": "專為缺乏資訊部門的中小型公益組織：資安風險盤點、營運流程梳理與 AI 應用、AI 提示詞與系統原型展示，共三堂 7.5 小時"
     }
   ],
   "note": "人工核實的台灣研討會/工作坊清單。每筆必填 name、date（YYYY-MM-DD 開頭）、category、source_url（可核實來源連結）；location/fee/link 沒有就填 null，網站顯示「未提供」。程式會驗證日期、去重、移除已過期活動。新增活動直接在此檔加一筆並 commit。"
