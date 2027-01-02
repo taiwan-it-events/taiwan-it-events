@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 08:27:00 UTC+08:00",
+  "generated_at": "2027-01-02 08:27:45 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,7 +7,7 @@
       "id": "sap-news",
       "name": "SAP｜SAP News（官方新聞）",
       "status": "ok",
-      "detail": "近 14 天 3 筆"
+      "detail": "近 14 天 2 筆"
     },
     {
       "id": "m365-health",
@@ -30,8 +30,8 @@
     {
       "id": "azure-blog",
       "name": "Microsoft Azure｜Azure Blog（官方）",
-      "status": "ok",
-      "detail": "近 14 天 2 筆"
+      "status": "failed",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "id": "gcp-incidents",
@@ -43,7 +43,7 @@
       "id": "gcp-blog",
       "name": "Google Cloud (GCP)｜Google Cloud Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 10 筆"
+      "detail": "近 14 天 5 筆"
     },
     {
       "id": "aws-health",
@@ -61,7 +61,7 @@
       "id": "vmware-blog",
       "name": "VMware（Broadcom）｜VMware Blog（官方）",
       "status": "ok",
-      "detail": "近 14 天 6 筆"
+      "detail": "近 14 天 2 筆"
     },
     {
       "id": "omnissa-blog",
@@ -79,7 +79,7 @@
       "id": "paloalto-advisories",
       "name": "Palo Alto Networks｜Palo Alto Networks 安全公告 RSS（官方）",
       "status": "ok",
-      "detail": "近 14 天 6 筆"
+      "detail": "近 14 天 3 筆"
     },
     {
       "id": "paloalto-blog",
@@ -88,7 +88,7 @@
       "detail": "近 14 天 1 筆"
     }
   ],
-  "count": 39,
+  "count": 24,
   "items": [
     {
       "date": "未提供",
@@ -111,7 +111,7 @@
       "ai_action": ""
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "product": "Microsoft 365",
       "category": "服務健康",
       "title": "Microsoft Admin Center",
@@ -328,156 +328,6 @@
       "source_url": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
       "source_name": "SAP News（官方新聞）",
       "ai_summary": "SAP 回顧 2026 年客戶體驗產品走向自主化的一年，屬年度回顧而非單一功能發布。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-21",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-      "source_url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟宣布 GPT-Ada 加入 Microsoft Foundry，與 6.3 Astra 並列，定位為處理高難度問題的前沿模型。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Microsoft Azure",
-      "category": "產品更新",
-      "title": "Strengthening security through modernization",
-      "source_url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
-      "source_name": "Azure Blog（官方）",
-      "ai_summary": "微軟說明透過現代化來強化資安，標題未載明具體產品或功能變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-      "source_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 說明用 Spanner Graph 建立程式碼圖譜，減少 AI 程式代理的支出並加快開發。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
-      "source_url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 介紹 10 家資安新創如何把自主防禦做成成長動能。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-      "source_url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 現場工程師分享用即時代理評測，更快修復正式環境問題的經驗。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google 整理 88 篇以上給企業的生成式 AI 操作指南。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Google Cloud (GCP)",
-      "category": "產品更新",
-      "title": "What’s new with Google Cloud",
-      "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "source_name": "Google Cloud Blog（官方）",
-      "ai_summary": "Google Cloud 最新消息彙整，標題未載明個別更新內容。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 Digital Vault 有授權不當漏洞，嚴重程度中級（CVE-2026-0339）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 的 SAML 登入有工作階段固定漏洞，嚴重程度中級（CVE-2026-0332）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-19",
-      "product": "Palo Alto Networks",
-      "category": "安全公告",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "source_url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-      "source_name": "Palo Alto Networks 安全公告 RSS（官方）",
-      "ai_summary": "Idira PAM Self-Hosted 有已驗證使用者遠端程式碼執行漏洞，嚴重程度中級（CVE-2026-0340）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "SAP",
-      "category": "產品更新",
-      "title": "The AI-Powered Future of Sales Performance Management",
-      "source_url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
-      "source_name": "SAP News（官方新聞）",
-      "ai_summary": "SAP 說明 AI 驅動的銷售績效管理未來方向，標題未載明具體產品或功能變更。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "VCF 9.1 VPC Networking, Part 6: The VPC North-South Firewall and Its Coverage",
-      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/18/vcf-9-1-vpc-networking-part-6-the-vpc-north-south-firewall-and-its-coverage/",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "VMware 說明 VCF 9.1 VPC 網路的南北向防火牆與其涵蓋範圍（系列第 6 篇）。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
-      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "VMware 介紹 VCF Agentic AI Hub 技術預覽版與 vSAN 的搭配。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "Data Orchestration in the Age of Agentic AI Using Tanzu Data Flow",
-      "source_url": "https://blogs.vmware.com/tanzu/data-orchestration-in-the-age-of-agentic-ai-using-tanzu-data-flow/",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "VMware 說明用 Tanzu Data Flow 做代理式 AI 時代的資料編排。",
-      "ai_action": ""
-    },
-    {
-      "date": "2026-12-18",
-      "product": "VMware（Broadcom）",
-      "category": "產品更新",
-      "title": "Defend Your Infrastructure at the Speed of AI-Accelerated Threats",
-      "source_url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/defend-your-infrastructure-at-the-speed-of-ai-accelerated-threats/",
-      "source_name": "VMware Blog（官方）",
-      "ai_summary": "VMware 說明如何因應 AI 加速的威脅速度來防護基礎架構，標題未載明具體產品變更。",
       "ai_action": ""
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 08:28:02 UTC+08:00",
+  "generated_at": "2027-01-02 08:28:58 UTC+08:00",
   "timezone": "Asia/Taipei",
   "stale": false,
   "source_status": [
@@ -7,10 +7,10 @@
       "id": "curated",
       "name": "活動清單",
       "status": "ok",
-      "detail": "收錄 26 筆，移除 11 筆（過期/無法核實）"
+      "detail": "收錄 28 筆，移除 11 筆（過期/無法核實）"
     }
   ],
-  "count": 26,
+  "count": 28,
   "items": [
     {
       "name": "「AI 落地・應用啟航」AI 算力應用展示會",
@@ -107,6 +107,18 @@
       "link": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
       "source_url": "https://timefeed.ai/en/calendars/cmr0s5m6c00fducjyvvnffy7h",
       "source_name": "台灣生成式 AI 活動彙整頁"
+    },
+    {
+      "name": "免費線上讀書會：新時代的駭客任務（資安大考驗）",
+      "theme": "從著名資安事件看網路技術快速發展下的資訊安全挑戰、市場對策與趨勢，商業創新讀書會形式",
+      "date": "2027-01-13 19:00–20:00",
+      "date_iso": "2027-01-13",
+      "location": "線上讀書會（活動頁另載實體地點：誠遠國際商務中心，臺北市大安區安和路一段 29 號 15 樓，參與方式以主辦單位通知為準）",
+      "category": "資訊安全",
+      "fee": "免費",
+      "link": "https://www.accupass.com/event/2612250817461972820368",
+      "source_url": "https://www.accupass.com/event/2612250817461972820368",
+      "source_name": "ACCUPASS 活動頁"
     },
     {
       "name": "打 AI、防 AI、用 AI：AI 安全的五面向 線上研討會",
@@ -239,6 +251,18 @@
       "link": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180002",
       "source_url": "https://smelearning.sme.gov.tw/class_content.php?ac_id=2612180002",
       "source_name": "中小企業網路大學校課程頁（財團法人台中世界貿易中心）"
+    },
+    {
+      "name": "NPO 數位培力坊｜公益組織 AI 應用與資安實作課程（星芽社會企業）",
+      "theme": "專為缺乏資訊部門的中小型公益組織：資安風險盤點、營運流程梳理與 AI 應用、AI 提示詞與系統原型展示，共三堂 7.5 小時",
+      "date": "2027-01-20 15:00–17:30（另有 2027-02-01、2027-02-17 兩堂）",
+      "date_iso": "2027-01-20",
+      "location": "實體小班：臺北市松山區復興北路 73 號 7 樓之 1（每家公益組織限派一位代表）",
+      "category": "AI／資訊安全",
+      "fee": "NT$6,999／每家組織（早鳥 NT$6,000 已於 2026-12-20 截止；錄播 NT$3,000／每家組織）",
+      "link": "https://www.jooinnow.io/articles/20",
+      "source_url": "https://www.jooinnow.io/articles/20",
+      "source_name": "星芽社會企業課程頁"
     },
     {
       "name": "2027 企業資安趨勢論壇（CIO Taiwan／CISO 資安學院）",
